@@ -1,8 +1,38 @@
 {
- "updated": "2026-11-28T11:45:06.949Z",
+ "updated": "2026-11-28T19:08:44.402Z",
  "health": [
   {
-   "name": "CISA Advisories",
+   "name": "The Hacker News",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "name": "X cyber",
+   "ok": false,
+   "error": "HTTP 402"
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "n": 2
+  },
+  {
+   "name": "MarketWatch",
+   "ok": true,
+   "n": 8
+  },
+  {
+   "name": "The DFIR Report",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "The Record",
    "ok": true,
    "n": 0
   },
@@ -12,39 +42,14 @@
    "n": 0
   },
   {
-   "name": "BleepingComputer",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "X cyber",
-   "ok": false,
-   "error": "HTTP 402"
-  },
-  {
-   "name": "The Hacker News",
-   "ok": true,
-   "n": 1
-  },
-  {
-   "name": "The DFIR Report",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "MarketWatch",
+   "name": "CISA Advisories",
    "ok": true,
    "n": 0
   },
   {
    "name": "Al Jazeera",
    "ok": true,
-   "n": 5
-  },
-  {
-   "name": "The Record",
-   "ok": true,
-   "n": 0
+   "n": 7
   },
   {
    "name": "BBC World",
@@ -52,17 +57,7 @@
    "n": 2
   },
   {
-   "name": "SecurityWeek",
-   "ok": true,
-   "n": 0
-  },
-  {
    "name": "Hackread",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "Dark Reading",
    "ok": true,
    "n": 0
   },
@@ -74,7 +69,17 @@
   {
    "name": "Security Affairs",
    "ok": true,
-   "n": 1
+   "n": 0
+  },
+  {
+   "name": "DarkForums",
+   "ok": true,
+   "n": 7
+  },
+  {
+   "name": "Dark Reading",
+   "ok": true,
+   "n": 0
   },
   {
    "name": "BreachForums",
@@ -85,11 +90,6 @@
    "name": "SOCRadar blog",
    "ok": true,
    "n": 0
-  },
-  {
-   "name": "DarkForums",
-   "ok": true,
-   "n": 7
   },
   {
    "name": "X redteam",
@@ -118,6 +118,160 @@
   }
  ],
  "items": [
+  {
+   "id": "n7113b9cc26",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Israel’s Eisenkot offers immediate talks with Netanyahu to test seriousness",
+   "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
+   "published": "2026-11-28T18:48:52.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n6b0cc64c56",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "US civil rights group challenges ICE subpoenas as attack on speech",
+   "url": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss",
+   "published": "2026-11-28T18:27:22.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n4e283f4560",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
+   "url": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
+   "published": "2026-11-28T18:15:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n4332f341f9",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+   "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+   "published": "2026-11-28T18:06:10.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n259243c742",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "College Board confirms data breach after unauthorized password changes",
+   "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+   "published": "2026-11-28T17:45:59.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n3622621235",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Dozens reported killed in series of Myanmar air attacks",
+   "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
+   "published": "2026-11-28T17:29:28.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nabe25b0369",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+   "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-11-28T16:53:20.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nbf48587134",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
+   "url": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss",
+   "published": "2026-11-28T16:43:01.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n1982eddaed",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
+   "published": "2026-11-28T15:59:08.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n2607e0272e",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+   "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+   "published": "2026-11-28T15:32:49.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nb40cb0c1c8",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "What’s the most tax-efficient way to donate to charity?",
+   "url": "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories",
+   "published": "2026-11-28T14:27:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n60114b342d",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
+   "url": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+   "published": "2026-11-28T14:01:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n2ec7b89be3",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
+   "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
+   "published": "2026-11-28T13:42:53.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n3b1d5c3b8f",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
+   "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+   "published": "2026-11-28T13:30:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
   {
    "id": "fcbed596190",
    "kind": "forum",
@@ -1799,237 +1953,6 @@
    "url": "https://www.aljazeera.com/news/2026/11/25/uk-military-moving-aircraft-to-hangars-in-case-of-drone-attacks?traffic_source=rss",
    "published": "2026-11-25T19:15:01.000Z",
    "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n3319d4804b",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "At least 30 killed in Egypt vehicle fire, health ministry says",
-   "url": "https://www.aljazeera.com/news/2026/11/25/at-least-30-killed-in-egypt-vehicle-fire-health-ministry-says?traffic_source=rss",
-   "published": "2026-11-25T18:55:23.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n1252cb01de",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Grocery stores have ‘staggering deals’ for Thanksgiving — but don’t get used to these lower prices",
-   "url": "https://www.marketwatch.com/story/grocery-stores-have-staggering-deals-for-thanksgiving-but-dont-get-used-to-these-lower-prices-just-yet-7adfc7f5?mod=mw_rss_topstories",
-   "published": "2026-11-25T18:52:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n8ffaffb6da",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Hackread",
-   "title": "AI Can Write Code. Engineers Still Have to Decide What Ships",
-   "url": "https://hackread.com/ai-writes-code-engineers-decide-what-ships/",
-   "published": "2026-11-25T18:35:56.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "naed1679767",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "We are living in perilous times if Nvidia’s Jensen Huang dictates your 401(k) balance",
-   "url": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
-   "published": "2026-11-25T18:00:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n7cd4ff25e7",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Ecuador and US review joint military operations, official says",
-   "url": "https://www.aljazeera.com/news/2026/11/25/ecuador-and-us-review-joint-military-operations-official-says?traffic_source=rss",
-   "published": "2026-11-25T17:50:41.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n149629a9ce",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Why this stock-market selloff is probably going to get worse before it gets better",
-   "url": "https://www.marketwatch.com/story/why-this-stock-market-selloff-is-probably-going-to-get-worse-before-it-gets-better-fce63a89?mod=mw_rss_topstories",
-   "published": "2026-11-25T17:39:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nb10d7353b2",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Inflation gets worse. Now the Fed has no choice but to raise U.S. interest rates.",
-   "url": "https://www.marketwatch.com/story/inflation-gets-worse-now-the-fed-no-choice-but-to-raise-u-s-interest-rates-8b0c2c1f?mod=mw_rss_topstories",
-   "published": "2026-11-25T17:31:00.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n4fcf01c313",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "Florida ransomware recovery CEO indicted for allegedly paying hacker ransoms",
-   "url": "https://therecord.media/ransomware-doj-indictment-recovery",
-   "published": "2026-11-25T17:30:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "naf7e86344e",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "HP’s stock is a standout gainer in the tech rout, as an earnings beat still matters",
-   "url": "https://www.marketwatch.com/story/hps-stock-is-a-standout-gainer-in-the-tech-rout-as-an-earnings-beat-still-matters-8f6c76ad?mod=mw_rss_topstories",
-   "published": "2026-11-25T17:24:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n5b24808f2e",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Hackread",
-   "title": "FBI Helps Free Over 2,200 Trafficking Victims in Global Scam Crackdown",
-   "url": "https://hackread.com/fbi-helps-free-trafficking-victims-global-scam-crackdown/",
-   "published": "2026-11-25T17:22:40.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nb93540ef2a",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "Australia passes tough legislation requiring big tech to preempt foreseeable harms",
-   "url": "https://therecord.media/australia-passes-online-safety-legislation-preempt-harms",
-   "published": "2026-11-25T17:07:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n722a67ecc5",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "US announces new tariffs on host of countries including China",
-   "url": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-11-25T16:21:34.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n97df8d9547",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "CISA warns of critical unpatched flaw in Danfoss refrigeration controllers",
-   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-unpatched-flaw-in-danfoss-refrigeration-controllers/",
-   "published": "2026-11-25T16:13:40.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n75d3be5138",
-   "kind": "news",
-   "group": "cyber",
-   "source": "Dark Reading",
-   "title": "Attackers Target .NET Developers With Poisoned Job Assessments",
-   "url": "https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments",
-   "published": "2026-11-25T15:48:04.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nb2ec86257c",
-   "kind": "news",
-   "group": "cyber",
-   "source": "SecurityWeek",
-   "title": "Two Newly Disclosed GeoServer Vulnerabilities Under Attack",
-   "url": "https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/",
-   "published": "2026-11-25T15:27:36.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n5265d3f089",
-   "kind": "news",
-   "group": "cyber",
-   "source": "Dark Reading",
-   "title": "It's a Bot World. We're Just Living in It",
-   "url": "https://www.darkreading.com/cyber-risk/bot-world-just-living",
-   "published": "2026-11-25T15:20:27.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "na3b682ce25",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "More Pentests Without More Pentesters: Where AI Safely Helps",
-   "url": "https://www.bleepingcomputer.com/news/security/more-pentests-without-more-pentesters-where-ai-safely-helps/",
-   "published": "2026-11-25T15:00:10.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n5d8223f882",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "InfraTrust warns of exploited supply chain flaws in network appliances",
-   "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances/",
-   "published": "2026-11-25T15:00:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n57a9de6dd6",
-   "kind": "news",
-   "group": "cyber",
-   "source": "Dark Reading",
-   "title": "Cyber Insurers See New Divide: AI Defense 'Haves' & 'Have Nots'",
-   "url": "https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide",
-   "published": "2026-11-25T15:00:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n523b0db8fe",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "Five Russian military jets hit in airfield strike, says Ukraine",
-   "url": "https://www.bbc.co.uk/news/articles/ck9q8xp5r5pgo?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-11-25T14:46:41.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "ne13089d7b5",
-   "kind": "news",
-   "group": "cyber",
-   "source": "SecurityWeek",
-   "title": "ShinyHunters Claims Comeback, New Inception Group Rejects Alleged Ties",
-   "url": "https://www.securityweek.com/shinyhunters-claims-comeback-new-inception-group-rejects-alleged-ties/",
-   "published": "2026-11-25T14:15:25.000Z",
-   "severity": "normal",
    "verified": true
   }
  ]
