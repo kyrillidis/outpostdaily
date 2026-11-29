@@ -1,18 +1,23 @@
 {
- "updated": "2026-11-29T07:53:20.724Z",
+ "updated": "2026-11-29T16:33:43.078Z",
  "health": [
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "n": 2
+  },
+  {
+   "name": "CISA Advisories",
+   "ok": true,
+   "n": 0
+  },
   {
    "name": "X cyber",
    "ok": false,
    "error": "HTTP 402"
   },
   {
-   "name": "BleepingComputer",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "MarketWatch",
+   "name": "The DFIR Report",
    "ok": true,
    "n": 0
   },
@@ -22,27 +27,12 @@
    "n": 0
   },
   {
-   "name": "BBC World",
+   "name": "MarketWatch",
    "ok": true,
-   "n": 2
+   "n": 9
   },
   {
    "name": "Krebs on Security",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "Al Jazeera",
-   "ok": true,
-   "n": 3
-  },
-  {
-   "name": "The DFIR Report",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "CISA Advisories",
    "ok": true,
    "n": 0
   },
@@ -52,9 +42,14 @@
    "n": 0
   },
   {
-   "name": "SecurityWeek",
+   "name": "BBC World",
    "ok": true,
-   "n": 0
+   "n": 1
+  },
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "n": 4
   },
   {
    "name": "Hackread",
@@ -73,6 +68,11 @@
   },
   {
    "name": "Security Affairs",
+   "ok": true,
+   "n": 2
+  },
+  {
+   "name": "SecurityWeek",
    "ok": true,
    "n": 0
   },
@@ -118,6 +118,138 @@
   }
  ],
  "items": [
+  {
+   "id": "n76086d3541",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Israeli settlers assault Spanish journalist as troops stand by",
+   "url": "https://www.aljazeera.com/news/2026/11/29/israeli-settlers-assault-spanish-journalist-as-troops-stand-by?traffic_source=rss",
+   "published": "2026-11-29T15:58:52.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n00939d404e",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+   "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+   "published": "2026-11-29T15:16:42.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nf94b5acd2b",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Security Affairs",
+   "title": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 124",
+   "url": "https://securityaffairs.com/204244/malware/security-affairs-malware-newsletter-round-124.html",
+   "published": "2026-11-29T14:50:46.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ne4a8e88b1b",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+   "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-11-29T14:47:03.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nefd756497f",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+   "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+   "published": "2026-11-29T14:20:29.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n231eb5d336",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
+   "url": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+   "published": "2026-11-29T14:00:00.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n1e2e4e5a31",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Iran’s currency hits grim new milestone of 3 million rials to the dollar",
+   "url": "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar?traffic_source=rss",
+   "published": "2026-11-29T13:45:06.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n2e61b21130",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "‘War can end tomorrow’: Saudi-led coalition urges Houthis to join UN plan",
+   "url": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan?traffic_source=rss",
+   "published": "2026-11-29T13:40:35.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n057e2865a1",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Security Affairs",
+   "title": "Security Affairs newsletter Round 606 by Pierluigi Paganini – INTERNATIONAL EDITION",
+   "url": "https://securityaffairs.com/204231/security/security-affairs-newsletter-round-606-by-pierluigi-paganini-international-edition.html",
+   "published": "2026-11-29T13:33:48.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nfbcb12a6c8",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "As Houthis advance on Aden, another aid lifeline for Yemen is at risk",
+   "url": "https://www.aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk?traffic_source=rss",
+   "published": "2026-11-29T13:12:25.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nf8e4a0f8d8",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "How to spot online shopping scams like ‘bogus boutiques’ and AI-generated product images",
+   "url": "https://www.marketwatch.com/story/how-to-spot-bogus-boutiques-and-other-black-friday-shopping-scams-86cc182d?mod=mw_rss_topstories",
+   "published": "2026-11-29T12:36:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n165274b9e7",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
+   "url": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
+   "published": "2026-11-29T12:26:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
   {
    "id": "n5d848cfe6c",
    "kind": "news",
@@ -1447,248 +1579,6 @@
    "url": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/",
    "published": "2026-11-26T17:06:55.000Z",
    "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "nad5279f11e",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Two Italians killed by ‘drone strike debris’ in Kuwait",
-   "url": "https://www.aljazeera.com/news/2026/11/26/two-italians-killed-after-iranian-drones-strike-facility-says-kuwait?traffic_source=rss",
-   "published": "2026-11-26T16:32:31.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "nb6bf33fef1",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "Nine injured, three critically, after Bangkok oil refinery explosion",
-   "url": "https://www.bbc.co.uk/news/articles/crx209kwk4kzo?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-11-26T16:21:19.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n17ea7e9dd6",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Remus malware steals Gmail messages via fake Google Sheets extension",
-   "url": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
-   "published": "2026-11-26T15:23:28.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nf5eee8a53f",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-   "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
-   "published": "2026-11-26T15:13:41.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nadc2f0ceeb",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Security Affairs",
-   "title": "Linux/EasyShell: MalwareMustDie Identifies One of the Earliest Publicly Documented RATs Built for LoongArch Linux",
-   "url": "https://securityaffairs.com/204067/malware/linux-easyshell-malwaremustdie-identifies-one-of-the-earliest-publicly-documented-rats-built-for-loongarch-linux.html",
-   "published": "2026-11-26T14:42:59.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "na0f5ba049a",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "This retired professor has reinvented himself — as a Taylor Swift scholar",
-   "url": "https://www.marketwatch.com/story/this-retired-professor-has-reinvented-himself-as-a-taylor-swift-scholar-88456c8d?mod=mw_rss_topstories",
-   "published": "2026-11-26T14:35:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n8a1344b187",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "SOCRadar blog",
-   "title": "1Password Breach Traced to Hijacked Employee GitHub Account",
-   "url": "https://socradar.io/blog/1password-breach-employee-github-account/",
-   "published": "2026-11-26T11:01:14.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n82568982e7",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Hackread",
-   "title": "905,672 Characters Under Black Rectangles: Why a Qualified Signature Can’t Vouch for a GDPR Export",
-   "url": "https://hackread.com/905672-characters-qualified-signature-gdpr-export/",
-   "published": "2026-11-26T10:46:47.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n438eb04604",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Futures point to Black Friday gains for Wall Street as global markets welcome U.S. resilience.",
-   "url": "https://www.marketwatch.com/story/futures-point-to-black-friday-gains-for-wall-street-as-global-markets-welcome-u-s-resilience-ad6bcef2?mod=mw_rss_topstories",
-   "published": "2026-11-26T10:37:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n1df0807b87",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "The tech rout should bottom soon, with a 25% rally for the S&P 500 to follow, says Deutsche Bank",
-   "url": "https://www.marketwatch.com/story/the-tech-rout-should-bottom-soon-with-a-25-rally-for-the-s-p-500-to-follow-says-deutsche-bank-c9070bf6?mod=mw_rss_topstories",
-   "published": "2026-11-26T10:11:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n8c9e3c49e1",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Ukraine drone attack kills five in Russian-occupied Zaporizhia",
-   "url": "https://www.aljazeera.com/news/2026/11/26/ukraine-drone-attack-kills-five-in-russian-occupied-zaporizhia?traffic_source=rss",
-   "published": "2026-11-26T10:02:09.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n43ac059b54",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "SOCRadar blog",
-   "title": "LostTrust Revival Tied to Eclipse Ransomware Targets US",
-   "url": "https://socradar.io/blog/losttrust-revival-eclipse-ransomware-targets-us/",
-   "published": "2026-11-26T10:00:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n08c2500833",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Security Affairs",
-   "title": "1Password Hacked: Customer Names and Emails Copied, Vaults Untouched",
-   "url": "https://securityaffairs.com/204031/cyber-crime/1password-hacked-customer-names-and-emails-copied-vaults-untouched.html",
-   "published": "2026-11-26T09:42:47.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n41b012339c",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Explosion rocks Bangkok oil depot",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/26/explosion-rocks-bangkok-oil-depot?traffic_source=rss",
-   "published": "2026-11-26T09:30:24.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "necfd160b2e",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Hackread",
-   "title": "Hackers used Hugging Face’s AI site builder to create fake Microsoft login pages",
-   "url": "https://hackread.com/hackers-hugging-face-ai-site-builder-fake-microsoft-login-pages/",
-   "published": "2026-11-26T09:28:59.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n37e152d36e",
-   "kind": "news",
-   "group": "cyber",
-   "source": "SecurityWeek",
-   "title": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
-   "url": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/",
-   "published": "2026-11-26T09:12:26.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n1036914e2c",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Israeli attacks on Gaza kill senior education official, seven other people",
-   "url": "https://www.aljazeera.com/news/2026/11/26/israeli-attacks-on-gaza-kill-senior-education-official-seven-other-people?traffic_source=rss",
-   "published": "2026-11-26T09:00:06.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n637f48bd1d",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Why has North Korea expelled a Swiss diplomat from Pyongyang?",
-   "url": "https://www.aljazeera.com/news/2026/11/26/why-has-north-korea-expelled-a-swiss-diplomat-from-pyongyang?traffic_source=rss",
-   "published": "2026-11-26T08:54:49.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nd884ab18e2",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Seven injured in explosion at oil facility in Thailand’s Bangkok",
-   "url": "https://www.aljazeera.com/news/2026/11/26/explosion-occurs-at-oil-facility-in-thailands-bangkok?traffic_source=rss",
-   "published": "2026-11-26T08:49:20.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n84ce059e91",
-   "kind": "news",
-   "group": "cyber",
-   "source": "SecurityWeek",
-   "title": "1Password Breach Exposes Customer Data, Internal Source Code",
-   "url": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/",
-   "published": "2026-11-26T08:32:10.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n147563583b",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Ms Rachel on Gaza: ‘everybody should speak out’",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/26/ms-rachel-on-gaza-everybody-should-speak?traffic_source=rss",
-   "published": "2026-11-26T08:29:53.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "ndd168b1ec4",
-   "kind": "news",
-   "group": "cyber",
-   "source": "Dark Reading",
-   "title": "Cyprus Becomes Espionage Target for Iranian Hackers",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
-   "published": "2026-11-26T08:00:00.000Z",
-   "severity": "normal",
    "verified": true
   }
  ]
