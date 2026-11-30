@@ -1,490 +1,614 @@
 {
  "date": "2026-11-30",
  "edition": 259,
- "compiled": "2026-11-30T09:18:20.508Z",
+ "compiled": "2026-11-30T22:47:24.163Z",
  "model": "gpt-6-luna",
  "items": [
   {
-   "id": "5d885b0f56",
+   "id": "abe2cb94c3",
+   "section": "cyber",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "snippet": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\"> <p>CISA has added two new vulnerabilities to its <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exp",
+   "published": "2026-11-30T12:00:00.000Z",
+   "also": [],
+   "score": 1.68,
+   "t": "2026-11-30",
+   "summary": "CISA says it added two vulnerabilities to its Known Exploited Vulnerabilities Catalog.",
+   "why": "Check the catalog and assess whether affected systems need remediation.",
+   "tags": [
+    "CISA",
+    "vulnerabilities",
+    "catalog"
+   ],
+   "ai": true
+  },
+  {
+   "id": "cf153f4c07",
+   "section": "cyber",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+   "snippet": "<h2><strong>Purpose</strong></h2> <p>CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are large language model (LLM)-driven",
+   "published": "2026-11-30T12:00:00.000Z",
+   "also": [],
+   "score": 1.68,
+   "t": "2026-11-30",
+   "summary": "CISA says cyber threat actors are using agentic offensive frameworks to increase the speed and scale of intrusions.",
+   "why": "Review detection and response plans for signs of faster, scaled intrusion activity.",
+   "tags": [
+    "CISA",
+    "agentic frameworks",
+    "intrusions"
+   ],
+   "ai": true
+  },
+  {
+   "id": "6da5018ecf",
+   "section": "cyber",
+   "source": "Unit 42",
+   "weight": 0.7,
+   "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
+   "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
+   "snippet": "We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS). The post The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting appeared first on Unit 42 .",
+   "published": "2026-11-30T22:00:04.000Z",
+   "also": [],
+   "score": 1.68,
+   "image": "/img/news/6da5018ecf.webp",
+   "t": "2026-11-30",
+   "summary": "Unit 42 says it identified a campaign targeting internet-exposed industrial control systems.",
+   "why": "Check whether industrial control systems are exposed to the internet.",
+   "tags": [
+    "industrial control systems",
+    "campaign"
+   ],
+   "ai": true
+  },
+  {
+   "id": "54d68ac6d4",
    "section": "cyber",
    "source": "BleepingComputer",
    "weight": 0.6,
-   "title": "easyDNS data breach exposes customer personal info, AWS keys",
-   "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-   "snippet": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
-   "published": "2026-11-30T08:53:56.000Z",
+   "title": "Turnitin confirms student data exposed in education platform breach",
+   "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+   "snippet": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
+   "published": "2026-11-30T21:26:26.000Z",
    "also": [],
-   "score": 1.59,
-   "image": "/img/news/5d885b0f56.webp",
+   "score": 1.57,
+   "image": "/img/news/54d68ac6d4.webp",
    "t": "2026-11-30",
-   "summary": "easyDNS says attackers breached its AWS account and stole some customers’ personal information and AWS keys.",
-   "why": "Check AWS credentials and review access to customer information.",
+   "summary": "Turnitin says threat actors accessed certain systems without authorization between October 1 and November 23.",
+   "why": "Review exposure and access controls for systems holding education platform data.",
    "tags": [
-    "AWS keys",
+    "Turnitin",
+    "data exposure",
+    "education"
+   ],
+   "ai": true
+  },
+  {
+   "id": "2def65af9a",
+   "section": "cyber",
+   "source": "The Record",
+   "weight": 0.6,
+   "title": "Google to stop blocking search history for users who opt not to share it for AI training",
+   "url": "https://therecord.media/google-allows-search-history-users-opt-out-ai-training",
+   "snippet": "Since the summer, Google users who didn't want their search results to train AI have lost those results. After protests, the company says it has a new, user-friendly policy.",
+   "published": "2026-11-30T21:30:00.000Z",
+   "also": [],
+   "score": 1.57,
+   "image": "/img/news/2def65af9a.webp",
+   "t": "2026-11-30",
+   "summary": "Google says it has a new policy for users who opt not to share search results for AI training.",
+   "why": "Review how user privacy choices affect the handling of search history.",
+   "tags": [
+    "Google",
+    "search history",
+    "AI training"
+   ],
+   "ai": true
+  },
+  {
+   "id": "b4ac4b6412",
+   "section": "cyber",
+   "source": "The Record",
+   "weight": 0.6,
+   "title": "Ghana warns of cyberattacks on financial system amid banking disruptions",
+   "url": "https://therecord.media/ghana-cyberattack-financial-system",
+   "snippet": "Ghana’s financial system is facing multiple cybersecurity incidents that have impacted dozens of banks, the country’s central bank warned.",
+   "published": "2026-11-30T21:15:00.000Z",
+   "also": [],
+   "score": 1.57,
+   "image": "/img/news/b4ac4b6412.webp",
+   "t": "2026-11-30",
+   "summary": "Ghana’s central bank warns of multiple cybersecurity incidents affecting dozens of banks.",
+   "why": "Financial defenders should review incident readiness and service continuity.",
+   "tags": [
+    "Ghana",
+    "financial system",
+    "cyberattacks"
+   ],
+   "ai": true
+  },
+  {
+   "id": "673003d00d",
+   "section": "cyber",
+   "source": "BleepingComputer",
+   "weight": 0.6,
+   "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+   "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+   "snippet": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
+   "published": "2026-11-30T20:18:59.000Z",
+   "also": [],
+   "score": 1.55,
+   "image": "/img/news/673003d00d.webp",
+   "t": "2026-11-30",
+   "summary": "Retailer dm says customer information was exposed in a breach at Bazaarvoice, a third-party service it uses.",
+   "why": "Review third-party data handling and customer information exposure.",
+   "tags": [
+    "dm",
+    "Bazaarvoice",
     "data breach"
    ],
    "ai": true
   },
   {
-   "id": "53c93a9854",
-   "section": "cyber",
-   "source": "The Hacker News",
-   "weight": 0.5,
-   "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-   "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-   "snippet": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exposed folder containi",
-   "published": "2026-11-30T08:51:11.000Z",
-   "also": [],
-   "score": 1.49,
-   "image": "/img/news/53c93a9854.webp",
-   "t": "2026-11-30",
-   "summary": "Researchers describe Godfather Tech, Android malware designed to impersonate banks and crypto and payment platforms.",
-   "why": "Review mobile defenses for banking and cryptocurrency impersonation threats.",
-   "tags": [
-    "Android malware",
-    "banks",
-    "crypto"
-   ],
-   "ai": true
-  },
-  {
-   "id": "9413ce11cc",
-   "section": "cyber",
-   "source": "SecurityWeek",
-   "weight": 0.5,
-   "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
-   "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
-   "snippet": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack. The post UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack appeared first on SecurityWeek .",
-   "published": "2026-11-30T08:22:53.000Z",
-   "also": [],
-   "score": 1.48,
-   "image": "/img/news/9413ce11cc.webp",
-   "t": "2026-11-30",
-   "summary": "The UK Department for Work and Pensions took its systems offline due to a deliberate cyberattack.",
-   "why": "Consider how essential services maintain operations when systems are taken offline.",
-   "tags": [
-    "cyberattack",
-    "systems offline"
-   ],
-   "ai": true
-  },
-  {
-   "id": "3d5994da43",
-   "section": "cyber",
-   "source": "The Hacker News",
-   "weight": 0.5,
-   "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-   "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-   "snippet": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. \"An E",
-   "published": "2026-11-30T05:46:07.000Z",
-   "also": [],
-   "score": 1.43,
-   "image": "/img/news/3d5994da43.webp",
-   "t": "2026-11-30",
-   "summary": "A disclosed Erlang/OTP TLS client flaw could let attackers impersonate legitimate servers and intercept encrypted communication.",
-   "why": "Check whether Erlang/OTP TLS clients need remediation for server impersonation and interception risk.",
-   "tags": [
-    "Erlang/OTP",
-    "TLS",
-    "interception"
-   ],
-   "ai": true
-  },
-  {
-   "id": "53118325ee",
-   "section": "cyber",
-   "source": "Help Net Security",
-   "weight": 0.4,
-   "title": "Zurich’s CISO on Microsoft 365, rogue AI projects and 3 a.m. incidents",
-   "url": "https://www.helpnetsecurity.com/2026/11/30/rene-christian-gehlen-city-of-zurich-cybersecurity/",
-   "snippet": "In this Help Net Security interview, René Christian Gehlen, CISO for the City of Zürich, explains how a city whose security team works with police, hospitals and public transport decides where security money goes. He talks about risk-based budgeting, plans to test an open-source alternative to Microsoft 365, and how in",
-   "published": "2026-11-30T07:31:22.000Z",
-   "also": [],
-   "score": 1.36,
-   "image": "/img/news/53118325ee.webp",
-   "t": "2026-11-30",
-   "summary": "Zürich’s CISO discusses security budgeting and work with police, hospitals and public transport, as well as Microsoft 365 and rogue AI projects.",
-   "why": "Consider how risk-based budgeting supports security across connected public services.",
-   "tags": [
-    "risk-based budgeting",
-    "Microsoft 365"
-   ],
-   "ai": true
-  },
-  {
-   "id": "308363ee45",
-   "section": "cyber",
-   "source": "Help Net Security",
-   "weight": 0.4,
-   "title": "Why the current security turmoil is CISOs’ best opportunity in years",
-   "url": "https://www.helpnetsecurity.com/2026/11/30/ciso-cybersecurity-strategy-opportunity/",
-   "snippet": "Looking at recent headlines and news coverage, it is no wonder that many CISOs are feeling under pressure. Faced with the current tsunami of security breaches, supply chain issues, AI hacking tools, and the seemingly endless critical vulnerabilities, those of us working in cybersecurity have the following options open ",
-   "published": "2026-11-30T06:00:43.000Z",
-   "also": [],
-   "score": 1.33,
-   "image": "/img/news/308363ee45.webp",
-   "t": "2026-11-30",
-   "summary": "The article describes pressure on CISOs amid breaches, supply chain issues, AI hacking tools and critical vulnerabilities.",
-   "why": "Use the pressures described to reassess security priorities and resourcing.",
-   "tags": [
-    "supply chain",
-    "AI hacking tools"
-   ],
-   "ai": true
-  },
-  {
-   "id": "f2a82614b2",
-   "section": "cyber",
-   "source": "Help Net Security",
-   "weight": 0.4,
-   "title": "Building a SOC team that stays means giving analysts a career path",
-   "url": "https://www.helpnetsecurity.com/2026/11/30/soc-team-retention-video/",
-   "snippet": "In this Help Net Security video, Doron Davidson, General Manager of CyberProof, explains how to build a SOC team people stay on. He says retention is not mainly an HR problem. Analysts leave when they stop learning, stop growing, or lose trust in management. Davidson describes three stages. First, in traditional SOCs, ",
-   "published": "2026-11-30T05:30:22.000Z",
-   "also": [],
-   "score": 1.32,
-   "image": "/img/news/f2a82614b2.webp",
-   "t": "2026-11-30",
-   "summary": "Doron Davidson says SOC analysts are more likely to stay when they can learn and grow and trust management.",
-   "why": "Consider career development as part of sustaining SOC capacity.",
-   "tags": [
-    "SOC",
-    "career path"
-   ],
-   "ai": true
-  },
-  {
-   "id": "b6e39987b6",
-   "section": "cyber",
-   "source": "Help Net Security",
-   "weight": 0.4,
-   "title": "Hottest cybersecurity open-source tools of the month: November 2026",
-   "url": "https://www.helpnetsecurity.com/2026/11/30/hottest-cybersecurity-open-source-tools-of-the-month-november-2026/",
-   "snippet": "Presented here is a curated selection of noteworthy open-source cybersecurity solutions that have drawn recognition for their ability to enhance security postures across diverse settings. Fireperf: Open-source network testing tool for firewalls and routers The IPFire project has released fireperf, an open-source measur",
-   "published": "2026-11-30T05:00:04.000Z",
-   "also": [],
-   "score": 1.31,
-   "image": "/img/news/b6e39987b6.webp",
-   "t": "2026-11-30",
-   "summary": "The article presents a selection of open-source cybersecurity solutions, including Fireperf, a network testing tool for firewalls and routers.",
-   "why": "Assess whether network testing tools fit existing firewall and router checks.",
-   "tags": [
-    "open-source",
-    "Fireperf",
-    "network testing"
-   ],
-   "ai": true
-  },
-  {
-   "id": "81aea01556",
-   "section": "cyber",
-   "source": "Microsoft Security",
-   "weight": 0.6,
-   "title": "Defending against ARTEX with Microsoft Perception",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
-   "snippet": "ARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes. The post Defending against ARTEX with Microsoft Perception appeared first on Microsoft Security Blog .",
-   "published": "2026-11-29T18:15:41.000Z",
-   "also": [],
-   "score": 1.29,
-   "image": "/img/news/81aea01556.webp",
-   "t": "2026-11-30",
-   "summary": "Microsoft says Perception turns an ARTEX threat article into exposure checks, detections, and prioritized fixes for attacks it describes as machine-speed.",
-   "why": "Check exposures, detections, and prioritized fixes against the threat information available to your team.",
-   "tags": [
-    "ARTEX",
-    "exposure checks",
-    "detections"
-   ],
-   "ai": true
-  },
-  {
-   "id": "00939d404e",
+   "id": "852a324e96",
    "section": "cyber",
    "source": "BleepingComputer",
    "weight": 0.6,
-   "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-   "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-   "snippet": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
-   "published": "2026-11-29T15:16:42.000Z",
+   "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+   "snippet": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+   "published": "2026-11-30T16:20:14.000Z",
    "also": [],
-   "score": 1.22,
-   "image": "/img/news/00939d404e.webp",
-   "t": "2026-11-29",
-   "summary": "New Balance Japan says a third-party breach exposed 3.74 million customer records from its online store.",
-   "why": "Check third-party access and investigate whether customer data was exposed.",
-   "tags": [
-    "third-party breach",
-    "customer records"
-   ],
-   "ai": true
-  },
-  {
-   "id": "5d0ce8e83a",
-   "section": "warfare",
-   "source": "War on the Rocks",
-   "weight": 0.6,
-   "title": "The Anatomy of a Near Miss in the AI Era: When and How Algorithms Will Go Wrong in National Security",
-   "url": "https://warontherocks.com/the-anatomy-of-a-near-miss-in-the-ai-era-when-and-how-algorithms-will-go-wrong-in-national-security/",
-   "snippet": "In spring 2026, during hostilities with Iran, an erroneous AI-assisted assessment brought U.S. forces close to boarding a Chinese ship in the Middle East. According to CNN‘s reporting, an analyst used a chatbot to combine open-source and classified intelligence, then used AI to format a report incorrectly identifying n",
-   "published": "2026-11-30T08:30:13.000Z",
-   "also": [],
-   "score": 1.58,
-   "image": "/img/news/5d0ce8e83a.webp",
+   "score": 1.47,
+   "image": "/img/news/852a324e96.webp",
    "t": "2026-11-30",
-   "summary": "The article describes an erroneous AI-assisted assessment that, according to CNN reporting, brought U.S. forces close to boarding a Chinese ship.",
-   "why": "The account highlights how AI-assisted assessments can affect operational decisions.",
+   "summary": "BleepingComputer reports active exploitation of a critical WP Rocket flaw that allows arbitrary PHP code execution on WordPress sites.",
+   "why": "Check WP Rocket installations and address the reported flaw.",
    "tags": [
-    "AI-assisted assessment",
-    "national security"
+    "WP Rocket",
+    "WordPress",
+    "PHP"
    ],
    "ai": true
   },
   {
-   "id": "fc89ddd901",
-   "section": "warfare",
-   "source": "War on the Rocks",
+   "id": "36ca70b15e",
+   "section": "cyber",
+   "source": "The Record",
    "weight": 0.6,
-   "title": "Robot Scaling Needs Allied Industrial Cooperation, Not Just Onshoring",
-   "url": "https://warontherocks.com/cogs-of-war/robot-scaling-needs-allied-industrial-cooperation-not-just-onshoring/",
-   "snippet": "On Oct. 28, the White House announced the long-awaited results of last year’s Section 232 investigation into robotics and industrial machinery. Finding that the United States relies on imports for most of its robots and machine tools, the investigation determined that reliance “poses risks to the United States industri",
-   "published": "2026-11-30T08:00:53.000Z",
+   "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
+   "url": "https://therecord.media/cyberattack-college-board-ai",
+   "snippet": "The nonprofit behind the SAT and AP exams suffered a cyberattack involving hackers using “sophisticated AI tools.”",
+   "published": "2026-11-30T16:45:00.000Z",
+   "also": [],
+   "score": 1.47,
+   "image": "/img/news/36ca70b15e.webp",
+   "t": "2026-11-30",
+   "summary": "College Board says its cyberattack involved hackers using sophisticated AI tools to breach user accounts.",
+   "why": "Review account protections and monitor for suspicious access.",
+   "tags": [
+    "College Board",
+    "AI tools",
+    "accounts"
+   ],
+   "ai": true
+  },
+  {
+   "id": "8ba2d9ec8f",
+   "section": "cyber",
+   "source": "The Record",
+   "weight": 0.6,
+   "title": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
+   "url": "https://therecord.media/kazakhstan-bilimclass-second-breach",
+   "snippet": "The widely used Kazakh education software BilimClass suffered a breach over the weekend that briefly prompted a shutdown.",
+   "published": "2026-11-30T15:55:00.000Z",
+   "also": [],
+   "score": 1.46,
+   "image": "/img/news/8ba2d9ec8f.webp",
+   "t": "2026-11-30",
+   "summary": "BilimClass, a widely used Kazakh education platform, suffered a breach that briefly prompted a shutdown.",
+   "why": "Education platform operators should review incident response and service recovery.",
+   "tags": [
+    "BilimClass",
+    "education",
+    "breach"
+   ],
+   "ai": true
+  },
+  {
+   "id": "4fbde6d381",
+   "section": "warfare",
+   "source": "The War Zone",
+   "weight": 0.6,
+   "title": "First Image Of Mysterious Chinese Naval Ship",
+   "url": "https://www.twz.com/news-features/new-exotic-chinese-trimaran-naval-ship-caught-on-satellite-imagery",
+   "snippet": "A satellite image of one of China's largest shipyards gives us our first glimpse of the exotic trimaran vessel. The post First Image Of Mysterious Chinese Naval Ship appeared first on TWZ .",
+   "published": "2026-11-30T22:40:37.000Z",
+   "also": [],
+   "score": 1.6,
+   "image": "/img/news/4fbde6d381.webp",
+   "t": "2026-11-30",
+   "summary": "A satellite image of a Chinese shipyard offers a first glimpse of an unusual trimaran vessel.",
+   "why": "The image provides geospatial evidence for assessing a naval vessel’s design.",
+   "tags": [
+    "satellite image",
+    "shipyard",
+    "trimaran"
+   ],
+   "ai": true
+  },
+  {
+   "id": "a7cf85b5cc",
+   "section": "warfare",
+   "source": "The War Zone",
+   "weight": 0.6,
+   "title": "Pentagon Needs Billions For Munitions Storage Bunkers For All The New Weapons It’s Building",
+   "url": "https://www.twz.com/air/pentagon-needs-billions-for-munitions-storage-bunkers-for-all-the-new-weapons-its-building",
+   "snippet": "The U.S. is trying to refill and expand its weapons stockpile and it needs bunkers that aren't crumbling, and more of them, to store all of it. The post Pentagon Needs Billions For Munitions Storage Bunkers For All The New Weapons It’s Building appeared first on TWZ .",
+   "published": "2026-11-30T22:12:58.000Z",
+   "also": [],
+   "score": 1.59,
+   "image": "/img/news/a7cf85b5cc.webp",
+   "t": "2026-11-30",
+   "summary": "The U.S. is seeking to refill and expand its weapons stockpile and needs more munitions storage bunkers.",
+   "why": "Storage capacity is an operational requirement for expanding weapons stockpiles.",
+   "tags": [
+    "munitions",
+    "bunkers",
+    "stockpile"
+   ],
+   "ai": true
+  },
+  {
+   "id": "2c5fcb41f7",
+   "section": "warfare",
+   "source": "The War Zone",
+   "weight": 0.6,
+   "title": "High-Speed Compound Version Of China’s Z-20 Black Hawk Clone Breaks Cover",
+   "url": "https://www.twz.com/air/high-speed-compound-version-of-chinas-z-20-black-hawk-clone-breaks-cover",
+   "snippet": "Several new rotorcraft have been spotted ahead of Airshow China 2026, highlighting China’s interest in faster and increasingly autonomous vertical-lift aircraft. The post High-Speed Compound Version Of China’s Z-20 Black Hawk Clone Breaks Cover appeared first on TWZ .",
+   "published": "2026-11-30T21:06:37.000Z",
    "also": [],
    "score": 1.57,
-   "image": "/img/news/fc89ddd901.webp",
+   "image": "/img/news/2c5fcb41f7.webp",
    "t": "2026-11-30",
-   "summary": "The article says a White House investigation found the United States relies on imports for most robots and machine tools, and calls for allied industrial cooperation.",
-   "why": "Robot production links industrial cooperation and supply dependence to military technology.",
+   "summary": "New rotorcraft sightings highlight China’s interest in faster and increasingly autonomous vertical-lift aircraft.",
+   "why": "Speed and autonomy are relevant to the evolving role of vertical-lift aircraft.",
    "tags": [
-    "robots",
-    "industrial cooperation",
-    "imports"
+    "rotorcraft",
+    "autonomy",
+    "vertical-lift"
    ],
    "ai": true
   },
   {
-   "id": "51dbc7f287",
+   "id": "50663642fa",
    "section": "warfare",
-   "source": "Naval News",
-   "weight": 0.5,
-   "title": "Russian Mediterranean Convoy Turns Back, Cryptographic Gear Abandoned",
-   "url": "https://www.navalnews.com/naval-news/2026/11/russian-mediterranean-convoy-turns-back/",
-   "snippet": "A Russian Mediterranean convoy escorted by frigate Admiral Golovko has turned back after the Benghazi strike, with cryptographic gear left unrecovered. The post Russian Mediterranean Convoy Turns Back, Cryptographic Gear Abandoned appeared first on Naval News .",
-   "published": "2026-11-29T12:39:36.000Z",
+   "source": "War on the Rocks",
+   "weight": 0.6,
+   "title": "Bold Abroad, Guarded at Home: Understanding the Two Zelenskys",
+   "url": "https://warontherocks.com/bold-abroad-guarded-at-home-understanding-the-two-zelenskys/",
+   "snippet": "Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and analysis from across the political spectrum, only for War on the Rocks members. Each week, we bring you a curated selection of articles from Ukrainian media offering insight into how Ukrainians themselves debate the issues shaping their country",
+   "published": "2026-11-30T19:15:37.000Z",
    "also": [],
-   "score": 1.07,
-   "image": "/img/news/51dbc7f287.webp",
-   "t": "2026-11-29",
-   "summary": "Naval News reports that a Russian Mediterranean convoy turned back after the Benghazi strike, leaving cryptographic gear unrecovered.",
-   "why": "The reported loss of cryptographic gear has operational and information-security relevance.",
+   "score": 1.53,
+   "image": "/img/news/50663642fa.webp",
+   "t": "2026-11-30",
+   "summary": "War on the Rocks presents a weekly selection of Ukrainian media commentary and analysis.",
+   "why": "The digest offers a view of commentary across Ukraine’s political spectrum.",
    "tags": [
-    "convoy",
-    "cryptographic gear"
+    "Ukraine",
+    "commentary",
+    "analysis"
    ],
    "ai": true
   },
   {
-   "id": "bd0f7686b1",
+   "id": "27a2e075e3",
    "section": "warfare",
-   "source": "Naval News",
-   "weight": 0.5,
-   "title": "Russian Navy Commissions First Tsirkon-Capable Yasen-M Submarine Perm",
-   "url": "https://www.navalnews.com/naval-news/2026/11/russian-navy-commissions-yasen-m-submarine-perm/",
-   "snippet": "The Russian Navy has commissioned the Yasen-M submarine Perm at Sevmash, the first Project 885M boat built to fire 3M22 Tsirkon hypersonic missiles. The post Russian Navy Commissions First Tsirkon-Capable Yasen-M Submarine Perm appeared first on Naval News .",
-   "published": "2026-11-29T08:39:03.000Z",
+   "source": "The War Zone",
+   "weight": 0.6,
+   "title": "Ukraine Shows One Of Its Most Prized Weapons For The First Time",
+   "url": "https://www.twz.com/air/ukraine-shows-one-of-its-most-prized-weapons-for-the-first-time",
+   "snippet": "Equipped with Erieye radar, the Saab 340 is a big force multiplier when it comes to shooting down Russia's notorious long-range drones and cruise missiles. The post Ukraine Shows One Of Its Most Prized Weapons For The First Time appeared first on TWZ .",
+   "published": "2026-11-30T19:05:08.000Z",
    "also": [],
-   "score": 0.99,
-   "image": "/img/news/bd0f7686b1.webp",
-   "t": "2026-11-29",
-   "summary": "Naval News says the Russian Navy commissioned the Yasen-M submarine Perm, the first Project 885M boat built to fire 3M22 Tsirkon hypersonic missiles.",
-   "why": "The submarine’s Tsirkon capability adds a hypersonic missile platform to the Russian Navy.",
+   "score": 1.52,
+   "image": "/img/news/27a2e075e3.webp",
+   "t": "2026-11-30",
+   "summary": "Ukraine showed a Saab 340 equipped with Erieye radar, described as a force multiplier against long-range drones and cruise missiles.",
+   "why": "Airborne radar is presented as relevant to countering drones and cruise missiles.",
    "tags": [
-    "Yasen-M",
-    "Tsirkon",
-    "submarine"
+    "Saab 340",
+    "Erieye radar",
+    "drones"
    ],
    "ai": true
   },
   {
-   "id": "a601868c00",
+   "id": "7ff9b30f4d",
+   "section": "warfare",
+   "source": "Breaking Defense",
+   "weight": 0.6,
+   "title": "Italy assessing the M-346F light fighter for drone warfare",
+   "url": "https://breakingdefense.com/2026/11/italy-assessing-the-m-346f-light-fighter-for-drone-warfare/",
+   "snippet": "Several defense manufacturers have positioned their lighter fighters and turboprop aircraft as suitable for counter-drone warfare to offer militaries a cheaper alternative to countering slower-moving aerial targets.",
+   "published": "2026-11-30T18:47:28.000Z",
+   "also": [],
+   "score": 1.52,
+   "image": "/img/news/7ff9b30f4d.webp",
+   "t": "2026-11-30",
+   "summary": "Defense manufacturers are positioning lighter fighters and turboprop aircraft as lower-cost options for countering slower aerial targets.",
+   "why": "The aircraft are presented as potential alternatives for counter-drone missions.",
+   "tags": [
+    "counter-drone",
+    "light fighters",
+    "aircraft"
+   ],
+   "ai": true
+  },
+  {
+   "id": "ef33c008ad",
+   "section": "warfare",
+   "source": "Breaking Defense",
+   "weight": 0.6,
+   "title": "Navies shouldn’t watch the sea with their warships alone",
+   "url": "https://breakingdefense.com/2026/11/navies-shouldnt-watch-the-sea-with-their-warships-alone/",
+   "snippet": "[Sponsored] Persistent ISR is an operational task crewed ships are asked to perform constantly, and one that uncrewed systems can increasingly deal with particularly in contested areas.",
+   "published": "2026-11-30T18:19:41.000Z",
+   "also": [],
+   "score": 1.51,
+   "image": "/img/news/ef33c008ad.webp",
+   "t": "2026-11-30",
+   "summary": "Breaking Defense says uncrewed systems can increasingly perform persistent maritime surveillance, including in contested areas.",
+   "why": "Uncrewed systems may support persistent intelligence, surveillance, and reconnaissance at sea.",
+   "tags": [
+    "uncrewed systems",
+    "ISR",
+    "navies"
+   ],
+   "ai": true
+  },
+  {
+   "id": "a1ea54cc42",
+   "section": "warfare",
+   "source": "Breaking Defense",
+   "weight": 0.6,
+   "title": "UAE’s EDGE Group unveils Shaheen drone interceptor",
+   "url": "https://breakingdefense.com/2026/11/uaes-edge-group-unveils-shaheen-drone-interceptor/",
+   "snippet": "“Having completed flight trials, SHAHEEN is designed to protect critical infrastructure, borders and forward positions against hostile drones,” EDGE said in a statement.",
+   "published": "2026-11-30T17:14:00.000Z",
+   "also": [],
+   "score": 1.48,
+   "image": "/img/news/a1ea54cc42.webp",
+   "t": "2026-11-30",
+   "summary": "EDGE says its SHAHEEN drone interceptor has completed flight trials and is designed to protect infrastructure, borders, and forward positions.",
+   "why": "The interceptor is presented as a system for countering hostile drones.",
+   "tags": [
+    "SHAHEEN",
+    "drone interceptor",
+    "EDGE"
+   ],
+   "ai": true
+  },
+  {
+   "id": "2584479bc5",
    "section": "geo",
    "source": "BBC World",
    "weight": 0.6,
-   "title": "Switzerland votes to ease strict arms export rules",
-   "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&amp;at_campaign=rss",
-   "snippet": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
-   "published": "2026-11-29T14:09:46.000Z",
+   "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+   "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&amp;at_campaign=rss",
+   "snippet": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
+   "published": "2026-11-30T19:37:09.000Z",
+   "also": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss"
+    }
+   ],
+   "score": 1.88,
+   "image": "/img/news/2584479bc5.webp",
+   "t": "2026-11-30",
+   "summary": "Lebanon arrested Bassam al-Hassan, a former Syrian general described as having overseen Syria’s chemical weapons programme.",
+   "why": "The arrest connects regional developments with Syria’s chemical weapons programme.",
+   "tags": [
+    "Lebanon",
+    "Syria",
+    "chemical weapons"
+   ],
+   "ai": true
+  },
+  {
+   "id": "f1170f105b",
+   "section": "geo",
+   "source": "The Diplomat",
+   "weight": 0.5,
+   "title": "Why North Korea Expelled a Swiss Diplomat",
+   "url": "https://thediplomat.com/2026/11/why-north-korea-expelled-a-swiss-diplomat/",
+   "snippet": "After Switzerland added a youth camp to its sanctions list, Pyongyang closed the Swiss diplomatic office that had just opened weeks earlier.",
+   "published": "2026-11-30T13:59:00.000Z",
    "also": [
     {
      "source": "DW",
-     "url": "https://www.dw.com/en/neutral-switzerland-narrowly-votes-to-ease-weapons-export-rules/a-80089598?maca=en-rss-en-all-1573-rdf"
+     "url": "https://www.dw.com/en/why-north-korea-expelled-switzerland-s-diplomats/a-80097522?maca=en-rss-en-all-1573-rdf"
     }
    ],
-   "score": 1.55,
-   "image": "/img/news/a601868c00.webp",
-   "t": "2026-11-29",
-   "summary": "The change would allow Swiss arms sales to 36 Western countries even if they are at war; opponents warn it threatens neutrality.",
-   "why": "The proposed rules connect arms exports with Switzerland’s neutrality and its ties to Western countries.",
-   "tags": [
-    "arms exports",
-    "neutrality"
-   ],
-   "ai": true
-  },
-  {
-   "id": "fc808574de",
-   "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Can Shehbaz Sharif’s Moscow visit help Pakistan balance its competing ties?",
-   "url": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties?traffic_source=rss",
-   "snippet": "Sharif’s talks with Putin aim to turn warmer political ties into trade, amid US sanctions and Afghan tensions.",
-   "published": "2026-11-30T08:44:22.000Z",
-   "also": [],
-   "score": 1.49,
-   "image": "/img/news/fc808574de.webp",
+   "score": 1.67,
+   "image": "/img/news/f1170f105b.webp",
    "t": "2026-11-30",
-   "summary": "Sharif’s talks with Putin aim to turn warmer political ties into trade amid US sanctions and Afghan tensions.",
-   "why": "The talks reflect Pakistan’s effort to balance ties amid sanctions and regional tensions.",
+   "summary": "After Switzerland added a youth camp to its sanctions list, Pyongyang closed the Swiss diplomatic office that had recently opened.",
+   "why": "The closure reflects a diplomatic consequence following a sanctions decision.",
    "tags": [
-    "Pakistan",
-    "trade",
-    "Russia"
-   ],
-   "ai": true
-  },
-  {
-   "id": "a7a71acb86",
-   "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Yemen president to continue military operations ‘until Houthis defeated’",
-   "url": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated?traffic_source=rss",
-   "snippet": "Yemeni President Rashad al-Alimi gives updates on ongoing military operations across Marib, Taiz, Saada and Hodeidah.",
-   "published": "2026-11-30T05:41:56.000Z",
-   "also": [],
-   "score": 1.42,
-   "image": "/img/news/a7a71acb86.webp",
-   "t": "2026-11-30",
-   "summary": "Yemeni President Rashad al-Alimi says military operations will continue until the Houthis are defeated, with updates from several regions.",
-   "why": "The named regions indicate the geographic spread of the reported operations.",
-   "tags": [
-    "Yemen",
-    "military operations",
-    "Houthis"
-   ],
-   "ai": true
-  },
-  {
-   "id": "b11e3588cd",
-   "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "PNG leader says he closed Taiwan office to win China’s UN backing",
-   "url": "https://www.aljazeera.com/news/2026/11/30/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing?traffic_source=rss",
-   "snippet": "James Marape also ties the move to Bougainville’s push for independence, ahead of a parliamentary vote on Wednesday.",
-   "published": "2026-11-30T04:47:46.000Z",
-   "also": [],
-   "score": 1.41,
-   "image": "/img/news/b11e3588cd.webp",
-   "t": "2026-11-30",
-   "summary": "James Marape says he closed Taiwan’s office to win China’s UN backing and connects the move to Bougainville’s independence push.",
-   "why": "The account links diplomatic alignment to China’s backing and Bougainville’s political status.",
-   "tags": [
-    "Taiwan",
-    "China",
-    "Bougainville"
-   ],
-   "ai": true
-  },
-  {
-   "id": "3d8c368c30",
-   "section": "geo",
-   "source": "BBC World",
-   "weight": 0.6,
-   "title": "BBQ restaurants are a sign of new wealth in North Korea - but where is the money from?",
-   "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&amp;at_campaign=rss",
-   "snippet": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
-   "published": "2026-11-29T23:19:35.000Z",
-   "also": [],
-   "score": 1.39,
-   "image": "/img/news/3d8c368c30.webp",
-   "t": "2026-11-30",
-   "summary": "The report describes expensive new barbecue restaurants as a sign of a growing consumption class in North Korea, while asking where the money comes from.",
-   "why": "The restaurants are presented as a visible indicator of changing consumption.",
-   "tags": [
+    "Switzerland",
     "North Korea",
-    "consumption"
+    "sanctions"
    ],
    "ai": true
   },
   {
-   "id": "c6cadb6d57",
+   "id": "07374bfffb",
    "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-   "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
-   "snippet": "Iran's navy also says three oil tankers hit mines in the Strait of Hormuz, blaming 'misleading assurances' from the US.",
-   "published": "2026-11-30T03:57:40.000Z",
+   "source": "Atlantic Council",
+   "weight": 0.6,
+   "title": "Kushner interview raises questions over US role in Russia-Ukraine talks",
+   "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/kushner-interview-raises-questions-over-us-role-in-russia-ukraine-talks/",
+   "snippet": "United States Special Envoy Jared Kushner recently sat down with Axel Springer media group CEO Mathias Döpfner for an interview that has raised many questions about the current US approach to Russia-Ukraine peace talks, writes Steven Pifer. The post Kushner interview raises questions over US role in Russia-Ukraine talk",
+   "published": "2026-11-30T21:54:47.000Z",
    "also": [],
-   "score": 1.39,
-   "image": "/img/news/c6cadb6d57.webp",
+   "score": 1.58,
+   "image": "/img/news/07374bfffb.webp",
    "t": "2026-11-30",
-   "summary": "Araghchi says Iran’s proposal to open the Strait of Hormuz is on the table; Iran’s navy says three oil tankers hit mines there.",
-   "why": "The Strait’s shipping and mine reports make the waterway’s security strategically relevant.",
+   "summary": "An interview with U.S. Special Envoy Jared Kushner has raised questions about the U.S. approach to Russia-Ukraine peace talks.",
+   "why": "The story concerns the U.S. role in diplomacy over Russia-Ukraine talks.",
    "tags": [
-    "Strait of Hormuz",
-    "oil tankers",
-    "mines"
+    "Kushner",
+    "Russia-Ukraine",
+    "talks"
    ],
    "ai": true
   },
   {
-   "id": "aa506e579d",
+   "id": "ecacdc3e16",
    "section": "geo",
-   "source": "DW",
-   "weight": 0.4,
-   "title": "Former Philippine President Duterte faces ICC trial over killings during his war on drugs",
-   "url": "https://www.dw.com/en/former-philippine-president-duterte-faces-icc-trial-over-killings-during-his-war-on-drugs/a-80094935?maca=en-rss-en-all-1573-rdf",
-   "snippet": "Victims' families sought justice over a crackdown that killed thousands in the Philippines. While prosecutors accuse Rodrigo Duterte of crimes against humanity, his lawyers dispute the case and his fitness for trial.",
-   "published": "2026-11-30T08:47:00.000Z",
+   "source": "Foreign Policy",
+   "weight": 0.6,
+   "title": "The U.S. Can Work With Small Powers to Counter China",
+   "url": "https://foreignpolicy.com/2026/11/30/small-powers-china-cold-war-aid/",
+   "snippet": "Smartly targeting aid can stymie Beijing’s influence.",
+   "published": "2026-11-30T21:53:42.000Z",
    "also": [],
-   "score": 1.39,
-   "image": "/img/news/aa506e579d.webp",
+   "score": 1.58,
+   "image": "/img/news/ecacdc3e16.webp",
    "t": "2026-11-30",
-   "summary": "Duterte faces an ICC trial over killings during the Philippines’ war on drugs; prosecutors accuse him of crimes against humanity, while his lawyers dispute the case and his fitness for trial.",
-   "why": "The case centers on competing claims about accountability for the crackdown.",
+   "summary": "Foreign Policy argues that targeted aid to small powers can stymie Beijing’s influence.",
+   "why": "The piece frames aid as a tool in strategic competition with China.",
    "tags": [
-    "ICC",
-    "Philippines",
-    "war on drugs"
+    "aid",
+    "small powers",
+    "China"
    ],
    "ai": true
   },
   {
-   "id": "b7c108b59a",
+   "id": "c037930353",
    "section": "geo",
    "source": "BBC World",
    "weight": 0.6,
-   "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-   "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&amp;at_campaign=rss",
-   "snippet": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
-   "published": "2026-11-29T21:25:49.000Z",
+   "title": "Estonia's border shutdown with Russia poses dilemma for families",
+   "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&amp;at_campaign=rss",
+   "snippet": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+   "published": "2026-11-30T22:03:24.000Z",
    "also": [],
-   "score": 1.35,
-   "image": "/img/news/b7c108b59a.webp",
+   "score": 1.58,
+   "image": "/img/news/c037930353.webp",
    "t": "2026-11-30",
-   "summary": "The Houthis say they targeted Saudi gas facilities and Jeddah port. Saudi-led coalition forces say they targeted the Houthi-controlled port of Ras Isa.",
-   "why": "The reported targets and counterclaims make the location of strikes and infrastructure relevant to regional analysis.",
+   "summary": "Estonia has shut road and pedestrian crossings with Russia for at least six months over national security concerns.",
+   "why": "The closures affect cross-border movement and families in the border region.",
    "tags": [
-    "Houthis",
-    "Saudi",
-    "Ras Isa"
+    "Estonia",
+    "Russia",
+    "border"
+   ],
+   "ai": true
+  },
+  {
+   "id": "fb56159277",
+   "section": "geo",
+   "source": "Foreign Policy",
+   "weight": 0.6,
+   "title": "Inside Ukraine’s Underground War",
+   "url": "https://foreignpolicy.com/2026/11/30/ukraine-war-operation-veles-tunnels-underground-pipelines/",
+   "snippet": "A months-long operation saw Ukrainian troops smash through Russian defenses within a former gas pipeline measuring just four feet in diameter.",
+   "published": "2026-11-30T20:32:09.000Z",
+   "also": [],
+   "score": 1.55,
+   "image": "/img/news/fb56159277.webp",
+   "t": "2026-11-30",
+   "summary": "Ukrainian troops reportedly used a former gas pipeline, four feet in diameter, to move through Russian defenses.",
+   "why": "The operation highlights the potential military relevance of underground infrastructure.",
+   "tags": [
+    "Ukraine",
+    "pipeline",
+    "underground"
+   ],
+   "ai": true
+  },
+  {
+   "id": "536d1016bd",
+   "section": "geo",
+   "source": "Atlantic Council",
+   "weight": 0.6,
+   "title": "What a right-wing coalition would really mean for Spain",
+   "url": "https://www.atlanticcouncil.org/dispatches/what-a-right-wing-coalition-would-really-mean-for-spain/",
+   "snippet": "Spain’s election could reshape migration, defense, and transatlantic policies without fundamentally changing Madrid's relationship with Brussels. The post What a right-wing coalition would really mean for Spain appeared first on Atlantic Council .",
+   "published": "2026-11-30T19:05:20.000Z",
+   "also": [],
+   "score": 1.52,
+   "image": "/img/news/536d1016bd.webp",
+   "t": "2026-11-30",
+   "summary": "The Atlantic Council says Spain’s election could reshape migration, defense, and transatlantic policies without fundamentally changing ties with Brussels.",
+   "why": "The election may affect Spain’s policy direction and its role in European relations.",
+   "tags": [
+    "Spain",
+    "election",
+    "policies"
+   ],
+   "ai": true
+  },
+  {
+   "id": "5a9e8e04a7",
+   "section": "geo",
+   "source": "BBC World",
+   "weight": 0.6,
+   "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&amp;at_campaign=rss",
+   "snippet": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
+   "published": "2026-11-30T18:41:40.000Z",
+   "also": [],
+   "score": 1.51,
+   "image": "/img/news/5a9e8e04a7.webp",
+   "t": "2026-11-30",
+   "summary": "Unrwa chief Christian Saunders says a pilot project for an International Stabilisation Force in Gaza could work if done properly.",
+   "why": "The proposal concerns a possible international security role in Gaza.",
+   "tags": [
+    "Gaza",
+    "Unrwa",
+    "stabilisation force"
    ],
    "ai": true
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-125160",
+   "vendor": "TYPO3",
+   "product": "TYPO3 CMS",
+   "name": "TYPO3 CMS Information Disclosure Vulnerability",
+   "added": "2026-11-30",
+   "due": "2026-12-14",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 6.3,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
+  },
+  {
+   "cve": "CVE-2026-61500",
+   "vendor": "Rejetto",
+   "product": "HTTP File Server (HFS)",
+   "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+   "added": "2026-11-30",
+   "due": "2026-12-03",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 9.3,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
+  },
   {
    "cve": "CVE-2026-120705",
    "vendor": "OSGeo",
@@ -604,74 +728,50 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "cvss": 5.3,
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133275"
-  },
-  {
-   "cve": "CVE-2026-133311",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab Weak Authentication Vulnerability",
-   "added": "2026-11-25",
-   "due": "2026-12-09",
-   "ransomware": false,
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "cvss": 5.9,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133311"
-  },
-  {
-   "cve": "CVE-2026-133303",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab XML Injection Vulnerability",
-   "added": "2026-11-25",
-   "due": "2026-11-28",
-   "ransomware": false,
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "cvss": 9,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133303"
   }
  ],
  "run_today": [
-  "Review AWS access and rotate exposed keys where needed.",
-  "Check Android defenses for banking and payment-platform impersonation.",
-  "Identify Erlang/OTP TLS clients and assess whether they need remediation."
+  "Check CISA’s Known Exploited Vulnerabilities Catalog and assess relevant systems.",
+  "Review detection and response coverage for activity using agentic offensive frameworks.",
+  "Identify internet-exposed industrial control systems and check their exposure."
  ],
  "learn": [
   {
    "domain": "cyber",
-   "term": "AWS keys",
-   "explainer": "AWS keys are credentials used to access Amazon Web Services accounts. If exposed, they may let others access the account, so they should be protected and reviewed.",
-   "from_id": "5d885b0f56",
-   "from": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-   "fromSource": "BleepingComputer"
+   "term": "Known Exploited Vulnerabilities Catalog",
+   "explainer": "A catalog maintained by CISA that lists vulnerabilities known to be exploited. The item reports that CISA added two vulnerabilities to it.",
+   "from_id": "abe2cb94c3",
+   "from": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "fromSource": "CISA Advisories"
   },
   {
    "domain": "warfare",
-   "term": "AI-assisted assessment",
-   "explainer": "An AI-assisted assessment is an evaluation made with help from artificial intelligence. In this story, such an assessment contributed to a consequential operational judgment.",
-   "from_id": "5d0ce8e83a",
-   "from": "https://warontherocks.com/the-anatomy-of-a-near-miss-in-the-ai-era-when-and-how-algorithms-will-go-wrong-in-national-security/",
-   "fromSource": "War on the Rocks"
+   "term": "trimaran",
+   "explainer": "A vessel design with three hulls. The story says a satellite image provided a first glimpse of an unusual trimaran vessel at a Chinese shipyard.",
+   "from_id": "4fbde6d381",
+   "from": "https://www.twz.com/news-features/new-exotic-chinese-trimaran-naval-ship-caught-on-satellite-imagery",
+   "fromSource": "The War Zone"
   },
   {
    "domain": "geo",
-   "term": "trade",
-   "explainer": "Trade is the exchange of goods or services. In this story, talks aim to turn warmer political ties between Pakistan and Russia into trade.",
-   "from_id": "fc808574de",
-   "from": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties?traffic_source=rss",
-   "fromSource": "Al Jazeera"
+   "term": "sanctions",
+   "explainer": "Measures imposed by one party that can affect another. In this story, Switzerland added a youth camp to its sanctions list, after which Pyongyang closed a Swiss diplomatic office.",
+   "from_id": "f1170f105b",
+   "from": "https://thediplomat.com/2026/11/why-north-korea-expelled-a-swiss-diplomat/",
+   "fromSource": "The Diplomat"
   }
  ],
  "analysis": {
-  "headline": "Trust, Technology and Strategic Dependencies",
+  "headline": "Signals Across Security, Technology, and Diplomacy",
   "paragraphs": [
-   "The top stories concern decisions made with imperfect visibility: a breach exposed customer information and AWS keys, while an AI-assisted assessment reportedly brought forces close to boarding a ship. The malware report adds another form of impersonation. Across these cases, control of access and confidence in information matter.",
-   "For defenders, the reports suggest practical review points: cloud credentials, mobile banking protections, and vulnerable TLS clients. The UK department’s systems were taken offline after a cyberattack, underscoring that response can affect service availability. The stories do not establish a shared cause, but all make resilience and verification relevant.",
-   "The wider strategic picture includes industrial dependence and contested political choices. The robotics story describes reliance on imports and calls for allied cooperation; other items link trade to political ties and arms exports to neutrality. Analysts should watch how these dependencies and decisions are described, while separating reported claims from established outcomes."
+   "The top stories span a regional arrest, cyber advisories, industrial control system targeting, a naval vessel image, and diplomatic friction. Together, they show how analysts must work across distinct evidence types: official statements, campaign reporting, satellite imagery, and policy decisions.",
+   "For defenders, CISA’s catalog update and warning about agentic offensive frameworks point to practical review of vulnerabilities and intrusion readiness. The reported targeting of internet-exposed industrial control systems adds an operational technology concern. The supplied snippets do not establish a connection among these cyber stories.",
+   "For analysts, the shipyard image offers a geospatial observation, while the North Korea story links a sanctions decision with a diplomatic closure. These accounts suggest the value of separating reported facts from interpretation. Watch for further details in the underlying advisories and reporting; the snippets alone leave important context unspecified."
   ],
   "takeaways": [
-   "Review credentials and verify systems that handle sensitive information.",
-   "Treat AI-assisted assessments as inputs requiring scrutiny.",
-   "Track how industrial dependence and political choices shape security."
+   "Check relevant systems against CISA’s vulnerability catalog.",
+   "Review readiness for faster, scaled intrusions and exposed industrial control systems.",
+   "Distinguish observed evidence from interpretation in imagery and diplomatic reporting."
   ]
  },
  "health": [
@@ -679,7 +779,7 @@
    "name": "CISA Advisories",
    "section": "cyber",
    "ok": true,
-   "n": 0
+   "n": 2
   },
   {
    "name": "Krebs on Security",
@@ -691,43 +791,43 @@
    "name": "BleepingComputer",
    "section": "cyber",
    "ok": true,
-   "n": 3
+   "n": 11
   },
   {
    "name": "The Hacker News",
    "section": "cyber",
    "ok": true,
-   "n": 2
+   "n": 9
   },
   {
    "name": "The Record",
    "section": "cyber",
    "ok": true,
-   "n": 0
+   "n": 5
   },
   {
    "name": "SecurityWeek",
    "section": "cyber",
    "ok": true,
-   "n": 2
+   "n": 6
   },
   {
    "name": "Help Net Security",
    "section": "cyber",
    "ok": true,
-   "n": 5
+   "n": 10
   },
   {
    "name": "Dark Reading",
    "section": "cyber",
    "ok": true,
-   "n": 0
+   "n": 5
   },
   {
    "name": "Unit 42",
    "section": "cyber",
    "ok": true,
-   "n": 0
+   "n": 1
   },
   {
    "name": "Google Threat Intelligence",
@@ -745,25 +845,25 @@
    "name": "Schneier on Security",
    "section": "cyber",
    "ok": true,
-   "n": 0
+   "n": 2
   },
   {
    "name": "War on the Rocks",
    "section": "warfare",
    "ok": true,
-   "n": 2
+   "n": 3
   },
   {
    "name": "The War Zone",
    "section": "warfare",
    "ok": true,
-   "n": 0
+   "n": 4
   },
   {
    "name": "Breaking Defense",
    "section": "warfare",
    "ok": true,
-   "n": 0
+   "n": 3
   },
   {
    "name": "Defense One",
@@ -775,13 +875,13 @@
    "name": "Defense News",
    "section": "warfare",
    "ok": true,
-   "n": 0
+   "n": 4
   },
   {
    "name": "Naval News",
    "section": "warfare",
    "ok": true,
-   "n": 2
+   "n": 3
   },
   {
    "name": "Bellingcat",
@@ -799,7 +899,7 @@
    "name": "UK Ministry of Defence",
    "section": "warfare",
    "ok": true,
-   "n": 0
+   "n": 1
   },
   {
    "name": "International Crisis Group",
@@ -810,20 +910,20 @@
   {
    "name": "Inside GNSS",
    "section": "geo",
-   "ok": true,
-   "n": 0
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "name": "Atlantic Council",
    "section": "geo",
    "ok": true,
-   "n": 2
+   "n": 4
   },
   {
    "name": "Foreign Policy",
    "section": "geo",
    "ok": true,
-   "n": 0
+   "n": 3
   },
   {
    "name": "SpaceNews",
@@ -835,37 +935,37 @@
    "name": "RAND",
    "section": "geo",
    "ok": true,
-   "n": 0
+   "n": 1
   },
   {
    "name": "The Diplomat",
    "section": "geo",
    "ok": true,
-   "n": 0
+   "n": 2
   },
   {
    "name": "SatNews",
    "section": "geo",
    "ok": true,
-   "n": 4
+   "n": 6
   },
   {
    "name": "BBC World",
    "section": "geo",
    "ok": true,
-   "n": 3
+   "n": 6
   },
   {
    "name": "Al Jazeera",
    "section": "geo",
    "ok": true,
-   "n": 7
+   "n": 14
   },
   {
    "name": "DW",
    "section": "geo",
    "ok": true,
-   "n": 5
+   "n": 6
   }
  ]
 }
