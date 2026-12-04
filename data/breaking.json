@@ -1,23 +1,8 @@
 {
- "updated": "2026-12-04T10:00:08.187Z",
+ "updated": "2026-12-04T18:51:34.913Z",
  "health": [
   {
    "name": "CISA Advisories",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "BleepingComputer",
-   "ok": true,
-   "n": 3
-  },
-  {
-   "name": "X cyber",
-   "ok": false,
-   "error": "HTTP 402"
-  },
-  {
-   "name": "The Record",
    "ok": true,
    "n": 0
   },
@@ -27,14 +12,14 @@
    "n": 0
   },
   {
-   "name": "The DFIR Report",
-   "ok": true,
-   "n": 0
+   "name": "X cyber",
+   "ok": false,
+   "error": "HTTP 402"
   },
   {
-   "name": "The Hacker News",
+   "name": "BleepingComputer",
    "ok": true,
-   "n": 3
+   "n": 4
   },
   {
    "name": "BBC World",
@@ -42,24 +27,34 @@
    "n": 2
   },
   {
-   "name": "Al Jazeera",
+   "name": "MarketWatch",
+   "ok": true,
+   "n": 10
+  },
+  {
+   "name": "The Record",
    "ok": true,
    "n": 5
   },
   {
-   "name": "Dark Reading",
+   "name": "The DFIR Report",
    "ok": true,
    "n": 0
   },
   {
-   "name": "MarketWatch",
+   "name": "Al Jazeera",
    "ok": true,
-   "n": 2
+   "n": 7
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "n": 1
   },
   {
    "name": "Hackread",
    "ok": true,
-   "n": 0
+   "n": 3
   },
   {
    "name": "DarkForums",
@@ -67,9 +62,9 @@
    "error": "HTTP 403"
   },
   {
-   "name": "Daily Dark Web",
+   "name": "Dark Reading",
    "ok": true,
-   "n": 0
+   "n": 3
   },
   {
    "name": "SecurityWeek",
@@ -77,12 +72,17 @@
    "n": 2
   },
   {
-   "name": "SOCRadar blog",
+   "name": "Daily Dark Web",
    "ok": true,
    "n": 0
   },
   {
    "name": "Security Affairs",
+   "ok": true,
+   "n": 1
+  },
+  {
+   "name": "SOCRadar blog",
    "ok": true,
    "n": 0
   },
@@ -118,6 +118,391 @@
   }
  ],
  "items": [
+  {
+   "id": "n307f1a9df9",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Hackread",
+   "title": "How to Deploy a Healthcare Fax API Without Exposing Legacy Lines",
+   "url": "https://hackread.com/deploy-healthcare-fax-api-without-expose-legacy-lines/",
+   "published": "2026-12-04T18:49:18.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nf080e9c758",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Why has the stock market’s most famous predictor failed?",
+   "url": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
+   "published": "2026-12-04T18:35:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n1854e7ec57",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+   "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-04T18:34:47.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nb10d790294",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
+   "url": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
+   "published": "2026-12-04T18:33:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n41acb1447e",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "We have $4 million in a traditional 401(k) after 50 years of marriage. How can we avoid an astronomical tax bill?",
+   "url": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+   "published": "2026-12-04T18:30:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ne80a93423e",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging.",
+   "url": "https://www.marketwatch.com/story/kazakh-billionaire-and-chess-chief-hit-with-sec-fraud-charges-his-companys-nasdaq-listed-stock-is-plunging-2b8c2589?mod=mw_rss_topstories",
+   "published": "2026-12-04T18:19:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nf0634c8fd9",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
+   "url": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
+   "published": "2026-12-04T18:16:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n34343cff7b",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Jerusalem Daily: Newborn dies of cold in Gaza",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/jerusalem-daily-newborn-dies-of-cold-in-gaza?traffic_source=rss",
+   "published": "2026-12-04T18:12:02.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n7697a23da5",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+   "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+   "published": "2026-12-04T18:09:49.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n88aa0dd3b9",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Ukraine’s Western allies vow tougher clampdown on Russia’s ‘shadow fleet’",
+   "url": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss",
+   "published": "2026-12-04T18:00:30.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n903f17d5b3",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "This hedge-fund manager says these two stocks could be the real AI play",
+   "url": "https://www.marketwatch.com/story/this-hedge-fund-manager-says-these-two-stocks-could-be-the-real-ai-play-54a57746?mod=mw_rss_topstories",
+   "published": "2026-12-04T17:49:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n8a943787b1",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Israeli army kills six people near southern Syria buffer zone",
+   "url": "https://www.aljazeera.com/news/2026/12/4/israeli-army-kills-at-least-four-people-near-southern-syria-buffer-zone?traffic_source=rss",
+   "published": "2026-12-04T17:37:57.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nd5b6592f62",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Record",
+   "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
+   "url": "https://therecord.media/artificial-intelligence-doj-regulation",
+   "published": "2026-12-04T17:30:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nee26e397d7",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "S&P 500 changes are coming. These companies are top picks to join the index.",
+   "url": "https://www.marketwatch.com/story/s-p-500-changes-are-coming-these-companies-are-top-picks-to-join-the-index-249c9678?mod=mw_rss_topstories",
+   "published": "2026-12-04T17:01:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n58b4fca39b",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+   "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+   "published": "2026-12-04T17:00:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n805432c77f",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Beirut protests intensify as Hezbollah weapons case referred to court",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/beirut-protests-intensify-as-hezbollah-weapons-case-referred-to-court?traffic_source=rss",
+   "published": "2026-12-04T16:59:17.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n8c7df99845",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Record",
+   "title": "DoorDash says AI tools used to steal user data",
+   "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
+   "published": "2026-12-04T16:47:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n64fcb03a73",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "NSA releases unprecedented alert about cyber security",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/nsa-releases-unprecedented-alert-about-cyber-security?traffic_source=rss",
+   "published": "2026-12-04T16:44:09.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n4b3aec1358",
+   "kind": "news",
+   "group": "cyber",
+   "source": "Dark Reading",
+   "title": "November's Outages Are a Resilience Wake-up Call",
+   "url": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
+   "published": "2026-12-04T16:25:19.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n0025e1dfc3",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Benjamin Netanyahu, the man who finally may be leaving power in Israel",
+   "url": "https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel?traffic_source=rss",
+   "published": "2026-12-04T16:16:53.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n7609e1ac96",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+   "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+   "published": "2026-12-04T16:16:11.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n7cf6ead684",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Eisenkot’s party insists Netanyahu must go as Israeli PM offers concessions",
+   "url": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions?traffic_source=rss",
+   "published": "2026-12-04T15:55:12.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "na7370d096d",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Hackread",
+   "title": "Woolworths Confirms Breach of Database With 14 Million Customer Records",
+   "url": "https://hackread.com/woolworths-database-breach-14m-customer-records/",
+   "published": "2026-12-04T15:45:17.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n4edf83fff5",
+   "kind": "news",
+   "group": "cyber",
+   "source": "SecurityWeek",
+   "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+   "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+   "published": "2026-12-04T15:13:53.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n23bfdd1f01",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+   "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+   "published": "2026-12-04T15:00:10.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "na16a22d077",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Record",
+   "title": "Texas investigating cyberattack on state environmental agency",
+   "url": "https://therecord.media/texas-cyberattack-environmental-outage",
+   "published": "2026-12-04T15:00:00.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n7c0dc986ab",
+   "kind": "news",
+   "group": "cyber",
+   "source": "Dark Reading",
+   "title": "Who's Responsible for the AI Agents Running in Your Network?",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
+   "published": "2026-12-04T15:00:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nc3d495e598",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Security Affairs",
+   "title": "Operation Silent Payout: hackers steal $265,000 through legitimate payment systems",
+   "url": "https://securityaffairs.com/204654/cyber-crime/operation-silent-payout-hackers-steal-265000-through-legitimate-payment-systems.html",
+   "published": "2026-12-04T14:45:09.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n1d8e19e466",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+   "published": "2026-12-04T14:15:23.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n04161675e6",
+   "kind": "news",
+   "group": "cyber",
+   "source": "Dark Reading",
+   "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+   "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+   "published": "2026-12-04T14:14:58.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nfe63541689",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Record",
+   "title": "Polish public health institute restricts IT access after cyber incident",
+   "url": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
+   "published": "2026-12-04T14:13:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n9632142edc",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Record",
+   "title": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
+   "url": "https://therecord.media/cryptography-google-chrome-security",
+   "published": "2026-12-04T14:00:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nb077b12cfe",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Hackread",
+   "title": "Top 8 GEO Agencies for Sports & Fitness Brands Winning in AI Search",
+   "url": "https://hackread.com/top-geo-agencies-sports-fitness-brands-ai-search/",
+   "published": "2026-12-04T13:52:54.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n3d04164c61",
+   "kind": "news",
+   "group": "cyber",
+   "source": "SecurityWeek",
+   "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+   "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
+   "published": "2026-12-04T13:18:36.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "na2bf04cb13",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "OpenEMR healthcare software bugs exploited for credential theft",
+   "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+   "published": "2026-12-04T13:05:24.000Z",
+   "severity": "normal",
+   "verified": true
+  },
   {
    "id": "n70b62ed748",
    "kind": "news",
@@ -1479,72 +1864,6 @@
    "title": "Italian security firm fined for alleged secret tracking of workers’ geolocations",
    "url": "https://therecord.media/securitalia-italy-security-company-fined-tracking-workers",
    "published": "2026-12-01T19:25:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nb66418eba9",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "Government systems in Illinois, Alabama taken down after cybersecurity incidents",
-   "url": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
-   "published": "2026-12-01T18:39:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n04125147d0",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Hackread",
-   "title": "CISA Warns AI Agents Are Speeding Up Attacks on US Agencies",
-   "url": "https://hackread.com/cisa-urges-agencies-patch-ai-agents-speed-up-attacks/",
-   "published": "2026-12-01T18:17:46.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n888ac6df25",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "Tech startup founders get FBI warning about emerging crypto theft scam",
-   "url": "https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning",
-   "published": "2026-12-01T18:09:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n5e84e99051",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Canada says AI-driven attack breached its export permit system",
-   "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-   "published": "2026-12-01T18:07:57.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n45b0dd984a",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
-   "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
-   "published": "2026-12-01T17:50:15.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n61ddf8e71a",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-   "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-01T17:47:29.000Z",
    "severity": "normal",
    "verified": true
   }
