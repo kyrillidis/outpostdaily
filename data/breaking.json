@@ -1,8 +1,18 @@
 {
- "updated": "2026-12-05T09:28:11.419Z",
+ "updated": "2026-12-05T18:19:06.037Z",
  "health": [
   {
    "name": "CISA Advisories",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "n": 2
+  },
+  {
+   "name": "The Record",
    "ok": true,
    "n": 0
   },
@@ -12,12 +22,7 @@
    "n": 0
   },
   {
-   "name": "BleepingComputer",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "The Record",
+   "name": "The DFIR Report",
    "ok": true,
    "n": 0
   },
@@ -27,14 +32,9 @@
    "error": "HTTP 402"
   },
   {
-   "name": "The Hacker News",
+   "name": "MarketWatch",
    "ok": true,
-   "n": 2
-  },
-  {
-   "name": "The DFIR Report",
-   "ok": true,
-   "n": 0
+   "n": 10
   },
   {
    "name": "BBC World",
@@ -44,12 +44,12 @@
   {
    "name": "Al Jazeera",
    "ok": true,
-   "n": 4
+   "n": 7
   },
   {
-   "name": "Dark Reading",
+   "name": "The Hacker News",
    "ok": true,
-   "n": 0
+   "n": 1
   },
   {
    "name": "Hackread",
@@ -57,12 +57,7 @@
    "n": 0
   },
   {
-   "name": "MarketWatch",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "SecurityWeek",
+   "name": "Dark Reading",
    "ok": true,
    "n": 0
   },
@@ -72,14 +67,14 @@
    "n": 0
   },
   {
-   "name": "DarkForums",
+   "name": "SecurityWeek",
    "ok": true,
-   "n": 7
+   "n": 0
   },
   {
    "name": "Security Affairs",
    "ok": true,
-   "n": 0
+   "n": 2
   },
   {
    "name": "BreachForums",
@@ -87,14 +82,19 @@
    "n": 0
   },
   {
-   "name": "SOCRadar blog",
+   "name": "DarkForums",
    "ok": true,
-   "n": 0
+   "n": 7
   },
   {
    "name": "X redteam",
    "ok": false,
    "error": "HTTP 402"
+  },
+  {
+   "name": "SOCRadar blog",
+   "ok": true,
+   "n": 0
   },
   {
    "name": "X blueteam",
@@ -118,6 +118,215 @@
   }
  ],
  "items": [
+  {
+   "id": "na14dc45591",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+   "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-05T18:08:07.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nf131b82556",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+   "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+   "published": "2026-12-05T18:01:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nadfec11ac3",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+   "published": "2026-12-05T17:28:53.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n2cff6fcc66",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
+   "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
+   "published": "2026-12-05T17:15:37.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n48eb01f691",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Armed men kill at least 30 in village attacks in central Nigeria",
+   "url": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
+   "published": "2026-12-05T16:51:11.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nc176a5178c",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+   "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+   "published": "2026-12-05T16:01:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nfdb2ddcc09",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
+   "published": "2026-12-05T15:33:49.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nb6f1dab68a",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
+   "url": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
+   "published": "2026-12-05T15:20:01.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n3a40f2d15c",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "GL.iNet admits using reverse shells on routers during breach response",
+   "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "published": "2026-12-05T15:05:15.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n58ad8d5610",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
+   "url": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss",
+   "published": "2026-12-05T15:01:59.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nb4b3cc492c",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
+   "url": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss",
+   "published": "2026-12-05T14:15:48.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n05d8dc7d0b",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Jerusalem Daily: 22,000 tents flooded in Gaza",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza?traffic_source=rss",
+   "published": "2026-12-05T14:15:20.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n09ee055036",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+   "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+   "published": "2026-12-05T14:10:19.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n887b286692",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Security Affairs",
+   "title": "BreachForums leak was copied on handover day in August, not stolen in November",
+   "url": "https://securityaffairs.com/204734/security/breachforums-leak-was-copied-on-handover-day-in-august-not-stolen-in-november.html",
+   "published": "2026-12-05T14:03:53.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n26d1f1b1ce",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
+   "url": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
+   "published": "2026-12-05T13:31:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n71e595fa50",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
+   "url": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
+   "published": "2026-12-05T13:30:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n3e53efd049",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Social Security’s full retirement age is now 67 for everyone — and it may need to change again",
+   "url": "https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605?mod=mw_rss_topstories",
+   "published": "2026-12-05T13:16:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nff91f31ff7",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes",
+   "url": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories",
+   "published": "2026-12-05T13:16:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n8f99484622",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Security Affairs",
+   "title": "Hackers exploit critical JetBrains TeamCity flaw one day after disclosure",
+   "url": "https://securityaffairs.com/204721/hacking/hackers-exploit-critical-jetbrains-teamcity-flaw-one-day-after-disclosure.html",
+   "published": "2026-12-05T12:50:15.000Z",
+   "severity": "normal",
+   "verified": true
+  },
   {
    "id": "fcbed596190",
    "kind": "forum",
@@ -1447,479 +1656,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&amp;at_campaign=rss",
    "published": "2026-12-02T18:22:50.000Z",
    "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "nc1d3fe73ab",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-   "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-   "published": "2026-12-02T18:00:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n2551ca6d0c",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance",
-   "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
-   "published": "2026-12-02T17:55:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n58ff50f879",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Republican and Democratic lawmakers are frustrated with Jensen Huang’s evasiveness. Now they’re grilling Nvidia’s top lawyer.",
-   "url": "https://www.marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46?mod=mw_rss_topstories",
-   "published": "2026-12-02T17:47:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n38a908cfe6",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "Rubio warns Ukraine war risks spreading into other countries",
-   "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-02T17:43:20.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n0b687c80e0",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Will condemnation of Israeli settler attacks change anything?",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/2/will-condemnation-of-israeli-settler-attacks-change-anything-2?traffic_source=rss",
-   "published": "2026-12-02T17:41:56.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n421159bb93",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
-   "url": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
-   "published": "2026-12-02T17:29:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n07641ba79f",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Who is Naftali Bennett, and why is he key to Eisenkot’s bid to lead Israel?",
-   "url": "https://www.aljazeera.com/news/2026/12/2/who-is-naftali-bennett-and-why-is-he-key-to-eisenkots-bid-to-lead-israel?traffic_source=rss",
-   "published": "2026-12-02T17:21:01.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n9527c27fd7",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
-   "published": "2026-12-02T17:18:56.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n67cd948dc1",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Hackread",
-   "title": "Canada’s Military Export Portal Breach Affects About 125,000 Files",
-   "url": "https://hackread.com/canada-military-export-portal-breach-125000-files/",
-   "published": "2026-12-02T17:11:48.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n16aa7a185f",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Witnessing the Wounds: War survivors in Lebanon and Iraq heal through art",
-   "url": "https://www.aljazeera.com/video/al-jazeera-world/2026/12/2/witnessing-the-wounds-war-survivors-in-lebanon-and-iraq-heal-through-art?traffic_source=rss",
-   "published": "2026-12-02T17:00:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n3ca2589ed7",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-   "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-   "published": "2026-12-02T16:15:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nae3478dccd",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "Two children and police officer killed by man in New Jersey",
-   "url": "https://www.bbc.co.uk/news/articles/c8qlqkpr4n0wo?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-02T16:11:27.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n0f3b58006a",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "17 killed in Indonesia’s Papua region in independence anniversary unrest",
-   "url": "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest?traffic_source=rss",
-   "published": "2026-12-02T16:08:12.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "neec77e5451",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "pCloud confirms hackers accessed encrypted password vaults",
-   "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
-   "published": "2026-12-02T16:06:23.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n008b062e3b",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "As US, China deploy weapons into orbit, Is a space war on the horizon?",
-   "url": "https://www.aljazeera.com/news/2026/12/2/as-us-china-deploy-weapons-into-orbit-is-a-space-war-on-the-horizon?traffic_source=rss",
-   "published": "2026-12-02T16:01:06.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n0c15fa727b",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "High mortgage rates are hurting sales of engagement rings, major jeweler says",
-   "url": "https://www.marketwatch.com/story/high-mortgage-rates-are-hurting-sales-of-engagement-rings-major-jeweler-says-fa2a93ee?mod=mw_rss_topstories",
-   "published": "2026-12-02T16:00:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nd59f5535a8",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Yemen’s southern separatists see opening for resurgence after Houthi gains",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/2/yemens-southern-separatists-see-opening-for-resurgence-after-houthi-gains?traffic_source=rss",
-   "published": "2026-12-02T15:58:11.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n174f29bdac",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "At least three children among four killed by roadside bomb in Pakistan",
-   "url": "https://www.aljazeera.com/news/2026/12/2/roadside-bombing-kills-schoolchildren-in-northwest-pakistan?traffic_source=rss",
-   "published": "2026-12-02T15:49:40.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n67b632145e",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "Russian hackers target Kyiv electric utility website amid widespread power outages",
-   "url": "https://therecord.media/russia-kyiv-cyberattack-electricity",
-   "published": "2026-12-02T15:45:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "na3ec891cb2",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-   "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-   "published": "2026-12-02T15:30:43.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n90ac76e5f9",
-   "kind": "news",
-   "group": "cyber",
-   "source": "Krebs on Security",
-   "title": "Lawmakers Probe Data Security at ID Verification Firms",
-   "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-   "published": "2026-12-02T15:17:48.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n22b8ff7004",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Russia says detained Japanese reporter was not operating as a journalist",
-   "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-detained-japanese-reporter-was-not-operating-as-a-journalist?traffic_source=rss",
-   "published": "2026-12-02T15:16:28.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n8a7e9ccbbf",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-   "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-   "published": "2026-12-02T15:15:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nc68ff55f4e",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Several people killed in Russian strike on Ukraine bus station",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/several-people-killed-in-russian-strike-on-ukraine-bus-station?traffic_source=rss",
-   "published": "2026-12-02T15:11:49.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n1a5f0734c1",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Security Affairs",
-   "title": "Java4Shell (CVE-2026-114938): what security teams need to check right now",
-   "url": "https://securityaffairs.com/204548/security/java4shell-cve-2026-114938-what-security-teams-need-to-check-right-now.html",
-   "published": "2026-12-02T15:04:57.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nbe3ee2adc2",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-   "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-   "published": "2026-12-02T14:57:04.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nbe34730964",
-   "kind": "news",
-   "group": "cyber",
-   "source": "Dark Reading",
-   "title": "Artex Flaw Turns Websites into Platforms for Attacker Commands",
-   "url": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
-   "published": "2026-12-02T14:46:10.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n3d611eb81c",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Photos: Winter storm, flooding brings misery to millions in besieged Gaza",
-   "url": "https://www.aljazeera.com/gallery/2026/12/2/photos-thousands-displaced-in-gaza-as-winter-storm-wreaks-havoc?traffic_source=rss",
-   "published": "2026-12-02T14:45:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nf217052a06",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
-   "url": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
-   "published": "2026-12-02T14:43:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n67fd707758",
-   "kind": "news",
-   "group": "cyber",
-   "source": "SecurityWeek",
-   "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
-   "url": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/",
-   "published": "2026-12-02T14:40:38.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n2b5083e27f",
-   "kind": "news",
-   "group": "cyber",
-   "source": "SecurityWeek",
-   "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
-   "url": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
-   "published": "2026-12-02T14:24:38.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nce4ab3fe9f",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Albania uses Israeli drones to curb protests",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/albania-uses-israeli-drones-to-curb-protests?traffic_source=rss",
-   "published": "2026-12-02T14:11:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nafe5aa8706",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "AI cyberattacks are getting more capable, warns UK security institute",
-   "url": "https://therecord.media/uk-aisi-security-tests-openai-gpt6-astra-gpt6-2-astra",
-   "published": "2026-12-02T14:02:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n0a4af33cd4",
-   "kind": "news",
-   "group": "cyber",
-   "source": "SecurityWeek",
-   "title": "2026 CISO Salary Report: Company Size Matters More Than AI",
-   "url": "https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/",
-   "published": "2026-12-02T14:00:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "na04bb0b61f",
-   "kind": "news",
-   "group": "cyber",
-   "source": "SecurityWeek",
-   "title": "Chrome 158 Update Patches 229 Vulnerabilities",
-   "url": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
-   "published": "2026-12-02T13:59:24.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n0cf88a82d7",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
-   "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-02T13:50:57.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n05b31c0225",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "‘The casino has gotten very attractive to people’: Warren Buffett has died at a pivotal moment for the stock market",
-   "url": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories",
-   "published": "2026-12-02T13:40:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nf44e1daaaf",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "German public transportation apps disrupted for week after suspected cyberattack",
-   "url": "https://therecord.media/germany-transit-cyberattack-ticketing-system-disrupted",
-   "published": "2026-12-02T13:39:00.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n4eefd27f19",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-   "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-   "published": "2026-12-02T13:30:23.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n5dc9c8a18f",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Hackread",
-   "title": "pCloud Pass Breach Exposes User Emails and Encrypted Vault Data",
-   "url": "https://hackread.com/pcloud-pass-breach-exposes-user-emails-vault-data/",
-   "published": "2026-12-02T13:24:45.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "nc0a83b3421",
-   "kind": "news",
-   "group": "cyber",
-   "source": "SecurityWeek",
-   "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
-   "url": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
-   "published": "2026-12-02T13:11:38.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n40686c8f4e",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "WhatsApp blocks logins on iPhones running older iOS versions",
-   "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
-   "published": "2026-12-02T13:05:42.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n8cae4ed3a5",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Security Affairs",
-   "title": "TZRat Bypasses Android Protections to Spy on Users",
-   "url": "https://securityaffairs.com/204523/malware/tzrat-bypasses-android-protections-to-spy-on-users.html",
-   "published": "2026-12-02T12:48:31.000Z",
-   "severity": "normal",
    "verified": true
   }
  ]
