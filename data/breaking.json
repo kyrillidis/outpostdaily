@@ -1,11 +1,6 @@
 {
- "updated": "2026-12-05T18:19:06.037Z",
+ "updated": "2026-12-06T00:14:49.751Z",
  "health": [
-  {
-   "name": "CISA Advisories",
-   "ok": true,
-   "n": 0
-  },
   {
    "name": "BleepingComputer",
    "ok": true,
@@ -17,14 +12,9 @@
    "n": 0
   },
   {
-   "name": "Krebs on Security",
+   "name": "BBC World",
    "ok": true,
-   "n": 0
-  },
-  {
-   "name": "The DFIR Report",
-   "ok": true,
-   "n": 0
+   "n": 5
   },
   {
    "name": "X cyber",
@@ -32,29 +22,44 @@
    "error": "HTTP 402"
   },
   {
-   "name": "MarketWatch",
+   "name": "CISA Advisories",
    "ok": true,
-   "n": 10
+   "n": 0
   },
   {
-   "name": "BBC World",
+   "name": "Krebs on Security",
    "ok": true,
-   "n": 1
+   "n": 0
+  },
+  {
+   "name": "MarketWatch",
+   "ok": true,
+   "n": 3
+  },
+  {
+   "name": "The DFIR Report",
+   "ok": true,
+   "n": 0
   },
   {
    "name": "Al Jazeera",
    "ok": true,
-   "n": 7
+   "n": 8
   },
   {
    "name": "The Hacker News",
    "ok": true,
-   "n": 1
+   "n": 0
   },
   {
    "name": "Hackread",
    "ok": true,
    "n": 0
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": true,
+   "n": 1
   },
   {
    "name": "Dark Reading",
@@ -67,17 +72,7 @@
    "n": 0
   },
   {
-   "name": "SecurityWeek",
-   "ok": true,
-   "n": 0
-  },
-  {
    "name": "Security Affairs",
-   "ok": true,
-   "n": 2
-  },
-  {
-   "name": "BreachForums",
    "ok": true,
    "n": 0
   },
@@ -87,14 +82,19 @@
    "n": 7
   },
   {
-   "name": "X redteam",
-   "ok": false,
-   "error": "HTTP 402"
+   "name": "BreachForums",
+   "ok": true,
+   "n": 0
   },
   {
    "name": "SOCRadar blog",
    "ok": true,
    "n": 0
+  },
+  {
+   "name": "X redteam",
+   "ok": false,
+   "error": "HTTP 402"
   },
   {
    "name": "X blueteam",
@@ -118,6 +118,193 @@
   }
  ],
  "items": [
+  {
+   "id": "n4699b26949",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
+   "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+   "published": "2026-12-05T23:34:18.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ncbd6b4c05f",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Watch: What we know about attack on Pakistan mine",
+   "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-05T22:59:01.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nd1b4e7cd22",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+   "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
+   "published": "2026-12-05T22:16:18.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n6a33af143a",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "US military executes Fort Hood attacker by firing squad",
+   "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-05T21:48:29.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n0250368044",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Iran’s national identity in the face of the US-Israeli War",
+   "url": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss",
+   "published": "2026-12-05T21:11:39.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n29596afb6e",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
+   "published": "2026-12-05T20:34:40.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n8483b13783",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "Mixpanel discloses new security breach impacting customers",
+   "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "published": "2026-12-05T20:33:30.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n7d198ca796",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Hezbollah supporters block roads in protest over disarmament",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
+   "published": "2026-12-05T20:31:14.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n2d400c3486",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Greece tax site temporarily taken offline over cyber-attack",
+   "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-05T20:16:36.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nfccba81ea9",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Is Iran’s influence weakening in Iraq?",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
+   "published": "2026-12-05T20:06:41.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n8a7e9ccbbf",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+   "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+   "published": "2026-12-05T20:00:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n5e88978016",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
+   "url": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
+   "published": "2026-12-05T19:56:43.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n7f938679c8",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "December 6 deadline looms for Israel’s government: Where do things stand?",
+   "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand?traffic_source=rss",
+   "published": "2026-12-05T19:42:57.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n9b8de0da4a",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+   "published": "2026-12-05T19:29:11.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nba435ed71a",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+   "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+   "published": "2026-12-05T19:00:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n89f6d32e13",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Hezbollah says it is launching political movement to defend its existence",
+   "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-05T18:55:01.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n9926459b9a",
+   "kind": "news",
+   "group": "cyber",
+   "source": "SecurityWeek",
+   "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+   "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+   "published": "2026-12-05T18:48:22.000Z",
+   "severity": "normal",
+   "verified": true
+  },
   {
    "id": "na14dc45591",
    "kind": "news",
@@ -1634,28 +1821,6 @@
    "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
    "published": "2026-12-03T13:51:00.000Z",
    "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n1953109b58",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Transportation stocks are having a banner year. These 11 stocks get high marks from analysts.",
-   "url": "https://www.marketwatch.com/story/11-highly-rated-stocks-in-a-red-hot-sector-that-often-gets-overlooked-2a2a4290?mod=mw_rss_topstories",
-   "published": "2026-12-02T18:24:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "ncaa1c7262a",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
-   "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-02T18:22:50.000Z",
-   "severity": "high",
    "verified": true
   }
  ]
