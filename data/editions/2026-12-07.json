@@ -1,9 +1,50 @@
 {
  "date": "2026-12-07",
  "edition": 266,
- "compiled": "2026-12-07T10:07:04.101Z",
+ "compiled": "2026-12-07T23:55:22.354Z",
  "model": "gpt-6-luna",
  "items": [
+  {
+   "id": "7e96157f97",
+   "section": "cyber",
+   "source": "Unit 42",
+   "weight": 0.7,
+   "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
+   "url": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
+   "snippet": "Palo Alto Networks brings two original AI security papers to NeurIPS 2026, introducing new ways to test model alignment and safeguard AI evaluators. The post Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference appeared first on Unit 42 .",
+   "published": "2026-12-07T23:00:42.000Z",
+   "also": [],
+   "score": 1.68,
+   "image": "/img/news/7e96157f97.webp",
+   "t": "2026-12-07",
+   "summary": "Palo Alto Networks says two AI security papers accepted to NeurIPS 2026 present ways to test model alignment and safeguard AI evaluators.",
+   "why": "Defenders can assess whether AI systems and their evaluators are tested for alignment and reliability.",
+   "tags": [
+    "AI security",
+    "model alignment"
+   ],
+   "ai": true
+  },
+  {
+   "id": "13730fa1db",
+   "section": "cyber",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "snippet": "<p>CISA has added one new vulnerability to its&nbsp;<a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\">Known Exploited Vulnerabilities (KEV) Catalog</a>, based on evidence of active exploitation.</p> <ul type=\"disc\"> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-145693\" target=\"_blank\">CVE-",
+   "published": "2026-12-07T12:00:00.000Z",
+   "also": [],
+   "score": 1.65,
+   "t": "2026-12-07",
+   "summary": "CISA says it added a vulnerability to its Known Exploited Vulnerabilities Catalog based on evidence of active exploitation.",
+   "why": "Check the KEV Catalog and prioritize applicable vulnerabilities for remediation.",
+   "tags": [
+    "CISA",
+    "KEV"
+   ],
+   "ai": true
+  },
   {
    "id": "db9c48056c",
    "section": "cyber",
@@ -19,7 +60,7 @@
      "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/"
     }
    ],
-   "score": 1.92,
+   "score": 1.63,
    "image": "/img/news/db9c48056c.webp",
    "t": "2026-12-07",
    "summary": "Microsoft says a critical Exchange Server zero-day has been exploited in cross-site scripting attacks targeting Outlook Web Access users and shared mitigations.",
@@ -32,491 +73,507 @@
    "ai": true
   },
   {
-   "id": "e7d777eff5",
+   "id": "20a6c5ae21",
+   "section": "cyber",
+   "source": "SecurityWeek",
+   "weight": 0.5,
+   "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+   "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+   "snippet": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges. The post CISA Adds Exploited Azure API Management Vulnerability to KEV appeared first on SecurityWeek .",
+   "published": "2026-12-07T11:03:36.000Z",
+   "also": [
+    {
+     "source": "Dark Reading",
+     "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog"
+    }
+   ],
+   "score": 1.58,
+   "image": "/img/news/20a6c5ae21.webp",
+   "t": "2026-12-07",
+   "summary": "SecurityWeek reports CISA added an exploited Azure API Management vulnerability to KEV; the flaw could let a remote, unauthorized attacker perform admin-level operations.",
+   "why": "Check Azure API Management exposure and prioritize remediation of the listed vulnerability.",
+   "tags": [
+    "Azure API Management",
+    "KEV"
+   ],
+   "ai": true
+  },
+  {
+   "id": "6f738bba59",
    "section": "cyber",
    "source": "BleepingComputer",
    "weight": 0.6,
-   "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
-   "snippet": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
-   "published": "2026-12-07T09:34:17.000Z",
+   "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+   "snippet": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+   "published": "2026-12-07T22:32:02.000Z",
    "also": [],
-   "score": 1.59,
-   "image": "/img/news/e7d777eff5.webp",
+   "score": 1.57,
+   "image": "/img/news/6f738bba59.webp",
    "t": "2026-12-07",
-   "summary": "CISA ordered government agencies to mitigate an actively exploited Microsoft Azure API Management flaw used to steal API credentials.",
-   "why": "Check Azure API Management exposure and follow CISA’s mitigation direction.",
+   "summary": "BleepingComputer reports fake GitHub repositories impersonating popular Windows applications are distributing information-stealing malware through ClickFix attacks.",
+   "why": "Verify software sources and warn users about suspicious repositories and ClickFix prompts.",
    "tags": [
-    "Azure",
-    "API Management",
+    "GitHub",
+    "infostealers"
+   ],
+   "ai": true
+  },
+  {
+   "id": "cf2ee3bf2e",
+   "section": "cyber",
+   "source": "BleepingComputer",
+   "weight": 0.6,
+   "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+   "snippet": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+   "published": "2026-12-07T22:15:18.000Z",
+   "also": [],
+   "score": 1.57,
+   "image": "/img/news/cf2ee3bf2e.webp",
+   "t": "2026-12-07",
+   "summary": "NHN Cloud confirmed hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers, BleepingComputer reports.",
+   "why": "Review GPU driver vulnerabilities and assess their presence in cloud infrastructure.",
+   "tags": [
+    "NVIDIA",
+    "cloud"
+   ],
+   "ai": true
+  },
+  {
+   "id": "cc94864bdd",
+   "section": "cyber",
+   "source": "BleepingComputer",
+   "weight": 0.6,
+   "title": "LG Energy Solution cyberattack disrupts global production",
+   "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+   "snippet": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
+   "published": "2026-12-07T20:30:40.000Z",
+   "also": [],
+   "score": 1.53,
+   "image": "/img/news/cc94864bdd.webp",
+   "t": "2026-12-07",
+   "summary": "LG Energy Solution suspended production at all its global facilities as a precaution after detecting a cyberattack, BleepingComputer reports.",
+   "why": "Review incident response and operational continuity plans for production environments.",
+   "tags": [
+    "cyberattack",
+    "production"
+   ],
+   "ai": true
+  },
+  {
+   "id": "0f7f2092f5",
+   "section": "cyber",
+   "source": "The Record",
+   "weight": 0.6,
+   "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
+   "url": "https://therecord.media/australia-under-16-social-media-ban-meta",
+   "snippet": "A year into Australia's trailblazing ban of social media usage by children under 16, Meta says it's blocked more than a million accounts.",
+   "published": "2026-12-07T20:44:00.000Z",
+   "also": [],
+   "score": 1.53,
+   "image": "/img/news/0f7f2092f5.webp",
+   "t": "2026-12-07",
+   "summary": "Meta says it has blocked more than a million accounts under 16, The Record reports, amid Australia's social media ban for children under 16.",
+   "why": "The snippet describes account enforcement, not a technical security measure.",
+   "tags": [
+    "Meta",
+    "accounts"
+   ],
+   "ai": true
+  },
+  {
+   "id": "4f7e68e6c7",
+   "section": "cyber",
+   "source": "BleepingComputer",
+   "weight": 0.6,
+   "title": "HashiCorp GitHub breach exposes keys used to publish software",
+   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+   "snippet": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
+   "published": "2026-12-07T18:25:28.000Z",
+   "also": [],
+   "score": 1.49,
+   "image": "/img/news/4f7e68e6c7.webp",
+   "t": "2026-12-07",
+   "summary": "BleepingComputer reports hackers compromised two HashiCorp bot accounts and ran credential-stealing workflows across 12 repositories, likely stealing release-signing credentials.",
+   "why": "Review bot account access, workflows, and software release-signing credentials.",
+   "tags": [
+    "GitHub",
     "credentials"
    ],
    "ai": true
   },
   {
-   "id": "32fe12d257",
+   "id": "1e1c5e767d",
    "section": "cyber",
-   "source": "SecurityWeek",
-   "weight": 0.5,
-   "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
-   "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
-   "snippet": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256. The post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 appeared first on SecurityWeek .",
-   "published": "2026-12-07T09:35:00.000Z",
-   "also": [],
-   "score": 1.49,
-   "image": "/img/news/32fe12d257.webp",
-   "t": "2026-12-07",
-   "summary": "Anthropic and OpenAI say AI models found flaws in the mathematics behind existing cryptography as browser makers prepare to drop P-256.",
-   "why": "Track browser changes and review reliance on P-256 cryptography.",
-   "tags": [
-    "cryptography",
-    "P-256",
-    "browsers"
-   ],
-   "ai": true
-  },
-  {
-   "id": "a4330164b8",
-   "section": "cyber",
-   "source": "The Hacker News",
-   "weight": 0.5,
-   "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-   "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-   "snippet": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the spea",
-   "published": "2026-12-07T08:28:10.000Z",
-   "also": [],
-   "score": 1.47,
-   "image": "/img/news/a4330164b8.webp",
-   "t": "2026-12-07",
-   "summary": "Researchers disclosed cyber espionage campaigns by Patchwork, described as an India-nexus threat actor, using the BADNEWS backdoor to target organizations.",
-   "why": "Review defenses for espionage activity involving the BADNEWS backdoor.",
-   "tags": [
-    "Patchwork",
-    "espionage",
-    "BADNEWS"
-   ],
-   "ai": true
-  },
-  {
-   "id": "21cec63788",
-   "section": "cyber",
-   "source": "The Hacker News",
-   "weight": 0.5,
-   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-   "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-   "snippet": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions a",
-   "published": "2026-12-07T06:16:21.000Z",
-   "also": [],
-   "score": 1.42,
-   "image": "/img/news/21cec63788.webp",
-   "t": "2026-12-07",
-   "summary": "Microsoft says attackers are exploiting an Exchange Server vulnerability in Outlook Web Access; a specially crafted email can run malicious JavaScript in a user's webmail session.",
-   "why": "Assess Outlook Web Access exposure and apply available mitigations.",
-   "tags": [
-    "Exchange Server",
-    "Outlook Web Access",
-    "JavaScript"
-   ],
-   "ai": true
-  },
-  {
-   "id": "a8d91b3007",
-   "section": "cyber",
-   "source": "The Hacker News",
-   "weight": 0.5,
-   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-   "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-   "snippet": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high ",
-   "published": "2026-12-07T05:42:14.000Z",
-   "also": [],
-   "score": 1.41,
-   "image": "/img/news/a8d91b3007.webp",
-   "t": "2026-12-07",
-   "summary": "Apache disclosed a critical unpatched flaw in its Submarine machine-learning platform that could bypass API access restrictions.",
-   "why": "Check whether Submarine is deployed and review API access controls.",
-   "tags": [
-    "Apache Submarine",
-    "API access",
-    "unpatched flaw"
-   ],
-   "ai": true
-  },
-  {
-   "id": "486fc3ce80",
-   "section": "cyber",
-   "source": "Help Net Security",
-   "weight": 0.4,
-   "title": "Police dismantle crypto laundering service used by Conti and Rhysida, freeze over €270 million",
-   "url": "https://www.helpnetsecurity.com/2026/12/07/seva-crypto-laundering-service-shut-down/",
-   "snippet": "A cryptocurrency laundering service whose customers included well-known cybercrime groups has been shut down and four people were arrested in an international police operation. The service, called SEVA (also known as SEVA Club), had been in business since at least 2015, and the German authorities who led the operation ",
-   "published": "2026-12-07T09:38:55.000Z",
-   "also": [],
-   "score": 1.39,
-   "image": "/img/news/486fc3ce80.webp",
-   "t": "2026-12-07",
-   "summary": "An international police operation shut down SEVA, a cryptocurrency laundering service used by cybercrime groups, and arrested four people.",
-   "why": "The operation highlights the role of laundering services in cybercrime.",
-   "tags": [
-    "SEVA",
-    "cryptocurrency",
-    "laundering"
-   ],
-   "ai": true
-  },
-  {
-   "id": "def52dc26a",
-   "section": "cyber",
-   "source": "BleepingComputer",
+   "source": "The Record",
    "weight": 0.6,
-   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-   "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-   "snippet": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
-   "published": "2026-12-06T21:27:55.000Z",
+   "title": "UN Refugee Agency says 660,000 impacted by data breach",
+   "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
+   "snippet": "A UNHCR spokesperson told Recorded Future News that the data includes “names, email, employment and other personal details and, for some people, information about their health and the care they received.”",
+   "published": "2026-12-07T16:22:00.000Z",
    "also": [],
-   "score": 1.34,
-   "image": "/img/news/def52dc26a.webp",
+   "score": 1.44,
+   "image": "/img/news/1e1c5e767d.webp",
    "t": "2026-12-07",
-   "summary": "BleepingComputer reports that ArtexPot, an open-source honeypot, exploits a flaw in the ARTEX AI pentesting framework to compromise attackers’ environments.",
-   "why": "Defenders should assess ARTEX exposure and keep any honeypot isolated; hacking back can create risks.",
+   "summary": "A UNHCR spokesperson told Recorded Future News that a data breach affected 660,000 people and included personal details, with health information for some.",
+   "why": "Organizations handling sensitive records should review breach response and protect affected data.",
    "tags": [
-    "ArtexPot",
-    "ARTEX AI",
-    "honeypot"
+    "UNHCR",
+    "data breach"
    ],
    "ai": true
   },
   {
-   "id": "1cb0822412",
-   "section": "cyber",
-   "source": "Help Net Security",
-   "weight": 0.4,
-   "title": "How workflow changes increase agent security exposure",
-   "url": "https://www.helpnetsecurity.com/2026/12/07/ai-agent-workflow-security/",
-   "snippet": "Imagine a support team enabling an agent inside a ticketing platform that security approved before the AI feature became available. It summarizes cases and drafts responses from the team’s knowledge base. The work fits the company’s AI acceptable-use policy, so the team proceeds without a separate security review. A mo",
-   "published": "2026-12-07T07:00:40.000Z",
-   "also": [],
-   "score": 1.34,
-   "image": "/img/news/1cb0822412.webp",
-   "t": "2026-12-07",
-   "summary": "A support team’s approved ticketing platform can gain new security exposure when an AI agent is enabled to summarize cases and draft responses using internal knowledge.",
-   "why": "Reassess agent permissions and data access when enabling AI features.",
-   "tags": [
-    "AI agent",
-    "ticketing platform",
-    "knowledge base"
-   ],
-   "ai": true
-  },
-  {
-   "id": "aed2d28d20",
-   "section": "cyber",
-   "source": "BleepingComputer",
-   "weight": 0.6,
-   "title": "Liberty Mutual investigates data breach after hackers email customers",
-   "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-   "snippet": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
-   "published": "2026-12-06T21:01:30.000Z",
-   "also": [],
-   "score": 1.33,
-   "image": "/img/news/aed2d28d20.webp",
-   "t": "2026-12-07",
-   "summary": "Liberty Mutual is investigating a breach involving a third-party vendor. Redwire claims it stole and leaked customers’ personal information and has emailed customers.",
-   "why": "Check vendor-related exposure and prepare to verify customer communications and breach claims.",
-   "tags": [
-    "data breach",
-    "vendor",
-    "Redwire"
-   ],
-   "ai": true
-  },
-  {
-   "id": "9a62954559",
-   "section": "warfare",
-   "source": "War on the Rocks",
-   "weight": 0.6,
-   "title": "The Promise and Peril of Underwater Autonomy",
-   "url": "https://warontherocks.com/cogs-of-war/the-promise-and-peril-of-underwater-autonomy/",
-   "snippet": "As the Navy rethinks the balance between crewed and unmanned platforms, a new crop of startups is building vehicles that must operate in the ocean’s depths with no GPS and minimal communications. Rep. Jack Bergman and Nelson Mills of Vatn Systems stop by the studio to discuss the missions unmanned undersea vehicles can",
-   "published": "2026-12-07T09:00:30.000Z",
-   "also": [],
-   "score": 1.58,
-   "image": "/img/news/9a62954559.webp",
-   "t": "2026-12-07",
-   "summary": "The Navy is reconsidering crewed and unmanned platforms as startups develop underwater vehicles designed to operate without GPS and with minimal communications.",
-   "why": "Underwater autonomy matters for operations where GPS and communications are limited.",
-   "tags": [
-    "underwater autonomy",
-    "GPS",
-    "communications"
-   ],
-   "ai": true
-  },
-  {
-   "id": "16fa8f5d0f",
-   "section": "warfare",
-   "source": "War on the Rocks",
-   "weight": 0.6,
-   "title": "How Iran Adapts to an Increasingly Hostile Iraq",
-   "url": "https://warontherocks.com/how-iran-adapts-to-an-increasingly-hostile-iraq/",
-   "snippet": "Iran’s influence in Iraq is showing signs of diminishment, but so far Tehran still holds the strategic upper hand, carefully managing the boundary between confrontation and negative peace between Baghdad and Iran’s powerful Shiite militia allies. Since the U.S.-Israeli war against Iran started in February 2026, Iran’s ",
-   "published": "2026-12-07T08:30:03.000Z",
-   "also": [],
-   "score": 1.57,
-   "image": "/img/news/16fa8f5d0f.webp",
-   "t": "2026-12-07",
-   "summary": "The article says Iran’s influence in Iraq shows signs of diminishing, while Tehran retains the strategic upper hand and manages tensions with Baghdad and Shiite militia allies.",
-   "why": "The account highlights the strategic balance between Iran, Baghdad, and militia allies.",
-   "tags": [
-    "Iran",
-    "Iraq",
-    "militia allies"
-   ],
-   "ai": true
-  },
-  {
-   "id": "b68517c609",
+   "id": "883a13dad5",
    "section": "warfare",
    "source": "The War Zone",
    "weight": 0.6,
-   "title": "China’s Mysterious Trimaran Is An Ultra-Modular Uncrewed Arsenal Ship (Updated)",
-   "url": "https://www.twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons",
-   "snippet": "The bizarre naval vessel that was spotted in a shipyard in Shanghai is all about stuffing as many containerized weapons and sensors onboard as possible. The post China’s Mysterious Trimaran Is An Ultra-Modular Uncrewed Arsenal Ship (Updated) appeared first on TWZ .",
-   "published": "2026-12-06T17:38:20.000Z",
+   "title": "X-BAT VTOL “Fighter” Drone Nears First Flight",
+   "url": "https://www.twz.com/air/x-bat-vtol-fighter-drone-nears-first-flight",
+   "snippet": "Shield AI is counting down to begin tethered flight testing of its autonomous VTOL combat jet in Kansas. The post X-BAT VTOL “Fighter” Drone Nears First Flight appeared first on TWZ .",
+   "published": "2026-12-07T21:29:12.000Z",
    "also": [],
-   "score": 1.26,
-   "image": "/img/news/b68517c609.webp",
-   "t": "2026-12-05",
-   "summary": "The War Zone describes a Chinese trimaran spotted in Shanghai as designed to carry containerized weapons and sensors.",
-   "why": "The reported design highlights how a vessel could combine weapons and sensors in a containerized platform.",
+   "score": 1.55,
+   "image": "/img/news/883a13dad5.webp",
+   "t": "2026-12-07",
+   "summary": "Shield AI is preparing to begin tethered flight testing in Kansas for its autonomous VTOL combat jet, The War Zone reports.",
+   "why": "Tethered flight testing is an early operational milestone for an autonomous vertical-takeoff combat aircraft.",
    "tags": [
-    "trimaran",
-    "containerized weapons",
-    "sensors"
+    "VTOL",
+    "autonomous"
    ],
    "ai": true
   },
   {
-   "id": "fb2e8c353d",
+   "id": "125ab30336",
    "section": "warfare",
-   "source": "UK Ministry of Defence",
-   "weight": 0.5,
-   "title": "Ukraine's air force gets stronger with specialist UK training as Defence Secretary welcomes President Zelenskyy to RAF Brize Norton",
-   "url": "https://www.gov.uk/government/news/ukraines-air-force-gets-stronger-with-specialist-uk-training-as-defence-secretary-welcomes-president-zelenskyy-to-raf-brize-norton",
-   "snippet": "The next generation of Ukrainian military pilots are being trained with specialist RAF support, as the Defence Secretary welcomes President Zelenskyy to RAF Brize Norton today.",
-   "published": "2026-12-06T17:13:50.000Z",
+   "source": "The War Zone",
+   "weight": 0.6,
+   "title": "China’s Confidence It Can Take Taiwan Is Growing, Top U.S. Commander In The Pacific Warns",
+   "url": "https://www.twz.com/news-features/chinas-confidence-it-can-take-taiwan-is-growing-top-u-s-commander-in-the-pacific-warns",
+   "snippet": "Adm. Sam Paparo pointed to hundreds of new fighters and ballistic missiles China added in just 18 months and said \"the hour does grow nigh.\" The post China’s Confidence It Can Take Taiwan Is Growing, Top U.S. Commander In The Pacific Warns appeared first on TWZ .",
+   "published": "2026-12-07T21:13:17.000Z",
    "also": [],
-   "score": 1.15,
-   "image": "/img/news/fb2e8c353d.webp",
-   "t": "2026-12-06",
-   "summary": "The UK says it is providing specialist RAF support to train the next generation of Ukrainian military pilots.",
-   "why": "The training highlights specialist support as part of developing Ukraine’s air force.",
+   "score": 1.54,
+   "image": "/img/news/125ab30336.webp",
+   "t": "2026-12-07",
+   "summary": "Adm. Sam Paparo warned that China’s confidence about taking Taiwan is growing, citing hundreds of new fighters and ballistic missiles added in 18 months.",
+   "why": "The warning links military capability growth to assessments of risk around Taiwan.",
    "tags": [
-    "Ukraine",
-    "RAF",
-    "pilot training"
+    "China",
+    "Taiwan"
    ],
    "ai": true
   },
   {
-   "id": "fd906db8bc",
+   "id": "00d9a606a5",
    "section": "warfare",
    "source": "Breaking Defense",
    "weight": 0.6,
-   "title": "Hegseth calls $1.5T ask an ‘absolute requirement’",
-   "url": "https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement/",
-   "snippet": "“Production lines will not expand. Submarine hulls will not hit the water, and missiles, whether they’re defensive or offensive, will not reach our warfighters or allies if this budget is not passed,” Hegseth told an audience.",
-   "published": "2026-12-05T22:25:34.000Z",
+   "title": "As the space arms race speeds up, UN talks on preventing war in the heavens stall",
+   "url": "https://breakingdefense.com/2026/12/as-the-space-arms-race-speeds-up-un-talks-on-preventing-war-in-the-heavens-stall/",
+   "snippet": "Jessica West, senior researcher at Canada’s Project Ploughshares, said the current geopolitical divisions are so great that it seems like the antagonists are living in two different worlds.",
+   "published": "2026-12-07T20:51:43.000Z",
    "also": [],
-   "score": 0.86,
-   "image": "/img/news/fd906db8bc.webp",
-   "t": "2026-12-06",
-   "summary": "Hegseth says a $1.5T budget request is required to expand production lines and deliver submarines and missiles to warfighters and allies.",
-   "why": "The request links funding to production capacity for submarines and defensive and offensive missiles.",
+   "score": 1.54,
+   "image": "/img/news/00d9a606a5.webp",
+   "t": "2026-12-07",
+   "summary": "Jessica West of Project Ploughshares said geopolitical divisions are so great that UN talks on preventing war in space have stalled.",
+   "why": "The stalled talks highlight difficulties in reaching shared rules for activity in space.",
    "tags": [
-    "budget",
-    "submarines",
-    "missiles"
+    "space",
+    "UN talks"
    ],
    "ai": true
   },
   {
-   "id": "a39b2039e9",
-   "section": "geo",
-   "source": "BBC World",
+   "id": "228d138d44",
+   "section": "warfare",
+   "source": "War on the Rocks",
    "weight": 0.6,
-   "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-   "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&amp;at_campaign=rss",
-   "snippet": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
-   "published": "2026-12-07T09:34:52.000Z",
+   "title": "Ukraine Compass: The Two Zelenskys, Part II",
+   "url": "https://warontherocks.com/ukraine-compass-the-two-zelenskys-part-ii/",
+   "snippet": "Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and analysis from across the political spectrum, only for War on the Rocks members. Each week, we bring you a curated selection of articles from Ukrainian media offering insight into how Ukrainians themselves debate the issues shaping their country",
+   "published": "2026-12-07T19:50:43.000Z",
    "also": [],
-   "score": 1.59,
-   "image": "/img/news/a39b2039e9.webp",
+   "score": 1.52,
+   "image": "/img/news/228d138d44.webp",
    "t": "2026-12-07",
-   "summary": "Eisenkot said he had formed an emergency government to replace Netanyahu before continuing negotiations to broaden his coalition.",
-   "why": "The reported government formation may affect Israel’s political direction and coalition negotiations.",
+   "summary": "War on the Rocks describes a weekly digest of Ukrainian commentary and analysis from across the political spectrum.",
+   "why": "The digest offers a curated view of Ukrainian commentary, but the snippet gives no specific findings.",
    "tags": [
-    "emergency government",
+    "Ukraine",
+    "commentary"
+   ],
+   "ai": true
+  },
+  {
+   "id": "d9059c4969",
+   "section": "warfare",
+   "source": "The War Zone",
+   "weight": 0.6,
+   "title": "China’s Surging AI-Fueled ‘Kill Web’ Battle Networks Risk Eroding Key U.S. Military Advantage",
+   "url": "https://www.twz.com/news-features/chinas-surging-ai-fueled-kill-web-battle-networks-risk-eroding-key-u-s-military-advantage",
+   "snippet": "Ominous messages are coming from top U.S. officials over the Chinese military's rapid advances in networking that put targets at risk globally. The post China’s Surging AI-Fueled ‘Kill Web’ Battle Networks Risk Eroding Key U.S. Military Advantage appeared first on TWZ .",
+   "published": "2026-12-07T19:24:00.000Z",
+   "also": [],
+   "score": 1.51,
+   "image": "/img/news/d9059c4969.webp",
+   "t": "2026-12-07",
+   "summary": "The War Zone reports warnings from U.S. officials about China’s advances in AI-fueled military networks that could put targets at risk globally.",
+   "why": "AI-enabled battle networks make connectivity and targeting central to military operations.",
+   "tags": [
+    "AI",
+    "battle networks"
+   ],
+   "ai": true
+  },
+  {
+   "id": "33dc13cb2b",
+   "section": "warfare",
+   "source": "Breaking Defense",
+   "weight": 0.6,
+   "title": "New Swedish cabinet sticking to Ukraine support, own military expansion: Official",
+   "url": "https://breakingdefense.com/2026/12/new-swedish-cabinet-sticking-to-ukraine-support-own-military-expansion-official/",
+   "snippet": "A new cabinet was sworn in days after the Riksdag OKed a larger Swedish role in NATO.",
+   "published": "2026-12-07T18:14:41.000Z",
+   "also": [],
+   "score": 1.48,
+   "image": "/img/news/33dc13cb2b.webp",
+   "t": "2026-12-07",
+   "summary": "A new Swedish cabinet will continue support for Ukraine and expand its own military, an official said; the Riksdag approved a larger Swedish role in NATO.",
+   "why": "The report connects Sweden’s military expansion and Ukraine support with its role in NATO.",
+   "tags": [
+    "Sweden",
+    "NATO"
+   ],
+   "ai": true
+  },
+  {
+   "id": "0d0ce87f41",
+   "section": "warfare",
+   "source": "The War Zone",
+   "weight": 0.6,
+   "title": "Once An A-10 Defender, Senator Now Says It May Be Time To Retire The Warthog",
+   "url": "https://www.twz.com/air/once-an-a-10-defender-senator-now-says-it-may-be-time-to-retire-the-warthog",
+   "snippet": "Outgoing Iowa Senator Joni Ernst suggests the iconic attack jets could be transferred to foreign partners. The post Once An A-10 Defender, Senator Now Says It May Be Time To Retire The Warthog appeared first on TWZ .",
+   "published": "2026-12-07T17:36:50.000Z",
+   "also": [],
+   "score": 1.47,
+   "image": "/img/news/0d0ce87f41.webp",
+   "t": "2026-12-07",
+   "summary": "Outgoing Senator Joni Ernst suggests A-10 attack jets could be transferred to foreign partners and says it may be time to retire them.",
+   "why": "The proposal raises questions about the future role and transfer of attack aircraft.",
+   "tags": [
+    "A-10",
+    "aircraft"
+   ],
+   "ai": true
+  },
+  {
+   "id": "5e36615af0",
+   "section": "warfare",
+   "source": "Breaking Defense",
+   "weight": 0.6,
+   "title": "Beyond humanoids: China’s military robotics ambitions",
+   "url": "https://breakingdefense.com/2026/12/beyond-humanoids-chinas-military-robotics-ambitions/",
+   "snippet": "A review of Chinese military procurement requests reveals where Beijing is placing its robotics bets, and where the Pentagon should take notice.",
+   "published": "2026-12-07T17:29:32.000Z",
+   "also": [],
+   "score": 1.47,
+   "image": "/img/news/5e36615af0.webp",
+   "t": "2026-12-07",
+   "summary": "A review of Chinese military procurement requests examines where Beijing is placing its robotics bets and where the Pentagon should take notice.",
+   "why": "Procurement requests can indicate the technologies receiving attention in military planning.",
+   "tags": [
+    "China",
+    "robotics"
+   ],
+   "ai": true
+  },
+  {
+   "id": "1873928c18",
+   "section": "geo",
+   "source": "Atlantic Council",
+   "weight": 0.6,
+   "title": "India finds itself on the horns of a trade dilemma with China",
+   "url": "https://www.atlanticcouncil.org/blogs/econographics/india-finds-itself-on-the-horns-of-a-trade-dilemma-with-china/",
+   "snippet": "As China’s export glut pressures middle-income economies, tensions with India reveal how Beijing treats countries it sees as less powerful. The post India finds itself on the horns of a trade dilemma with China appeared first on Atlantic Council .",
+   "published": "2026-12-07T21:24:49.000Z",
+   "also": [],
+   "score": 1.55,
+   "image": "/img/news/1873928c18.webp",
+   "t": "2026-12-07",
+   "summary": "The Atlantic Council says China’s export glut is pressuring middle-income economies, while tensions with India show how Beijing treats countries it sees as less powerful.",
+   "why": "The trade dispute reflects economic pressure and power dynamics between China and India.",
+   "tags": [
+    "India",
+    "trade"
+   ],
+   "ai": true
+  },
+  {
+   "id": "d48ab12135",
+   "section": "geo",
+   "source": "Foreign Policy",
+   "weight": 0.6,
+   "title": "Israel’s Eisenkot Is Close to Forming a Coalition Government",
+   "url": "https://foreignpolicy.com/2026/12/07/israel-eisenkot-coalition-government-yashar-netanyahu-arabs-ultra-orthodox/",
+   "snippet": "But even one defection could stop the opposition leader from unseating Netanyahu.",
+   "published": "2026-12-07T21:42:47.000Z",
+   "also": [],
+   "score": 1.55,
+   "image": "/img/news/d48ab12135.webp",
+   "t": "2026-12-07",
+   "summary": "Foreign Policy reports Israel’s Eisenkot is close to forming a coalition government, but even one defection could prevent the opposition leader from unseating Netanyahu.",
+   "why": "The report points to the significance of coalition cohesion in Israeli politics.",
+   "tags": [
     "Israel",
     "coalition"
    ],
    "ai": true
   },
   {
-   "id": "13dfb4d7fb",
-   "section": "geo",
-   "source": "BBC World",
-   "weight": 0.6,
-   "title": "South Africa's ports face fresh disruption after cyber threat",
-   "url": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&amp;at_campaign=rss",
-   "snippet": "The threat has been contained but it will likely add more pressure to a struggling port network.",
-   "published": "2026-12-07T08:37:10.000Z",
-   "also": [],
-   "score": 1.57,
-   "image": "/img/news/13dfb4d7fb.webp",
-   "t": "2026-12-07",
-   "summary": "A cyber threat affecting South Africa’s ports has been contained, but the report says it may add pressure to an already struggling port network.",
-   "why": "The incident highlights cyber disruption as an added pressure on port operations.",
-   "tags": [
-    "South Africa",
-    "ports",
-    "cyber threat"
-   ],
-   "ai": true
-  },
-  {
-   "id": "46163c9fe1",
-   "section": "geo",
-   "source": "BBC World",
-   "weight": 0.6,
-   "title": "Zelensky warns UK that Russia 'hates you'",
-   "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&amp;at_campaign=rss",
-   "snippet": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
-   "published": "2026-12-07T07:41:57.000Z",
-   "also": [],
-   "score": 1.55,
-   "image": "/img/news/46163c9fe1.webp",
-   "t": "2026-12-07",
-   "summary": "During a UK visit, Zelensky said Russia would increase hybrid attacks and target financial markets.",
-   "why": "The warning puts financial markets among the potential targets analysts should monitor.",
-   "tags": [
-    "hybrid attacks",
-    "financial markets",
-    "Russia"
-   ],
-   "ai": true
-  },
-  {
-   "id": "f5153dc373",
-   "section": "geo",
-   "source": "BBC World",
-   "weight": 0.6,
-   "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
-   "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&amp;at_campaign=rss",
-   "snippet": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
-   "published": "2026-12-07T07:27:16.000Z",
-   "also": [],
-   "score": 1.54,
-   "image": "/img/news/f5153dc373.webp",
-   "t": "2026-12-07",
-   "summary": "Pakistan accused India’s spy agency of masterminding a copper mine attack; India rejected the claim as baseless.",
-   "why": "The competing claims illustrate tensions around attribution of an attack.",
-   "tags": [
-    "Pakistan",
-    "India",
-    "copper mine"
-   ],
-   "ai": true
-  },
-  {
-   "id": "da24fbfc8a",
+   "id": "edb551cdb0",
    "section": "geo",
    "source": "Al Jazeera",
    "weight": 0.5,
-   "title": "Japan’s biggest IPO of 2026 suspended after cyberattack",
-   "url": "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack?traffic_source=rss",
-   "snippet": "WHI Holdings postpones listing on Tokyo Stock Exchange following data breach.",
-   "published": "2026-12-07T09:36:45.000Z",
+   "title": "More than 100 states pledge to uphold rules of war at Jordan conference",
+   "url": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss",
+   "snippet": "Myanmar and Israel are not among the 133 signatories of a declaration on upholding the rules of war.",
+   "published": "2026-12-07T23:28:56.000Z",
    "also": [],
    "score": 1.49,
-   "image": "/img/news/da24fbfc8a.webp",
+   "image": "/img/news/edb551cdb0.webp",
    "t": "2026-12-07",
-   "summary": "WHI Holdings postponed its Tokyo Stock Exchange listing after a data breach, suspending Japan’s biggest IPO of 2026.",
-   "why": "The postponement shows how a data breach can affect a major listing.",
+   "summary": "More than 100 states pledged to uphold the rules of war at a Jordan conference; Myanmar and Israel are not among the 133 signatories.",
+   "why": "The signatories and absences indicate the declaration’s scope and limits.",
    "tags": [
-    "data breach",
-    "IPO",
-    "Tokyo Stock Exchange"
+    "rules of war",
+    "Jordan"
    ],
    "ai": true
   },
   {
-   "id": "3652201425",
+   "id": "cff5014833",
    "section": "geo",
    "source": "Al Jazeera",
    "weight": 0.5,
-   "title": "South Korea’s LG battery plants hit by cyberattack: What we know",
-   "url": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know?traffic_source=rss",
-   "snippet": "The incident comes amid a wave of global attacks as AI advances increase vulnerabilities worldwide.",
-   "published": "2026-12-07T09:27:39.000Z",
-   "also": [],
-   "score": 1.49,
-   "image": "/img/news/3652201425.webp",
-   "t": "2026-12-07",
-   "summary": "Al Jazeera reports a cyberattack on South Korea’s LG battery plants and links the incident to a global wave of attacks amid AI advances.",
-   "why": "The reported incident makes industrial operations a focus for cyber incident monitoring.",
-   "tags": [
-    "LG",
-    "battery plants",
-    "cyberattack"
-   ],
-   "ai": true
-  },
-  {
-   "id": "8027eb97f2",
-   "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "No respite: Palestinian families struggle as rain floods Gaza camps again",
-   "url": "https://www.aljazeera.com/features/2026/12/7/no-respite-gaza-families-struggle-as-rain-floods-their-tents-again?traffic_source=rss",
-   "snippet": "Gaza has been inundated with heavy rain again, leading to camps and tents being flooded.",
-   "published": "2026-12-07T09:16:45.000Z",
+   "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
+   "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
+   "snippet": "Democrats have suggested they will seek to withhold funding for the Iran war in upcoming budget negotiations.",
+   "published": "2026-12-07T22:59:50.000Z",
    "also": [],
    "score": 1.48,
-   "image": "/img/news/8027eb97f2.webp",
+   "image": "/img/news/cff5014833.webp",
    "t": "2026-12-07",
-   "summary": "Heavy rain has again flooded camps and tents in Gaza, according to the report.",
-   "why": "Flooding affects the conditions faced by families in Gaza camps.",
+   "summary": "Trump threatened to change Ukraine aid and the military posture amid a budget dispute with Democrats, who may seek to withhold funding for the Iran war.",
+   "why": "The dispute links budget negotiations with potential changes to aid and military policy.",
    "tags": [
-    "Gaza",
-    "rain",
-    "flooding"
+    "Ukraine aid",
+    "budget"
    ],
    "ai": true
   },
   {
-   "id": "d148b36df1",
+   "id": "b5fdd8ebbb",
    "section": "geo",
    "source": "Al Jazeera",
    "weight": 0.5,
-   "title": "HRW accuses UAE of training Colombian fighters in Sudan: What we know",
-   "url": "https://www.aljazeera.com/news/2026/12/7/hrw-accuses-uae-of-training-colombian-fighters-in-sudan-what-we-know?traffic_source=rss",
-   "snippet": "Human Rights Watch Emirates in RSF crimes in Sudan war; Abu Dhabi has long denied involvement in the conflict.",
-   "published": "2026-12-07T08:53:59.000Z",
+   "title": "Lebanese army fires tear gas at Hezbollah supporters",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/lebanese-army-fires-tear-gas-at-hezbollah-supporters?traffic_source=rss",
+   "snippet": "The Lebanese army fired tear gas at protesters in Martyrs’ Square after they blocked a road.",
+   "published": "2026-12-07T22:06:12.000Z",
    "also": [],
-   "score": 1.47,
-   "image": "/img/news/d148b36df1.webp",
+   "score": 1.46,
+   "image": "/img/news/b5fdd8ebbb.webp",
    "t": "2026-12-07",
-   "summary": "Human Rights Watch accused the UAE of training Colombian fighters in Sudan; Abu Dhabi has long denied involvement in the conflict.",
-   "why": "The allegation and denial are relevant to scrutiny of outside involvement in Sudan’s war.",
+   "summary": "The Lebanese army fired tear gas at Hezbollah supporters in Martyrs’ Square after protesters blocked a road, Al Jazeera reports.",
+   "why": "The incident shows tensions playing out in a central Beirut public space.",
    "tags": [
-    "UAE",
-    "Sudan",
-    "fighters"
+    "Lebanon",
+    "protests"
+   ],
+   "ai": true
+  },
+  {
+   "id": "fb014e2cef",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
+   "url": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss",
+   "snippet": "A political and legal battle is playing out on the streets of Beirut as Lebanon seeks to end Hezbollah's influence.",
+   "published": "2026-12-07T21:11:38.000Z",
+   "also": [],
+   "score": 1.44,
+   "image": "/img/news/fb014e2cef.webp",
+   "t": "2026-12-07",
+   "summary": "Hezbollah supporters blocked roads and burned tyres as protests persisted in Lebanon, amid a political and legal battle over Hezbollah’s influence.",
+   "why": "Road blockages show how political conflict is affecting movement in Beirut.",
+   "tags": [
+    "Lebanon",
+    "roads"
+   ],
+   "ai": true
+  },
+  {
+   "id": "b8d441658b",
+   "section": "geo",
+   "source": "Foreign Policy",
+   "weight": 0.6,
+   "title": "The U.S. Is Stuck in the Middle East Indefinitely",
+   "url": "https://foreignpolicy.com/2026/12/07/trump-gulf-iran-middle-east-strategy-stuck/",
+   "snippet": "Washington’s Iran disaster has left it more hopelessly entangled in the region than ever.",
+   "published": "2026-12-07T15:41:02.000Z",
+   "also": [],
+   "score": 1.43,
+   "image": "/img/news/b8d441658b.webp",
+   "t": "2026-12-07",
+   "summary": "Foreign Policy says Washington’s Iran disaster has left the United States more deeply entangled in the Middle East.",
+   "why": "The article frames U.S. involvement in the region as a continuing strategic commitment.",
+   "tags": [
+    "United States",
+    "Middle East"
+   ],
+   "ai": true
+  },
+  {
+   "id": "085624af38",
+   "section": "geo",
+   "source": "BBC World",
+   "weight": 0.6,
+   "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+   "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&amp;at_campaign=rss",
+   "snippet": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+   "published": "2026-12-07T15:21:07.000Z",
+   "also": [],
+   "score": 1.42,
+   "image": "/img/news/085624af38.webp",
+   "t": "2026-12-07",
+   "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks, as he seeks to broaden a coalition ahead of a vote.",
+   "why": "Coalition negotiations may shape the outcome of a vote on Netanyahu’s position.",
+   "tags": [
+    "Eisenkot",
+    "coalition"
    ],
    "ai": true
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-145693",
+   "vendor": "Microsoft",
+   "product": "Exchange Server",
+   "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+   "added": "2026-12-07",
+   "due": "2026-12-10",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 9.3,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
+  },
   {
    "cve": "CVE-2026-139934",
    "vendor": "Microsoft",
@@ -648,62 +705,50 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "cvss": 9.8,
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469"
-  },
-  {
-   "cve": "CVE-2025-41450",
-   "vendor": "Danfoss",
-   "product": "AK-SM 800A Series",
-   "name": "Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
-   "added": "2026-11-25",
-   "due": "2026-12-09",
-   "ransomware": false,
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "cvss": 8.2,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-41450"
   }
  ],
  "run_today": [
-  "Review Exchange Server and Outlook Web Access exposure, then apply Microsoft’s shared mitigations.",
-  "Check Azure API Management deployments and prioritize CISA’s mitigation direction for the exploited flaw.",
-  "Audit API credential access and rotate or secure credentials where exposure is identified."
+  "Check the KEV Catalog and prioritize vulnerabilities that affect your environment.",
+  "Verify GitHub repositories and software sources before users install Windows applications.",
+  "Review bot-account access, workflows, and release-signing credentials."
  ],
  "learn": [
   {
    "domain": "cyber",
-   "term": "API credentials",
-   "explainer": "API credentials are information used to authenticate access to an application programming interface. If stolen, they may let someone act through the access those credentials permit.",
-   "from_id": "e7d777eff5",
-   "from": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
-   "fromSource": "BleepingComputer"
+   "term": "Known Exploited Vulnerabilities (KEV) Catalog",
+   "explainer": "CISA’s catalog lists vulnerabilities for which there is evidence of active exploitation. It can help defenders identify issues to check and prioritize.",
+   "from_id": "13730fa1db",
+   "from": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "fromSource": "CISA Advisories"
   },
   {
    "domain": "warfare",
-   "term": "Underwater autonomy",
-   "explainer": "Underwater autonomy describes vehicles operating underwater without continuous human control. The vehicles in this report are designed to work without GPS and with minimal communications.",
-   "from_id": "9a62954559",
-   "from": "https://warontherocks.com/cogs-of-war/the-promise-and-peril-of-underwater-autonomy/",
-   "fromSource": "War on the Rocks"
+   "term": "VTOL",
+   "explainer": "VTOL means vertical takeoff and landing. A VTOL aircraft can take off and land vertically rather than needing a conventional runway.",
+   "from_id": "883a13dad5",
+   "from": "https://www.twz.com/air/x-bat-vtol-fighter-drone-nears-first-flight",
+   "fromSource": "The War Zone"
   },
   {
    "domain": "geo",
-   "term": "emergency government",
-   "explainer": "An emergency government is a government formed under circumstances described as an emergency. In this report, Eisenkot said he formed one before continuing coalition negotiations.",
-   "from_id": "a39b2039e9",
-   "from": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&amp;at_campaign=rss",
-   "fromSource": "BBC World"
+   "term": "export glut",
+   "explainer": "An export glut is an excess of goods being sold abroad. In the item, China’s export glut is described as putting pressure on middle-income economies.",
+   "from_id": "1873928c18",
+   "from": "https://www.atlanticcouncil.org/blogs/econographics/india-finds-itself-on-the-horns-of-a-trade-dilemma-with-china/",
+   "fromSource": "Atlantic Council"
   }
  ],
  "analysis": {
-  "headline": "Cyber Exposure Meets Strategic Uncertainty",
+  "headline": "Security Depends on Testing, Exposure, and Trust",
   "paragraphs": [
-   "The cyber reports point to pressure on several layers of digital infrastructure: Exchange and Azure flaws are described as actively exploited, while the South African port threat is contained but may strain an already struggling network. These accounts suggest defenders should connect vulnerability response with operational continuity, not treat them as separate concerns.",
-   "The other stories show how much depends on contested environments and constrained capabilities. Underwater vehicles designed to work without GPS and with minimal communications raise distinct operational questions. Meanwhile, the reports on Iran and Iraq, Israel’s proposed emergency government, and Pakistan’s accusation against India describe political balances or claims that remain sensitive or disputed.",
-   "For defenders and analysts, the practical thread is careful assessment under uncertainty: mitigate known exposures, monitor whether critical services remain affected, and distinguish reported claims from confirmed outcomes. Watch for updates on mitigations, port pressure, coalition negotiations, and the operational limits of autonomous systems; the supplied accounts do not establish what follows."
+   "The cyber stories span AI security research, actively exploited vulnerabilities, fake software repositories, and compromised cloud infrastructure. Together, they suggest that defenders must consider trust across models, software sources, accounts, and underlying systems—not just individual endpoints.",
+   "The KEV additions and Exchange Server zero-day report put vulnerability response in focus. The Azure API Management flaw is described as enabling remote admin-level operations, while Microsoft shared mitigations for attacks targeting Outlook Web Access users. Teams may need to check applicability and act on relevant guidance.",
+   "The warfare and geo stories also center on systems and relationships: autonomous combat aircraft, AI-fueled battle networks, and contested political or economic choices. Analysts should distinguish reported capabilities and official warnings from confirmed operational effects, and watch how technology, access, and strategic pressure are described."
   ],
   "takeaways": [
-   "Treat actively exploited vulnerabilities as an immediate exposure-review priority.",
-   "Pair cyber response with attention to the continuity of affected services.",
-   "Keep political claims and emerging operational implications distinct from confirmed outcomes."
+   "Check exposed systems against the KEV Catalog and applicable vendor mitigations.",
+   "Treat software repositories and automated accounts as important trust points.",
+   "Separate reported military capabilities from demonstrated operational effects."
   ]
  },
  "health": [
@@ -711,7 +756,7 @@
    "name": "CISA Advisories",
    "section": "cyber",
    "ok": true,
-   "n": 0
+   "n": 1
   },
   {
    "name": "Krebs on Security",
@@ -723,43 +768,43 @@
    "name": "BleepingComputer",
    "section": "cyber",
    "ok": true,
-   "n": 7
+   "n": 15
   },
   {
    "name": "The Hacker News",
    "section": "cyber",
    "ok": true,
-   "n": 3
+   "n": 8
   },
   {
    "name": "The Record",
    "section": "cyber",
    "ok": true,
-   "n": 0
+   "n": 5
   },
   {
    "name": "SecurityWeek",
    "section": "cyber",
    "ok": true,
-   "n": 2
+   "n": 8
   },
   {
    "name": "Help Net Security",
    "section": "cyber",
    "ok": true,
-   "n": 8
+   "n": 10
   },
   {
    "name": "Dark Reading",
    "section": "cyber",
    "ok": true,
-   "n": 0
+   "n": 4
   },
   {
    "name": "Unit 42",
    "section": "cyber",
    "ok": true,
-   "n": 0
+   "n": 1
   },
   {
    "name": "Google Threat Intelligence",
@@ -777,25 +822,25 @@
    "name": "Schneier on Security",
    "section": "cyber",
    "ok": true,
-   "n": 0
+   "n": 1
   },
   {
    "name": "War on the Rocks",
    "section": "warfare",
    "ok": true,
-   "n": 2
+   "n": 3
   },
   {
    "name": "The War Zone",
    "section": "warfare",
    "ok": true,
-   "n": 1
+   "n": 7
   },
   {
    "name": "Breaking Defense",
    "section": "warfare",
    "ok": true,
-   "n": 1
+   "n": 3
   },
   {
    "name": "Defense One",
@@ -807,13 +852,13 @@
    "name": "Defense News",
    "section": "warfare",
    "ok": true,
-   "n": 0
+   "n": 5
   },
   {
    "name": "Naval News",
    "section": "warfare",
    "ok": true,
-   "n": 0
+   "n": 4
   },
   {
    "name": "Bellingcat",
@@ -831,7 +876,7 @@
    "name": "UK Ministry of Defence",
    "section": "warfare",
    "ok": true,
-   "n": 1
+   "n": 2
   },
   {
    "name": "International Crisis Group",
@@ -849,13 +894,13 @@
    "name": "Atlantic Council",
    "section": "geo",
    "ok": true,
-   "n": 2
+   "n": 4
   },
   {
    "name": "Foreign Policy",
    "section": "geo",
    "ok": true,
-   "n": 0
+   "n": 3
   },
   {
    "name": "SpaceNews",
@@ -873,13 +918,13 @@
    "name": "The Diplomat",
    "section": "geo",
    "ok": true,
-   "n": 0
+   "n": 2
   },
   {
    "name": "SatNews",
    "section": "geo",
    "ok": true,
-   "n": 3
+   "n": 4
   },
   {
    "name": "BBC World",
@@ -891,13 +936,13 @@
    "name": "Al Jazeera",
    "section": "geo",
    "ok": true,
-   "n": 10
+   "n": 5
   },
   {
    "name": "DW",
    "section": "geo",
    "ok": true,
-   "n": 7
+   "n": 6
   }
  ]
 }
