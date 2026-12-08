@@ -1,28 +1,193 @@
 {
  "date": "2026-12-08",
  "edition": 267,
- "compiled": "2026-12-08T09:13:46.586Z",
+ "compiled": "2026-12-08T21:29:07.050Z",
  "model": "gpt-6-luna",
  "items": [
   {
-   "id": "dc67830f29",
+   "id": "68d3a67cdb",
    "section": "cyber",
-   "source": "BleepingComputer",
-   "weight": 0.6,
-   "title": "Woolworths shuts down website, online shopping after new breach",
-   "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
-   "snippet": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
-   "published": "2026-12-08T08:38:40.000Z",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "Siemens Mendix OIDC Provider",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+   "snippet": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-08-3.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versio",
+   "published": "2026-12-08T12:00:00.000Z",
    "also": [],
-   "score": 1.59,
-   "image": "/img/news/dc67830f29.webp",
+   "score": 1.7,
    "t": "2026-12-08",
-   "summary": "Woolworths has shut down its website and online shopping after a new security breach, according to the report.",
-   "why": "Check customer-facing services and incident communications for changes during the outage.",
+   "summary": "CISA says the Mendix OIDC Provider contains a token verification vulnerability; the available snippet does not provide further details.",
+   "why": "Check whether your environment uses the provider and review the full advisory for mitigation guidance.",
    "tags": [
-    "Woolworths",
-    "website",
-    "breach"
+    "Mendix",
+    "OIDC",
+    "token verification"
+   ],
+   "ai": true
+  },
+  {
+   "id": "56266a2bf3",
+   "section": "cyber",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "CISA Malcolm",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+   "snippet": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-02-2.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, l",
+   "published": "2026-12-08T12:00:00.000Z",
+   "also": [],
+   "score": 1.7,
+   "t": "2026-12-08",
+   "summary": "CISA says successful exploitation could allow an attacker to read and write data; the available snippet does not identify the affected system or data.",
+   "why": "Check whether CISA Malcolm is deployed and consult the full advisory for applicable fixes.",
+   "tags": [
+    "CISA Malcolm",
+    "read",
+    "write"
+   ],
+   "ai": true
+  },
+  {
+   "id": "d5543be50f",
+   "section": "cyber",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "Hitachi Energy RTU500 series CMU",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+   "snippet": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-03-2.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impa",
+   "published": "2026-12-08T12:00:00.000Z",
+   "also": [],
+   "score": 1.7,
+   "t": "2026-12-08",
+   "summary": "CISA says Hitachi Energy is aware of vulnerabilities affecting RTU500 product versions listed in its advisory.",
+   "why": "Inventory RTU500 versions and check the advisory for affected releases and mitigations.",
+   "tags": [
+    "Hitachi Energy",
+    "RTU500",
+    "vulnerabilities"
+   ],
+   "ai": true
+  },
+  {
+   "id": "7da7fdd2db",
+   "section": "cyber",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "Siemens Desigo CC, Siveillance Control",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+   "snippet": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-05-2.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in th",
+   "published": "2026-12-08T12:00:00.000Z",
+   "also": [],
+   "score": 1.7,
+   "t": "2026-12-08",
+   "summary": "CISA says OpenJDK released security updates addressing a critical vulnerability; the snippet names Siemens Desigo CC and Siveillance Control.",
+   "why": "Check whether these systems use affected OpenJDK versions and review the advisory for update guidance.",
+   "tags": [
+    "OpenJDK",
+    "Desigo CC",
+    "Siveillance Control"
+   ],
+   "ai": true
+  },
+  {
+   "id": "95c9b5a17f",
+   "section": "cyber",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "CEFALY Connected",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+   "snippet": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-01-2.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device",
+   "published": "2026-12-08T12:00:00.000Z",
+   "also": [],
+   "score": 1.7,
+   "t": "2026-12-08",
+   "summary": "CISA says successful exploitation could allow an attacker to take control; the available snippet does not specify the affected component.",
+   "why": "Check whether CEFALY Connected is in use and consult the advisory for the affected component and response.",
+   "tags": [
+    "CEFALY Connected",
+    "take control"
+   ],
+   "ai": true
+  },
+  {
+   "id": "33145c7fa3",
+   "section": "cyber",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "Siemens Industrial Edge Management Pro/Virtual",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+   "snippet": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-07-2.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup a",
+   "published": "2026-12-08T12:00:00.000Z",
+   "also": [],
+   "score": 1.7,
+   "t": "2026-12-08",
+   "summary": "CISA says Siemens is assessing the impact of Java4Shell on Industrial Edge Management Pro/Virtual.",
+   "why": "Check the product’s Java exposure and follow the advisory for impact and mitigation updates.",
+   "tags": [
+    "Siemens",
+    "Java4Shell",
+    "Industrial Edge"
+   ],
+   "ai": true
+  },
+  {
+   "id": "ab5a942725",
+   "section": "cyber",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "Schneider Electric Oracle Java SE and OpenJDK",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+   "snippet": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-04-2.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and Ope",
+   "published": "2026-12-08T12:00:00.000Z",
+   "also": [],
+   "score": 1.7,
+   "t": "2026-12-08",
+   "summary": "CISA says Schneider Electric is aware of a Java4Shell vulnerability affecting certain versions of Oracle Java SE and OpenJDK.",
+   "why": "Identify Oracle Java SE and OpenJDK versions in use and review the advisory for affected releases.",
+   "tags": [
+    "Java4Shell",
+    "Oracle Java SE",
+    "OpenJDK"
+   ],
+   "ai": true
+  },
+  {
+   "id": "d4561b9ade",
+   "section": "cyber",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "Siemens Mendix Runtime",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+   "snippet": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-09-2.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access",
+   "published": "2026-12-08T12:00:00.000Z",
+   "also": [],
+   "score": 1.7,
+   "t": "2026-12-08",
+   "summary": "CISA says listed Siemens Mendix Runtime products contain a session management vulnerability; the snippet provides no further detail.",
+   "why": "Check whether listed Mendix Runtime products are deployed and review the full advisory for mitigations.",
+   "tags": [
+    "Mendix Runtime",
+    "session management"
+   ],
+   "ai": true
+  },
+  {
+   "id": "d3b1f6b9d9",
+   "section": "cyber",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "Siemens Industrial Edge",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
+   "snippet": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-06-2.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industr",
+   "published": "2026-12-08T12:00:00.000Z",
+   "also": [],
+   "score": 1.7,
+   "t": "2026-12-08",
+   "summary": "CISA says Siemens is assessing the impact of NGINX2Root on Industrial Edge; the snippet cuts off before listing further details.",
+   "why": "Check Industrial Edge deployments and follow the advisory for affected components and response guidance.",
+   "tags": [
+    "Siemens",
+    "NGINX2Root",
+    "Industrial Edge"
    ],
    "ai": true
   },
@@ -35,8 +200,13 @@
    "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
    "snippet": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
    "published": "2026-12-08T07:36:09.000Z",
-   "also": [],
-   "score": 1.57,
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
+    }
+   ],
+   "score": 1.66,
    "image": "/img/news/b2fc4fa53f.webp",
    "t": "2026-12-08",
    "summary": "Fortra took the Cobalt Strike download server offline and revoked all license keys after what it called an “AI-driven cybersecurity event.”",
@@ -49,528 +219,354 @@
    "ai": true
   },
   {
-   "id": "7e96157f97",
-   "section": "cyber",
-   "source": "Unit 42",
-   "weight": 0.7,
-   "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
-   "url": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
-   "snippet": "Palo Alto Networks brings two original AI security papers to NeurIPS 2026, introducing new ways to test model alignment and safeguard AI evaluators. The post Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference appeared first on Unit 42 .",
-   "published": "2026-12-07T23:00:42.000Z",
-   "also": [],
-   "score": 1.49,
-   "image": "/img/news/7e96157f97.webp",
-   "t": "2026-12-07",
-   "summary": "Palo Alto Networks says two AI security papers accepted to NeurIPS 2026 present ways to test model alignment and safeguard AI evaluators.",
-   "why": "Defenders can assess whether AI systems and their evaluators are tested for alignment and reliability.",
-   "tags": [
-    "AI security",
-    "model alignment"
-   ],
-   "ai": true
-  },
-  {
-   "id": "c3fe628fed",
-   "section": "cyber",
-   "source": "SecurityWeek",
-   "weight": 0.5,
-   "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
-   "url": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
-   "snippet": "A threat actor has published a sample of 6.9 million records allegedly stolen from DoorDash. The post 274 Million Emails Potentially Impacted by DoorDash Data Breach appeared first on SecurityWeek .",
-   "published": "2026-12-08T08:57:35.000Z",
-   "also": [],
-   "score": 1.49,
-   "image": "/img/news/c3fe628fed.webp",
-   "t": "2026-12-08",
-   "summary": "A threat actor published a sample of 6.9 million records allegedly stolen from DoorDash; the headline says 274 million emails may be impacted.",
-   "why": "Check exposure assessments and customer notifications against confirmed information.",
-   "tags": [
-    "DoorDash",
-    "records",
-    "emails"
-   ],
-   "ai": true
-  },
-  {
-   "id": "00a61c7163",
-   "section": "cyber",
-   "source": "The Hacker News",
-   "weight": 0.5,
-   "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
-   "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
-   "snippet": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the chat and give you more inf",
-   "published": "2026-12-08T07:44:42.000Z",
-   "also": [],
-   "score": 1.47,
-   "image": "/img/news/00a61c7163.webp",
-   "t": "2026-12-08",
-   "summary": "WhatsApp says its optional Scam Alert feature warns users when a message from someone they do not know might be a scam, while preserving end-to-end encryption.",
-   "why": "Review user guidance on scam warnings and unknown senders.",
-   "tags": [
-    "WhatsApp",
-    "Scam Alert",
-    "encryption"
-   ],
-   "ai": true
-  },
-  {
-   "id": "13730fa1db",
-   "section": "cyber",
-   "source": "CISA Advisories",
-   "weight": 0.9,
-   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
-   "snippet": "<p>CISA has added one new vulnerability to its&nbsp;<a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\">Known Exploited Vulnerabilities (KEV) Catalog</a>, based on evidence of active exploitation.</p> <ul type=\"disc\"> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-145693\" target=\"_blank\">CVE-",
-   "published": "2026-12-07T12:00:00.000Z",
-   "also": [],
-   "score": 1.46,
-   "t": "2026-12-07",
-   "summary": "CISA says it added a vulnerability to its Known Exploited Vulnerabilities Catalog based on evidence of active exploitation.",
-   "why": "Check the KEV Catalog and prioritize applicable vulnerabilities for remediation.",
-   "tags": [
-    "CISA",
-    "KEV"
-   ],
-   "ai": true
-  },
-  {
-   "id": "6a72d12fd2",
-   "section": "cyber",
-   "source": "BleepingComputer",
-   "weight": 0.6,
-   "title": "AARP takes systems offline over AI-related security concerns",
-   "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
-   "snippet": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
-   "published": "2026-12-08T01:25:53.000Z",
-   "also": [],
-   "score": 1.44,
-   "image": "/img/news/6a72d12fd2.webp",
-   "t": "2026-12-08",
-   "summary": "AARP took some online systems offline to strengthen safeguards amid what it describes as rapid changes in artificial intelligence.",
-   "why": "Check the availability and security safeguards of affected online services.",
-   "tags": [
-    "AARP",
-    "systems offline",
-    "AI"
-   ],
-   "ai": true
-  },
-  {
-   "id": "db9c48056c",
-   "section": "cyber",
-   "source": "BleepingComputer",
-   "weight": 0.6,
-   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-   "snippet": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
-   "published": "2026-12-07T08:30:41.000Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/"
-    }
-   ],
-   "score": 1.44,
-   "image": "/img/news/db9c48056c.webp",
-   "t": "2026-12-07",
-   "summary": "Microsoft says a critical Exchange Server zero-day has been exploited in cross-site scripting attacks targeting Outlook Web Access users and shared mitigations.",
-   "why": "Review Microsoft’s mitigations and assess exposure of Outlook Web Access.",
-   "tags": [
-    "Exchange Server",
-    "zero-day",
-    "XSS"
-   ],
-   "ai": true
-  },
-  {
-   "id": "3da0b34c80",
-   "section": "cyber",
-   "source": "The Hacker News",
-   "weight": 0.5,
-   "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-   "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-   "snippet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a sp",
-   "published": "2026-12-08T06:10:57.000Z",
-   "also": [],
-   "score": 1.44,
-   "image": "/img/news/3da0b34c80.webp",
-   "t": "2026-12-08",
-   "summary": "CISA added a critical Microsoft Exchange flaw to its Known Exploited Vulnerabilities catalog, citing evidence of active exploitation.",
-   "why": "Check Exchange systems for exposure and prioritize remediation of the listed flaw.",
-   "tags": [
-    "Microsoft Exchange",
-    "CISA",
-    "exploitation"
-   ],
-   "ai": true
-  },
-  {
-   "id": "20a6c5ae21",
-   "section": "cyber",
-   "source": "SecurityWeek",
-   "weight": 0.5,
-   "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
-   "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
-   "snippet": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges. The post CISA Adds Exploited Azure API Management Vulnerability to KEV appeared first on SecurityWeek .",
-   "published": "2026-12-07T11:03:36.000Z",
-   "also": [
-    {
-     "source": "Dark Reading",
-     "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog"
-    }
-   ],
-   "score": 1.39,
-   "image": "/img/news/20a6c5ae21.webp",
-   "t": "2026-12-07",
-   "summary": "SecurityWeek reports CISA added an exploited Azure API Management vulnerability to KEV; the flaw could let a remote, unauthorized attacker perform admin-level operations.",
-   "why": "Check Azure API Management exposure and prioritize remediation of the listed vulnerability.",
-   "tags": [
-    "Azure API Management",
-    "KEV"
-   ],
-   "ai": true
-  },
-  {
-   "id": "f600417eda",
-   "section": "warfare",
-   "source": "War on the Rocks",
-   "weight": 0.6,
-   "title": "The Arsenal of Democracy Needs the Credit Market",
-   "url": "https://warontherocks.com/cogs-of-war/the-arsenal-of-democracy-needs-the-credit-market/",
-   "snippet": "In the first months of the Iran War, the United States used up at least half of its missile defense interceptors. To their credit, Congress and the Pentagon are taking this problem seriously. Last summer, the Pentagon awarded a seven-year contract worth up to $58.6 billion to rebuild Patriot stocks and another worth up",
-   "published": "2026-12-08T09:00:42.000Z",
-   "also": [],
-   "score": 1.6,
-   "image": "/img/news/f600417eda.webp",
-   "t": "2026-12-08",
-   "summary": "The article says the United States used up at least half of its missile defense interceptors in the first months of the Iran War, and that Congress and the Pentagon are addressing the issue.",
-   "why": "Interceptor use and the credit market connect military readiness with financing.",
-   "tags": [
-    "missile defense",
-    "interceptors",
-    "credit market"
-   ],
-   "ai": true
-  },
-  {
-   "id": "883a13dad5",
-   "section": "warfare",
-   "source": "The War Zone",
-   "weight": 0.6,
-   "title": "X-BAT VTOL “Fighter” Drone Nears First Flight",
-   "url": "https://www.twz.com/air/x-bat-vtol-fighter-drone-nears-first-flight",
-   "snippet": "Shield AI is counting down to begin tethered flight testing of its autonomous VTOL combat jet in Kansas. The post X-BAT VTOL “Fighter” Drone Nears First Flight appeared first on TWZ .",
-   "published": "2026-12-07T21:29:12.000Z",
-   "also": [],
-   "score": 1.36,
-   "image": "/img/news/883a13dad5.webp",
-   "t": "2026-12-07",
-   "summary": "Shield AI is preparing to begin tethered flight testing in Kansas for its autonomous VTOL combat jet, The War Zone reports.",
-   "why": "Tethered flight testing is an early operational milestone for an autonomous vertical-takeoff combat aircraft.",
-   "tags": [
-    "VTOL",
-    "autonomous"
-   ],
-   "ai": true
-  },
-  {
-   "id": "125ab30336",
-   "section": "warfare",
-   "source": "The War Zone",
-   "weight": 0.6,
-   "title": "China’s Confidence It Can Take Taiwan Is Growing, Top U.S. Commander In The Pacific Warns",
-   "url": "https://www.twz.com/news-features/chinas-confidence-it-can-take-taiwan-is-growing-top-u-s-commander-in-the-pacific-warns",
-   "snippet": "Adm. Sam Paparo pointed to hundreds of new fighters and ballistic missiles China added in just 18 months and said \"the hour does grow nigh.\" The post China’s Confidence It Can Take Taiwan Is Growing, Top U.S. Commander In The Pacific Warns appeared first on TWZ .",
-   "published": "2026-12-07T21:13:17.000Z",
-   "also": [],
-   "score": 1.35,
-   "image": "/img/news/125ab30336.webp",
-   "t": "2026-12-07",
-   "summary": "Adm. Sam Paparo warned that China’s confidence about taking Taiwan is growing, citing hundreds of new fighters and ballistic missiles added in 18 months.",
-   "why": "The warning links military capability growth to assessments of risk around Taiwan.",
-   "tags": [
-    "China",
-    "Taiwan"
-   ],
-   "ai": true
-  },
-  {
-   "id": "00d9a606a5",
+   "id": "9a7778acc4",
    "section": "warfare",
    "source": "Breaking Defense",
    "weight": 0.6,
-   "title": "As the space arms race speeds up, UN talks on preventing war in the heavens stall",
-   "url": "https://breakingdefense.com/2026/12/as-the-space-arms-race-speeds-up-un-talks-on-preventing-war-in-the-heavens-stall/",
-   "snippet": "Jessica West, senior researcher at Canada’s Project Ploughshares, said the current geopolitical divisions are so great that it seems like the antagonists are living in two different worlds.",
-   "published": "2026-12-07T20:51:43.000Z",
-   "also": [],
-   "score": 1.34,
-   "image": "/img/news/00d9a606a5.webp",
-   "t": "2026-12-07",
-   "summary": "Jessica West of Project Ploughshares said geopolitical divisions are so great that UN talks on preventing war in space have stalled.",
-   "why": "The stalled talks highlight difficulties in reaching shared rules for activity in space.",
-   "tags": [
-    "space",
-    "UN talks"
-   ],
-   "ai": true
-  },
-  {
-   "id": "228d138d44",
-   "section": "warfare",
-   "source": "War on the Rocks",
-   "weight": 0.6,
-   "title": "The Two Zelenskys, Part II",
-   "url": "https://warontherocks.com/ukraine-compass-the-two-zelenskys-part-ii/",
-   "snippet": "Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and analysis from across the political spectrum, only for War on the Rocks members. Each week, we bring you a curated selection of articles from Ukrainian media offering insight into how Ukrainians themselves debate the issues shaping their country",
-   "published": "2026-12-07T19:50:43.000Z",
-   "also": [],
-   "score": 1.32,
-   "image": "/img/news/228d138d44.webp",
-   "t": "2026-12-07",
-   "summary": "War on the Rocks describes a weekly digest of Ukrainian commentary and analysis from across the political spectrum.",
-   "why": "The digest offers a curated view of Ukrainian commentary, but the snippet gives no specific findings.",
-   "tags": [
-    "Ukraine",
-    "commentary"
-   ],
-   "ai": true
-  },
-  {
-   "id": "d9059c4969",
-   "section": "warfare",
-   "source": "The War Zone",
-   "weight": 0.6,
-   "title": "China’s Surging AI-Fueled ‘Kill Web’ Battle Networks Risk Eroding Key U.S. Military Advantage",
-   "url": "https://www.twz.com/news-features/chinas-surging-ai-fueled-kill-web-battle-networks-risk-eroding-key-u-s-military-advantage",
-   "snippet": "Ominous messages are coming from top U.S. officials over the Chinese military's rapid advances in networking that put targets at risk globally. The post China’s Surging AI-Fueled ‘Kill Web’ Battle Networks Risk Eroding Key U.S. Military Advantage appeared first on TWZ .",
-   "published": "2026-12-07T19:24:00.000Z",
-   "also": [],
-   "score": 1.31,
-   "image": "/img/news/d9059c4969.webp",
-   "t": "2026-12-07",
-   "summary": "The War Zone reports warnings from U.S. officials about China’s advances in AI-fueled military networks that could put targets at risk globally.",
-   "why": "AI-enabled battle networks make connectivity and targeting central to military operations.",
-   "tags": [
-    "AI",
-    "battle networks"
-   ],
-   "ai": true
-  },
-  {
-   "id": "33dc13cb2b",
-   "section": "warfare",
-   "source": "Breaking Defense",
-   "weight": 0.6,
-   "title": "New Swedish cabinet sticking to Ukraine support, own military expansion: Official",
-   "url": "https://breakingdefense.com/2026/12/new-swedish-cabinet-sticking-to-ukraine-support-own-military-expansion-official/",
-   "snippet": "A new cabinet was sworn in days after the Riksdag OKed a larger Swedish role in NATO.",
-   "published": "2026-12-07T18:14:41.000Z",
-   "also": [],
-   "score": 1.29,
-   "image": "/img/news/33dc13cb2b.webp",
-   "t": "2026-12-07",
-   "summary": "A new Swedish cabinet will continue support for Ukraine and expand its own military, an official said; the Riksdag approved a larger Swedish role in NATO.",
-   "why": "The report connects Sweden’s military expansion and Ukraine support with its role in NATO.",
-   "tags": [
-    "Sweden",
-    "NATO"
-   ],
-   "ai": true
-  },
-  {
-   "id": "0d0ce87f41",
-   "section": "warfare",
-   "source": "The War Zone",
-   "weight": 0.6,
-   "title": "Once An A-10 Defender, Senator Now Says It May Be Time To Retire The Warthog",
-   "url": "https://www.twz.com/air/once-an-a-10-defender-senator-now-says-it-may-be-time-to-retire-the-warthog",
-   "snippet": "Outgoing Iowa Senator Joni Ernst suggests the iconic attack jets could be transferred to foreign partners. The post Once An A-10 Defender, Senator Now Says It May Be Time To Retire The Warthog appeared first on TWZ .",
-   "published": "2026-12-07T17:36:50.000Z",
-   "also": [],
-   "score": 1.27,
-   "image": "/img/news/0d0ce87f41.webp",
-   "t": "2026-12-07",
-   "summary": "Outgoing Senator Joni Ernst suggests A-10 attack jets could be transferred to foreign partners and says it may be time to retire them.",
-   "why": "The proposal raises questions about the future role and transfer of attack aircraft.",
-   "tags": [
-    "A-10",
-    "aircraft"
-   ],
-   "ai": true
-  },
-  {
-   "id": "d1581e9487",
-   "section": "geo",
-   "source": "BBC World",
-   "weight": 0.6,
-   "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-   "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&amp;at_campaign=rss",
-   "snippet": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-   "published": "2026-12-08T08:04:14.000Z",
+   "title": "DoD acquisition reforms hindered by internal resistance, external limits: GAO",
+   "url": "https://breakingdefense.com/2026/12/dod-acquisition-reforms-hindered-by-internal-resistance-external-limits-gao/",
+   "snippet": "An ongoing transformation for Pentagon acquisitions still “risks perpetuating traditional, program-centric weapon systems acquisition under a new label,” according to a report from the Government Accountability Office.",
+   "published": "2026-12-08T20:33:00.000Z",
    "also": [],
    "score": 1.58,
-   "image": "/img/news/d1581e9487.webp",
+   "image": "/img/news/9a7778acc4.webp",
    "t": "2026-12-08",
-   "summary": "The Pentagon is preparing to pull troops from Europe and halt Ukraine aid if the US government shuts down, a move intended to pressure lawmakers toward a budget agreement by the 11 December deadline.",
-   "why": "The reported plans link US budget negotiations with troop presence in Europe and Ukraine aid.",
+   "summary": "A Government Accountability Office report says Pentagon acquisition reform risks preserving traditional, program-centric weapon-system acquisition under a new label.",
+   "why": "The report highlights how acquisition structures may affect the way defense capabilities are organized and delivered.",
    "tags": [
+    "acquisition",
     "Pentagon",
-    "Europe",
-    "Ukraine aid"
+    "GAO"
    ],
    "ai": true
   },
   {
-   "id": "d3c9b94fbf",
-   "section": "geo",
-   "source": "BBC World",
+   "id": "c13e6caac5",
+   "section": "warfare",
+   "source": "Breaking Defense",
    "weight": 0.6,
-   "title": "Retail giant Woolworths websites down after new suspected cyberattack",
-   "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&amp;at_campaign=rss",
-   "snippet": "It comes days after the Australian firm said a database with the information of 14m customers was breached.",
-   "published": "2026-12-08T06:52:29.000Z",
+   "title": "House appropriators propose funding stopgap with $2B boost for DoD cyber, AI",
+   "url": "https://breakingdefense.com/2026/12/house-appropriators-propose-funding-stopgap-with-2b-boost-for-dod-cyber-ai/",
+   "snippet": "Congress has a Dec. 11 deadline to approve a new continuing resolution before federal funding runs out, but House and Senate leaders have not come to an agreement on how to scope a stopgap funding package.",
+   "published": "2026-12-08T19:56:20.000Z",
+   "also": [],
+   "score": 1.57,
+   "image": "/img/news/c13e6caac5.webp",
+   "t": "2026-12-08",
+   "summary": "House appropriators propose a stopgap funding package with a $2B boost for DoD cyber and AI. House and Senate leaders have not agreed on its scope.",
+   "why": "The proposal links cyber and AI capability planning to congressional decisions on stopgap funding.",
+   "tags": [
+    "DoD cyber",
+    "AI",
+    "funding"
+   ],
+   "ai": true
+  },
+  {
+   "id": "ef2018096d",
+   "section": "warfare",
+   "source": "War on the Rocks",
+   "weight": 0.6,
+   "title": "Drones Are Only One Tool in the Cartel’s Expanding Lethal Arsenal",
+   "url": "https://warontherocks.com/drones-are-only-one-tool-in-the-cartels-expanding-lethal-arsenal/",
+   "snippet": "In 2025, Henry Ziemer wrote “The Future of Criminal Drone Use in Latin America,” where he argued the dangers of criminal groups in Latin America innovating their drone tactics so quickly. A year later, we asked him to revisit his arguments.Image: MidjourneyIn 2025, you highlighted how Latin American criminal groups wer",
+   "published": "2026-12-08T19:45:51.000Z",
+   "also": [],
+   "score": 1.56,
+   "image": "/img/news/ef2018096d.webp",
+   "t": "2026-12-08",
+   "summary": "Henry Ziemer revisits his arguments about criminal groups in Latin America innovating their drone tactics.",
+   "why": "The story examines drones as one part of criminal groups’ wider lethal arsenal.",
+   "tags": [
+    "drones",
+    "Latin America",
+    "criminal groups"
+   ],
+   "ai": true
+  },
+  {
+   "id": "36b2c07ab0",
+   "section": "warfare",
+   "source": "Breaking Defense",
+   "weight": 0.6,
+   "title": "NATO’s DIANA to begin first on-orbit space technology demos in 2027",
+   "url": "https://breakingdefense.com/2026/12/natos-diana-to-begin-first-on-orbit-space-technology-demos-in-2027/",
+   "snippet": "The Silver Arrow I mission will give six companies from five NATO countries an opportunity to validate their technologies in orbit, with demonstrations beginning in 2027.",
+   "published": "2026-12-08T19:30:00.000Z",
+   "also": [],
+   "score": 1.56,
+   "image": "/img/news/36b2c07ab0.webp",
+   "t": "2026-12-08",
+   "summary": "NATO’s DIANA plans first on-orbit space technology demonstrations in 2027, giving six companies from five NATO countries an opportunity to validate technologies.",
+   "why": "The demonstrations connect NATO-country companies with in-orbit validation of space technologies.",
+   "tags": [
+    "NATO",
+    "space technology",
+    "on-orbit"
+   ],
+   "ai": true
+  },
+  {
+   "id": "42b4673d31",
+   "section": "warfare",
+   "source": "Breaking Defense",
+   "weight": 0.6,
+   "title": "Sovereign AI: Building the foundations for greater defense capability",
+   "url": "https://breakingdefense.com/2026/12/sovereign-ai-building-the-foundations-for-greater-defense-capability/",
+   "snippet": "[Sponsored] As AI becomes more important to defense, sovereign AI can help organizations manage dependencies and retain control over the technology they rely on",
+   "published": "2026-12-08T19:23:00.000Z",
+   "also": [],
+   "score": 1.56,
+   "image": "/img/news/42b4673d31.webp",
+   "t": "2026-12-08",
+   "summary": "A sponsored article says sovereign AI can help defense organizations manage dependencies and retain control over the technology they rely on.",
+   "why": "It frames control of technology dependencies as relevant to defense AI capability.",
+   "tags": [
+    "sovereign AI",
+    "defense",
+    "dependencies"
+   ],
+   "ai": true
+  },
+  {
+   "id": "e8d3d70154",
+   "section": "warfare",
+   "source": "The War Zone",
+   "weight": 0.6,
+   "title": "Australia’s Hypersonic Missile Testing Push Accelerates On Multiple Fronts",
+   "url": "https://www.twz.com/air/australias-hypersonic-missile-testing-push-accelerates-on-multiple-fronts",
+   "snippet": "Canberra has confirmed recent U.S.-Australian hypersonic cruise missile testing as domestic weapons production gathers pace. The post Australia’s Hypersonic Missile Testing Push Accelerates On Multiple Fronts appeared first on TWZ .",
+   "published": "2026-12-08T18:52:59.000Z",
    "also": [],
    "score": 1.55,
-   "image": "/img/news/d3c9b94fbf.webp",
+   "image": "/img/news/e8d3d70154.webp",
    "t": "2026-12-08",
-   "summary": "Woolworths websites are down after a suspected cyberattack; the company said days earlier that a database with information of 14m customers was breached.",
-   "why": "Check customer-facing services and assess what customer data may be affected.",
+   "summary": "The War Zone reports that Canberra confirmed recent U.S.-Australian hypersonic cruise missile testing as domestic weapons production gathers pace.",
+   "why": "The report links missile testing with the pace of domestic weapons production.",
    "tags": [
-    "Woolworths",
-    "cyberattack",
-    "customer data"
+    "hypersonic",
+    "missile testing",
+    "Australia"
    ],
    "ai": true
   },
   {
-   "id": "d850e3990f",
+   "id": "ede3d1de60",
+   "section": "warfare",
+   "source": "Breaking Defense",
+   "weight": 0.6,
+   "title": "Without FY27 funding for AI infrastructure and autonomy, Pentagon CTO says he will ‘be bummed’",
+   "url": "https://breakingdefense.com/2026/12/without-fy27-funding-for-ai-infrastructure-and-autonomy-pentagon-cto-says-he-will-be-bummed/",
+   "snippet": "Emil Michael identified AI computing infrastructure and autonomous warfare capabilities as two of his top priorities for the department, both of which are heavily reliant on funding from a stalled $350 billion reconciliation package.",
+   "published": "2026-12-08T18:55:00.000Z",
+   "also": [],
+   "score": 1.55,
+   "image": "/img/news/ede3d1de60.webp",
+   "t": "2026-12-08",
+   "summary": "The Pentagon CTO identifies AI computing infrastructure and autonomous warfare capabilities as priorities reliant on funding from a stalled reconciliation package.",
+   "why": "Funding decisions may shape support for AI infrastructure and autonomous warfare capabilities.",
+   "tags": [
+    "AI infrastructure",
+    "autonomy",
+    "funding"
+   ],
+   "ai": true
+  },
+  {
+   "id": "de26311519",
+   "section": "warfare",
+   "source": "The War Zone",
+   "weight": 0.6,
+   "title": "Navy Munitions Inventories Never Dipped Below Warning Thresholds During Epic Fury, CNO Says",
+   "url": "https://www.twz.com/sea/navy-munitions-inventories-never-dipped-below-warning-thresholds-during-epic-fury-cno-says",
+   "snippet": "The CNO says Epic Fury was \"derived very quickly\" but munitions use didn't reach a level where special approvals would have been needed to use more. The post Navy Munitions Inventories Never Dipped Below Warning Thresholds During Epic Fury, CNO Says appeared first on TWZ .",
+   "published": "2026-12-08T18:44:20.000Z",
+   "also": [],
+   "score": 1.54,
+   "image": "/img/news/de26311519.webp",
+   "t": "2026-12-08",
+   "summary": "The CNO says munitions inventories did not fall below warning thresholds during Epic Fury and that use did not require special approvals.",
+   "why": "The account offers a view of munitions use relative to stated inventory warning thresholds.",
+   "tags": [
+    "Navy",
+    "munitions",
+    "inventories"
+   ],
+   "ai": true
+  },
+  {
+   "id": "df09a791f9",
+   "section": "geo",
+   "source": "Atlantic Council",
+   "weight": 0.6,
+   "title": "Ukraine’s new army chief helps stem the tide of Russia’s invasion",
+   "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraines-new-army-chief-helps-stem-the-tide-of-russias-invasion/",
+   "snippet": "Since his appointment in July 2026, Ukraine’s new Commander-in-Chief Mykhailo Drapatyi has helped Ukraine stem the tide of Russia's invasion by sidelining the old guard and empowering a new generation of commanders, writes Mykola Bielieskov. The post Ukraine’s new army chief helps stem the tide of Russia’s invasion app",
+   "published": "2026-12-08T18:55:50.000Z",
+   "also": [],
+   "score": 1.55,
+   "image": "/img/news/df09a791f9.webp",
+   "t": "2026-12-08",
+   "summary": "Mykola Bielieskov writes that Ukraine’s new army chief, appointed in July 2026, helped stem Russia’s invasion by sidelining the old guard and empowering new commanders.",
+   "why": "The account links command appointments and leadership changes to Ukraine’s military response.",
+   "tags": [
+    "Ukraine",
+    "army chief",
+    "commanders"
+   ],
+   "ai": true
+  },
+  {
+   "id": "edaebc599d",
+   "section": "geo",
+   "source": "Atlantic Council",
+   "weight": 0.6,
+   "title": "Advancing US-Taiwan emerging technology partnerships in Latin America",
+   "url": "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/advancing-us-taiwan-emerging-technology-partnerships-in-latin-america/",
+   "snippet": "Many Latin American nations want to enter emerging technology supply chains. This is a strategic opportunity for Washington to work with Taipei, leveraging its complementary economic statecraft tools to bridge the gap. The post Advancing US-Taiwan emerging technology partnerships in Latin America appeared first on Atla",
+   "published": "2026-12-08T18:30:00.000Z",
+   "also": [],
+   "score": 1.54,
+   "image": "/img/news/edaebc599d.webp",
+   "t": "2026-12-08",
+   "summary": "The Atlantic Council says Latin American interest in emerging technology supply chains creates an opportunity for Washington and Taipei to work together.",
+   "why": "The proposed partnership concerns strategic links between Latin America, Washington, and Taipei.",
+   "tags": [
+    "technology supply chains",
+    "Latin America",
+    "Taipei"
+   ],
+   "ai": true
+  },
+  {
+   "id": "4b0ec4f006",
    "section": "geo",
    "source": "BBC World",
    "weight": 0.6,
-   "title": "North Koreans told to use app to donate for warships",
-   "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&amp;at_campaign=rss",
-   "snippet": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
-   "published": "2026-12-08T04:19:33.000Z",
+   "title": "Far right takes power in German state for first time since World War Two",
+   "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&amp;at_campaign=rss",
+   "snippet": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+   "published": "2026-12-08T16:56:50.000Z",
    "also": [],
-   "score": 1.5,
-   "image": "/img/news/d850e3990f.webp",
+   "score": 1.51,
+   "image": "/img/news/4b0ec4f006.webp",
    "t": "2026-12-08",
-   "summary": "Reports say North Koreans are being told to use an app to donate for warships; the government imposes fundraising contributions despite ending its tax system in 1974.",
-   "why": "The app and fundraising report offer a glimpse of state-led resource mobilization.",
+   "summary": "The BBC reports that AfD’s Ulrich Siegmund became leader of Saxony-Anhalt, and that Germany’s chancellor called the moment a profound turning-point.",
+   "why": "The development is relevant to political shifts within Germany.",
    "tags": [
-    "North Korea",
-    "app",
-    "warships"
+    "Germany",
+    "Saxony-Anhalt",
+    "AfD"
    ],
    "ai": true
   },
   {
-   "id": "eabd702523",
-   "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Palestine Weekly: Eisenkot announces new coalition, amid settler pogroms",
-   "url": "https://www.aljazeera.com/news/2026/12/8/palestine-weekly-eisenkot-announces-new-coalition-amid-settler-pogroms?traffic_source=rss",
-   "snippet": "Gadi Eisenkot's move towards forming a government has raised more questions than answers about Israel's future.",
-   "published": "2026-12-08T07:28:35.000Z",
-   "also": [],
-   "score": 1.46,
-   "image": "/img/news/eabd702523.webp",
-   "t": "2026-12-08",
-   "summary": "Gadi Eisenkot's move towards forming a government has raised questions about Israel's future, according to the article.",
-   "why": "Coalition formation may shape the political context for developments in Israel.",
-   "tags": [
-    "Eisenkot",
-    "coalition",
-    "Israel"
-   ],
-   "ai": true
-  },
-  {
-   "id": "45c29a3560",
-   "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Attacks on water systems are now a common feature of war",
-   "url": "https://www.aljazeera.com/opinions/2026/12/8/attacks-on-water-systems-are-now-a-common-feature-of-war?traffic_source=rss",
-   "snippet": "Urgent action is needed to uphold international law and stop the targeting of water infrastructure in war.",
-   "published": "2026-12-08T06:46:53.000Z",
-   "also": [],
-   "score": 1.45,
-   "image": "/img/news/45c29a3560.webp",
-   "t": "2026-12-08",
-   "summary": "The article says attacks on water systems are now a common feature of war and calls for action to uphold international law and stop the targeting of water infrastructure.",
-   "why": "Water infrastructure is a critical civilian resource and a concern in conflict analysis.",
-   "tags": [
-    "water systems",
-    "war",
-    "infrastructure"
-   ],
-   "ai": true
-  },
-  {
-   "id": "f8b50abff5",
-   "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Failed UN leadership is failing UN staff",
-   "url": "https://www.aljazeera.com/opinions/2026/12/8/failed-un-leadership-is-failing-un-staff?traffic_source=rss",
-   "snippet": "The dismissal of 70 UNRWA staff is not meant to protect their colleagues. It is meant to appease the US and Israel.",
-   "published": "2026-12-08T06:35:48.000Z",
-   "also": [],
-   "score": 1.45,
-   "image": "/img/news/f8b50abff5.webp",
-   "t": "2026-12-08",
-   "summary": "The article argues that the dismissal of 70 UNRWA staff is intended to appease the US and Israel, not protect their colleagues.",
-   "why": "The dispute may affect analysis of UNRWA and its staff in the political context described.",
-   "tags": [
-    "UNRWA",
-    "staff",
-    "US"
-   ],
-   "ai": true
-  },
-  {
-   "id": "9cfd68135b",
+   "id": "0399ad7d13",
    "section": "geo",
    "source": "BBC World",
    "weight": 0.6,
-   "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
-   "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&amp;at_campaign=rss",
-   "snippet": "Nvidia's general counsel Tim Teter made a series of revelations when he was questioned by Congress.",
-   "published": "2026-12-08T01:09:29.000Z",
+   "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+   "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&amp;at_campaign=rss",
+   "snippet": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
+   "published": "2026-12-08T17:18:43.000Z",
    "also": [],
-   "score": 1.43,
-   "image": "/img/news/9cfd68135b.webp",
+   "score": 1.51,
+   "image": "/img/news/0399ad7d13.webp",
    "t": "2026-12-08",
-   "summary": "Nvidia general counsel Tim Teter made a series of revelations when questioned by Congress about finding out about Jensen Huang's affair with an alleged spy, the headline says.",
-   "why": "The congressional questioning is relevant to tracking the issue described in the headline.",
+   "summary": "The BBC reports that Estonia’s defence minister questioned whether NATO would be ready to fend off a Russian attack before 2030.",
+   "why": "The statement raises questions about NATO readiness and regional security in Estonia’s assessment.",
    "tags": [
-    "Nvidia",
-    "Congress",
-    "alleged spy"
+    "Estonia",
+    "NATO",
+    "readiness"
    ],
    "ai": true
   },
   {
-   "id": "d48ab12135",
+   "id": "2f238b90cc",
+   "section": "geo",
+   "source": "SpaceNews",
+   "weight": 0.6,
+   "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
+   "url": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
+   "snippet": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […] The post Craft Prospect builds the foundations of Smart, Secure, Space appeared first ",
+   "published": "2026-12-08T16:09:19.000Z",
+   "also": [],
+   "score": 1.49,
+   "image": "/img/news/2f238b90cc.webp",
+   "t": "2026-12-08",
+   "summary": "SpaceNews describes demand for intelligent, connected, secure satellite networks as capabilities and mission requirements grow more complex.",
+   "why": "The story highlights the operational relevance of autonomy and security in satellite networks.",
+   "tags": [
+    "satellite networks",
+    "autonomy",
+    "secure"
+   ],
+   "ai": true
+  },
+  {
+   "id": "e670408d3e",
    "section": "geo",
    "source": "Foreign Policy",
    "weight": 0.6,
-   "title": "Israel’s Eisenkot Is Close to Forming a Coalition Government",
-   "url": "https://foreignpolicy.com/2026/12/07/israel-eisenkot-coalition-government-yashar-netanyahu-arabs-ultra-orthodox/",
-   "snippet": "But even one defection could stop the opposition leader from unseating Netanyahu.",
-   "published": "2026-12-07T21:42:47.000Z",
+   "title": "Beware a Frozen Water War",
+   "url": "https://foreignpolicy.com/2026/12/08/hormuz-oil-gas-trump-iran-china-blockade-water-war/",
+   "snippet": "Hormuz augurs a new era of enduring and destructive stalemates at sea.",
+   "published": "2026-12-08T15:49:46.000Z",
    "also": [],
-   "score": 1.36,
-   "image": "/img/news/d48ab12135.webp",
-   "t": "2026-12-07",
-   "summary": "Foreign Policy reports Israel’s Eisenkot is close to forming a coalition government, but even one defection could prevent the opposition leader from unseating Netanyahu.",
-   "why": "The report points to the significance of coalition cohesion in Israeli politics.",
+   "score": 1.48,
+   "image": "/img/news/e670408d3e.webp",
+   "t": "2026-12-08",
+   "summary": "Foreign Policy says Hormuz points to a new era of enduring and destructive stalemates at sea.",
+   "why": "The framing draws attention to the strategic implications of prolonged maritime stalemates.",
    "tags": [
-    "Israel",
-    "coalition"
+    "Hormuz",
+    "stalemates",
+    "sea"
+   ],
+   "ai": true
+  },
+  {
+   "id": "9a6750c3cb",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "Can Qatar still mediate after Iran’s attack on its LNG carrier?",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss",
+   "snippet": "After Iran's attack on Qatar’s LNG carrier, analyst Abdulla Al-Otaibi warns hardliners are gaining.",
+   "published": "2026-12-08T20:32:03.000Z",
+   "also": [],
+   "score": 1.48,
+   "image": "/img/news/9a6750c3cb.webp",
+   "t": "2026-12-08",
+   "summary": "Al Jazeera asks whether Qatar can continue mediating after an attack on its LNG carrier; analyst Abdulla Al-Otaibi warns that hardliners are gaining.",
+   "why": "The story connects an attack on an LNG carrier with questions about Qatar’s mediation role.",
+   "tags": [
+    "Qatar",
+    "mediation",
+    "LNG carrier"
+   ],
+   "ai": true
+  },
+  {
+   "id": "5a9da4e50d",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "Hezbollah urges nationwide strike in Lebanon over explosives case",
+   "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss",
+   "snippet": "The group calls for protests on Wednesday after President Joseph Aoun says there is ‘no going back’ on court decision.",
+   "published": "2026-12-08T20:29:18.000Z",
+   "also": [],
+   "score": 1.48,
+   "image": "/img/news/5a9da4e50d.webp",
+   "t": "2026-12-08",
+   "summary": "Hezbollah called for protests in Lebanon over an explosives case after President Joseph Aoun said there was no going back on a court decision.",
+   "why": "The call and response reflect tensions around a court decision in Lebanon.",
+   "tags": [
+    "Hezbollah",
+    "Lebanon",
+    "court decision"
    ],
    "ai": true
   }
@@ -722,47 +718,47 @@
   }
  ],
  "run_today": [
-  "Check Microsoft Exchange exposure and remediation status for the flaw CISA added to its KEV catalog.",
-  "Review Cobalt Strike deployments and license status following Fortra’s revocation.",
-  "Check Woolworths-related customer-facing services and incident updates for confirmed changes."
+  "Inventory Mendix OIDC Provider deployments and check the advisory for token-verification mitigations.",
+  "Review CISA Malcolm deployments and consult the advisory for controls against unauthorized data access.",
+  "Check Java SE and OpenJDK versions in OT environments against the Java4Shell advisories."
  ],
  "learn": [
   {
    "domain": "cyber",
-   "term": "Known Exploited Vulnerabilities catalog",
-   "explainer": "CISA’s Known Exploited Vulnerabilities catalog lists security flaws for which CISA cites evidence of active exploitation. The Exchange item reports that a critical flaw was added to this catalog.",
-   "from_id": "3da0b34c80",
-   "from": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-   "fromSource": "The Hacker News"
+   "term": "token verification",
+   "explainer": "Token verification is the process of checking whether a digital token is valid before accepting it. The Mendix OIDC Provider snippet identifies a vulnerability in this process.",
+   "from_id": "68d3a67cdb",
+   "from": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+   "fromSource": "CISA Advisories"
   },
   {
    "domain": "warfare",
-   "term": "missile defense interceptors",
-   "explainer": "Missile defense interceptors are weapons used to counter incoming missiles. The article discusses their use in the Iran War and the reported concern about how many were used.",
-   "from_id": "f600417eda",
-   "from": "https://warontherocks.com/cogs-of-war/the-arsenal-of-democracy-needs-the-credit-market/",
-   "fromSource": "War on the Rocks"
+   "term": "acquisition",
+   "explainer": "Defense acquisition is the process of obtaining military systems and capabilities. The GAO report snippet discusses how Pentagon acquisition may remain program-centric despite reform.",
+   "from_id": "9a7778acc4",
+   "from": "https://breakingdefense.com/2026/12/dod-acquisition-reforms-hindered-by-internal-resistance-external-limits-gao/",
+   "fromSource": "Breaking Defense"
   },
   {
    "domain": "geo",
-   "term": "budget shutdown",
-   "explainer": "A government shutdown is the condition referenced in the report as a possible trigger for plans to pull troops from Europe and halt Ukraine aid. The snippet links those preparations to budget negotiations.",
-   "from_id": "d1581e9487",
-   "from": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&amp;at_campaign=rss",
-   "fromSource": "BBC World"
+   "term": "technology supply chains",
+   "explainer": "Technology supply chains are the networks involved in producing and supplying technology. The story describes Latin American nations seeking to enter emerging technology supply chains.",
+   "from_id": "edaebc599d",
+   "from": "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/advancing-us-taiwan-emerging-technology-partnerships-in-latin-america/",
+   "fromSource": "Atlantic Council"
   }
  ],
  "analysis": {
-  "headline": "Readiness, service disruption and political pressure",
+  "headline": "OT advisories put vulnerability review in focus",
   "paragraphs": [
-   "The top stories describe pressures on systems that support public life and security. Woolworths shut down its website and online shopping after a breach, while Fortra took its Cobalt Strike download server offline and revoked license keys after an event it called AI-driven. The DoorDash report also describes allegedly stolen records.",
-   "The warfare and geopolitical items point to resource constraints and political decisions. The Iran War story says the United States used up at least half of its missile defense interceptors in the first months of the war. Separately, the Pentagon is preparing to pull troops from Europe and halt Ukraine aid if the US government shuts down.",
-   "Together, these reports suggest that operational capacity and continuity can depend on both technical response and decisions about resources. Defenders should watch for confirmed updates on the breaches, service availability and security actions. Analysts should distinguish reported plans and allegations from outcomes, and track how the budget negotiations develop."
+   "The top stories are a cluster of CISA advisories affecting named industrial and connected products. The snippets describe token verification, session management, and possible data access or control, while several mention Java-related issues. They do not provide enough detail to compare severity or establish shared exposure.",
+   "For defenders, the immediate common task is to identify whether the named products and versions are present, then consult the full advisories for affected releases and mitigations. The snippets alone leave important details unclear, including the affected versions in several cases and the specific impact of some vulnerabilities.",
+   "For analysts, the set suggests that product-specific review matters alongside tracking cross-product issues such as Java4Shell. Watch for fuller advisory details on impact, affected versions, and recommended actions; avoid treating an assessment of impact as confirmation of exposure."
   ],
   "takeaways": [
-   "Confirm breach and outage details before treating reported exposure as established.",
-   "Track how Fortra’s license revocation affects Cobalt Strike availability.",
-   "Watch for updates on budget negotiations and the Pentagon’s stated preparations."
+   "Inventory the named products before deciding whether an advisory applies.",
+   "Check full advisories for affected versions and mitigation guidance.",
+   "Treat impact assessments as incomplete until more details are available."
   ]
  },
  "health": [
@@ -770,7 +766,7 @@
    "name": "CISA Advisories",
    "section": "cyber",
    "ok": true,
-   "n": 1
+   "n": 10
   },
   {
    "name": "Krebs on Security",
@@ -782,13 +778,13 @@
    "name": "BleepingComputer",
    "section": "cyber",
    "ok": true,
-   "n": 14
+   "n": 15
   },
   {
    "name": "The Hacker News",
    "section": "cyber",
    "ok": true,
-   "n": 10
+   "n": 14
   },
   {
    "name": "The Record",
@@ -800,7 +796,7 @@
    "name": "SecurityWeek",
    "section": "cyber",
    "ok": true,
-   "n": 9
+   "n": 10
   },
   {
    "name": "Help Net Security",
@@ -812,7 +808,7 @@
    "name": "Dark Reading",
    "section": "cyber",
    "ok": true,
-   "n": 4
+   "n": 6
   },
   {
    "name": "Unit 42",
@@ -830,31 +826,31 @@
    "name": "Microsoft Security",
    "section": "cyber",
    "ok": true,
-   "n": 0
+   "n": 1
   },
   {
    "name": "Schneier on Security",
    "section": "cyber",
    "ok": true,
-   "n": 1
+   "n": 2
   },
   {
    "name": "War on the Rocks",
    "section": "warfare",
    "ok": true,
-   "n": 4
+   "n": 3
   },
   {
    "name": "The War Zone",
    "section": "warfare",
    "ok": true,
-   "n": 6
+   "n": 8
   },
   {
    "name": "Breaking Defense",
    "section": "warfare",
    "ok": true,
-   "n": 3
+   "n": 11
   },
   {
    "name": "Defense One",
@@ -866,13 +862,13 @@
    "name": "Defense News",
    "section": "warfare",
    "ok": true,
-   "n": 5
+   "n": 8
   },
   {
    "name": "Naval News",
    "section": "warfare",
    "ok": true,
-   "n": 4
+   "n": 7
   },
   {
    "name": "Bellingcat",
@@ -890,7 +886,7 @@
    "name": "UK Ministry of Defence",
    "section": "warfare",
    "ok": true,
-   "n": 1
+   "n": 0
   },
   {
    "name": "International Crisis Group",
@@ -908,19 +904,19 @@
    "name": "Atlantic Council",
    "section": "geo",
    "ok": true,
-   "n": 4
+   "n": 7
   },
   {
    "name": "Foreign Policy",
    "section": "geo",
    "ok": true,
-   "n": 3
+   "n": 5
   },
   {
    "name": "SpaceNews",
    "section": "geo",
    "ok": true,
-   "n": 0
+   "n": 1
   },
   {
    "name": "RAND",
@@ -932,7 +928,7 @@
    "name": "The Diplomat",
    "section": "geo",
    "ok": true,
-   "n": 2
+   "n": 5
   },
   {
    "name": "SatNews",
@@ -944,13 +940,13 @@
    "name": "BBC World",
    "section": "geo",
    "ok": true,
-   "n": 7
+   "n": 5
   },
   {
    "name": "Al Jazeera",
    "section": "geo",
    "ok": true,
-   "n": 3
+   "n": 7
   },
   {
    "name": "DW",
