@@ -1,0 +1,957 @@
+{
+ "date": "2026-12-09",
+ "edition": 268,
+ "compiled": "2026-12-09T06:00:32.162Z",
+ "model": "gpt-6-luna",
+ "items": [
+  {
+   "id": "a1a2256693",
+   "section": "cyber",
+   "source": "Krebs on Security",
+   "weight": 0.7,
+   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+   "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+   "snippet": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange S",
+   "published": "2026-12-09T00:42:14.000Z",
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/"
+    }
+   ],
+   "score": 1.94,
+   "image": "/img/news/a1a2256693.webp",
+   "t": "2026-12-09",
+   "summary": "Microsoft says it released updates for more than 1,300 security holes and warned of attackers exploiting an unpatched critical Outlook bug.",
+   "why": "Prioritize applicable updates and check Outlook exposure to the unpatched bug.",
+   "tags": [
+    "Outlook",
+    "zero-day",
+    "updates"
+   ],
+   "ai": true
+  },
+  {
+   "id": "68d3a67cdb",
+   "section": "cyber",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "Siemens Mendix OIDC Provider",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+   "snippet": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-08-3.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versio",
+   "published": "2026-12-08T12:00:00.000Z",
+   "also": [],
+   "score": 1.52,
+   "t": "2026-12-08",
+   "summary": "CISA says the Mendix OIDC Provider contains a token verification vulnerability; the available snippet does not provide further details.",
+   "why": "Check whether your environment uses the provider and review the full advisory for mitigation guidance.",
+   "tags": [
+    "Mendix",
+    "OIDC",
+    "token verification"
+   ],
+   "ai": true
+  },
+  {
+   "id": "56266a2bf3",
+   "section": "cyber",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "CISA Malcolm",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+   "snippet": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-02-2.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, l",
+   "published": "2026-12-08T12:00:00.000Z",
+   "also": [],
+   "score": 1.52,
+   "t": "2026-12-08",
+   "summary": "CISA says successful exploitation could allow an attacker to read and write data; the available snippet does not identify the affected system or data.",
+   "why": "Check whether CISA Malcolm is deployed and consult the full advisory for applicable fixes.",
+   "tags": [
+    "CISA Malcolm",
+    "read",
+    "write"
+   ],
+   "ai": true
+  },
+  {
+   "id": "d5543be50f",
+   "section": "cyber",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "Hitachi Energy RTU500 series CMU",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+   "snippet": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-03-2.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impa",
+   "published": "2026-12-08T12:00:00.000Z",
+   "also": [],
+   "score": 1.52,
+   "t": "2026-12-08",
+   "summary": "CISA says Hitachi Energy is aware of vulnerabilities affecting RTU500 product versions listed in its advisory.",
+   "why": "Inventory RTU500 versions and check the advisory for affected releases and mitigations.",
+   "tags": [
+    "Hitachi Energy",
+    "RTU500",
+    "vulnerabilities"
+   ],
+   "ai": true
+  },
+  {
+   "id": "7da7fdd2db",
+   "section": "cyber",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "Siemens Desigo CC, Siveillance Control",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+   "snippet": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-05-2.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in th",
+   "published": "2026-12-08T12:00:00.000Z",
+   "also": [],
+   "score": 1.52,
+   "t": "2026-12-08",
+   "summary": "CISA says OpenJDK released security updates addressing a critical vulnerability; the snippet names Siemens Desigo CC and Siveillance Control.",
+   "why": "Check whether these systems use affected OpenJDK versions and review the advisory for update guidance.",
+   "tags": [
+    "OpenJDK",
+    "Desigo CC",
+    "Siveillance Control"
+   ],
+   "ai": true
+  },
+  {
+   "id": "95c9b5a17f",
+   "section": "cyber",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "CEFALY Connected",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+   "snippet": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-01-2.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device",
+   "published": "2026-12-08T12:00:00.000Z",
+   "also": [],
+   "score": 1.52,
+   "t": "2026-12-08",
+   "summary": "CISA says successful exploitation could allow an attacker to take control; the available snippet does not specify the affected component.",
+   "why": "Check whether CEFALY Connected is in use and consult the advisory for the affected component and response.",
+   "tags": [
+    "CEFALY Connected",
+    "take control"
+   ],
+   "ai": true
+  },
+  {
+   "id": "33145c7fa3",
+   "section": "cyber",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "Siemens Industrial Edge Management Pro/Virtual",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+   "snippet": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-07-2.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup a",
+   "published": "2026-12-08T12:00:00.000Z",
+   "also": [],
+   "score": 1.52,
+   "t": "2026-12-08",
+   "summary": "CISA says Siemens is assessing the impact of Java4Shell on Industrial Edge Management Pro/Virtual.",
+   "why": "Check the product’s Java exposure and follow the advisory for impact and mitigation updates.",
+   "tags": [
+    "Siemens",
+    "Java4Shell",
+    "Industrial Edge"
+   ],
+   "ai": true
+  },
+  {
+   "id": "ab5a942725",
+   "section": "cyber",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "Schneider Electric Oracle Java SE and OpenJDK",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+   "snippet": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-04-2.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and Ope",
+   "published": "2026-12-08T12:00:00.000Z",
+   "also": [],
+   "score": 1.52,
+   "t": "2026-12-08",
+   "summary": "CISA says Schneider Electric is aware of a Java4Shell vulnerability affecting certain versions of Oracle Java SE and OpenJDK.",
+   "why": "Identify Oracle Java SE and OpenJDK versions in use and review the advisory for affected releases.",
+   "tags": [
+    "Java4Shell",
+    "Oracle Java SE",
+    "OpenJDK"
+   ],
+   "ai": true
+  },
+  {
+   "id": "d4561b9ade",
+   "section": "cyber",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "Siemens Mendix Runtime",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+   "snippet": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-09-2.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access",
+   "published": "2026-12-08T12:00:00.000Z",
+   "also": [],
+   "score": 1.52,
+   "t": "2026-12-08",
+   "summary": "CISA says listed Siemens Mendix Runtime products contain a session management vulnerability; the snippet provides no further detail.",
+   "why": "Check whether listed Mendix Runtime products are deployed and review the full advisory for mitigations.",
+   "tags": [
+    "Mendix Runtime",
+    "session management"
+   ],
+   "ai": true
+  },
+  {
+   "id": "d3b1f6b9d9",
+   "section": "cyber",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "Siemens Industrial Edge",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
+   "snippet": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-06-2.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industr",
+   "published": "2026-12-08T12:00:00.000Z",
+   "also": [],
+   "score": 1.52,
+   "t": "2026-12-08",
+   "summary": "CISA says Siemens is assessing the impact of NGINX2Root on Industrial Edge; the snippet cuts off before listing further details.",
+   "why": "Check Industrial Edge deployments and follow the advisory for affected components and response guidance.",
+   "tags": [
+    "Siemens",
+    "NGINX2Root",
+    "Industrial Edge"
+   ],
+   "ai": true
+  },
+  {
+   "id": "244f09a93f",
+   "section": "warfare",
+   "source": "Breaking Defense",
+   "weight": 0.6,
+   "title": "In $1.1T defense policy bill, no Defense Department renaming or Iran restrictions",
+   "url": "https://breakingdefense.com/2026/12/in-1-1t-defense-policy-bill-no-defense-department-renaming-or-iran-restrictions/",
+   "snippet": "HASC’s ranking Democrat, Washington Rep. Adam Smith, signaled in a statement that he would not vote for the bill in its current form.",
+   "published": "2026-12-09T02:20:26.000Z",
+   "also": [],
+   "score": 1.52,
+   "image": "/img/news/244f09a93f.webp",
+   "t": "2026-12-09",
+   "summary": "Adam Smith signaled he would not vote for the defense policy bill in its current form.",
+   "why": "The statement signals disagreement over the bill’s current form.",
+   "tags": [
+    "defense policy",
+    "bill"
+   ],
+   "ai": true
+  },
+  {
+   "id": "dc581d7416",
+   "section": "warfare",
+   "source": "The War Zone",
+   "weight": 0.6,
+   "title": "New Radio Frequency-Guided Anti-Air Interceptor Fits Into 70mm Rocket Pods",
+   "url": "https://www.twz.com/air/new-radio-frequency-guided-anti-air-interceptor-fits-into-70mm-rocket-pods",
+   "snippet": "A 70mm fire-and-forget interceptor would address key limitations with laser-guided rockets that have become popular anti-drone weapons. The post New Radio Frequency-Guided Anti-Air Interceptor Fits Into 70mm Rocket Pods appeared first on TWZ .",
+   "published": "2026-12-09T00:10:23.000Z",
+   "also": [],
+   "score": 1.48,
+   "image": "/img/news/dc581d7416.webp",
+   "t": "2026-12-09",
+   "summary": "The War Zone reports a proposed 70mm radio frequency-guided interceptor could address limitations of laser-guided rockets used against drones.",
+   "why": "The concept points to another guidance approach for rocket-based counter-drone weapons.",
+   "tags": [
+    "radio frequency",
+    "interceptor",
+    "70mm"
+   ],
+   "ai": true
+  },
+  {
+   "id": "51c58f1b3d",
+   "section": "warfare",
+   "source": "Breaking Defense",
+   "weight": 0.6,
+   "title": "Space Force working to speed shift to maneuverable sats: CSO Schiess",
+   "url": "https://breakingdefense.com/2026/12/space-force-working-to-speed-shift-to-maneuverable-sats-cso-schiess/",
+   "snippet": "A Space Staff “mission area design” team now working to develop a proposed “force design for sustained space maneuver,” Chief of Space Operations Gen. Doug Schiess said today.",
+   "published": "2026-12-08T23:04:00.000Z",
+   "also": [],
+   "score": 1.46,
+   "image": "/img/news/51c58f1b3d.webp",
+   "t": "2026-12-09",
+   "summary": "Space Force is developing a proposed force design for sustained space maneuver, Chief of Space Operations Gen. Doug Schiess said.",
+   "why": "The proposed design centers on maneuverable satellites and sustained operations in space.",
+   "tags": [
+    "Space Force",
+    "maneuver",
+    "satellites"
+   ],
+   "ai": true
+  },
+  {
+   "id": "6c2ee9ed85",
+   "section": "warfare",
+   "source": "The War Zone",
+   "weight": 0.6,
+   "title": "China’s Shahed-Like Drones Point To A Potentially Alarming New Scale Of Aerial Warfare",
+   "url": "https://www.twz.com/air/chinas-shahed-like-drones-point-to-a-potentially-alarming-new-scale-of-aerial-warfare",
+   "snippet": "China wants to apply automotive-scale manufacturing to two new models of Shahed-like attack drones, with ambitions for 100,000 a year. The post China’s Shahed-Like Drones Point To A Potentially Alarming New Scale Of Aerial Warfare appeared first on TWZ .",
+   "published": "2026-12-08T21:49:08.000Z",
+   "also": [],
+   "score": 1.43,
+   "image": "/img/news/6c2ee9ed85.webp",
+   "t": "2026-12-09",
+   "summary": "The War Zone says China aims to apply automotive-scale manufacturing to two Shahed-like attack drone models, with ambitions for 100,000 a year.",
+   "why": "The stated manufacturing ambition highlights the potential scale of attack-drone production.",
+   "tags": [
+    "China",
+    "drones",
+    "manufacturing"
+   ],
+   "ai": true
+  },
+  {
+   "id": "bbd211be40",
+   "section": "warfare",
+   "source": "The War Zone",
+   "weight": 0.6,
+   "title": "Navy’s Top Admiral Says Getting Drone Boats To The Fight Is The Hard Part",
+   "url": "https://www.twz.com/sea/navys-top-admiral-says-getting-drone-boats-to-the-fight-is-the-hard-part",
+   "snippet": "Adm. Daryl Caudle says the Navy has figured out how to use USVs but not how to deploy and sustain them across an ocean. The post Navy’s Top Admiral Says Getting Drone Boats To The Fight Is The Hard Part appeared first on TWZ .",
+   "published": "2026-12-08T21:30:09.000Z",
+   "also": [],
+   "score": 1.42,
+   "image": "/img/news/bbd211be40.webp",
+   "t": "2026-12-09",
+   "summary": "Adm. Daryl Caudle says the Navy understands how to use USVs but has not solved how to deploy and sustain them across an ocean.",
+   "why": "Deployment and sustainment remain operational challenges for uncrewed surface vessels.",
+   "tags": [
+    "USVs",
+    "deployment",
+    "sustainment"
+   ],
+   "ai": true
+  },
+  {
+   "id": "9a7778acc4",
+   "section": "warfare",
+   "source": "Breaking Defense",
+   "weight": 0.6,
+   "title": "DoD acquisition reforms hindered by internal resistance, external limits: GAO",
+   "url": "https://breakingdefense.com/2026/12/dod-acquisition-reforms-hindered-by-internal-resistance-external-limits-gao/",
+   "snippet": "An ongoing transformation for Pentagon acquisitions still “risks perpetuating traditional, program-centric weapon systems acquisition under a new label,” according to a report from the Government Accountability Office.",
+   "published": "2026-12-08T20:33:00.000Z",
+   "also": [],
+   "score": 1.4,
+   "image": "/img/news/9a7778acc4.webp",
+   "t": "2026-12-08",
+   "summary": "A Government Accountability Office report says Pentagon acquisition reform risks preserving traditional, program-centric weapon-system acquisition under a new label.",
+   "why": "The report highlights how acquisition structures may affect the way defense capabilities are organized and delivered.",
+   "tags": [
+    "acquisition",
+    "Pentagon",
+    "GAO"
+   ],
+   "ai": true
+  },
+  {
+   "id": "ef2018096d",
+   "section": "warfare",
+   "source": "War on the Rocks",
+   "weight": 0.6,
+   "title": "Drones Are Only One Tool in the Cartel’s Expanding Lethal Arsenal",
+   "url": "https://warontherocks.com/drones-are-only-one-tool-in-the-cartels-expanding-lethal-arsenal/",
+   "snippet": "In 2025, Henry Ziemer wrote “The Future of Criminal Drone Use in Latin America,” where he argued the dangers of criminal groups in Latin America innovating their drone tactics so quickly. A year later, we asked him to revisit his arguments.Image: MidjourneyIn 2025, you highlighted how Latin American criminal groups wer",
+   "published": "2026-12-08T19:45:51.000Z",
+   "also": [],
+   "score": 1.39,
+   "image": "/img/news/ef2018096d.webp",
+   "t": "2026-12-08",
+   "summary": "Henry Ziemer revisits his arguments about criminal groups in Latin America innovating their drone tactics.",
+   "why": "The story examines drones as one part of criminal groups’ wider lethal arsenal.",
+   "tags": [
+    "drones",
+    "Latin America",
+    "criminal groups"
+   ],
+   "ai": true
+  },
+  {
+   "id": "c13e6caac5",
+   "section": "warfare",
+   "source": "Breaking Defense",
+   "weight": 0.6,
+   "title": "House appropriators propose funding stopgap with $2B boost for DoD cyber, AI",
+   "url": "https://breakingdefense.com/2026/12/house-appropriators-propose-funding-stopgap-with-2b-boost-for-dod-cyber-ai/",
+   "snippet": "Congress has a Dec. 11 deadline to approve a new continuing resolution before federal funding runs out, but House and Senate leaders have not come to an agreement on how to scope a stopgap funding package.",
+   "published": "2026-12-08T19:56:20.000Z",
+   "also": [],
+   "score": 1.39,
+   "image": "/img/news/c13e6caac5.webp",
+   "t": "2026-12-08",
+   "summary": "House appropriators propose a stopgap funding package with a $2B boost for DoD cyber and AI. House and Senate leaders have not agreed on its scope.",
+   "why": "The proposal links cyber and AI capability planning to congressional decisions on stopgap funding.",
+   "tags": [
+    "DoD cyber",
+    "AI",
+    "funding"
+   ],
+   "ai": true
+  },
+  {
+   "id": "4e5330bcc3",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "EU set to unveil ‘kill switch’ in case of trade war with China",
+   "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
+   "snippet": "Brussels readies faster import bans and supply chain rules to cut reliance on China.",
+   "published": "2026-12-09T04:45:03.000Z",
+   "also": [],
+   "score": 1.47,
+   "image": "/img/news/4e5330bcc3.webp",
+   "t": "2026-12-09",
+   "summary": "Al Jazeera reports Brussels is preparing faster import bans and supply-chain rules to reduce reliance on China.",
+   "why": "The proposed measures reflect efforts to reduce reliance on China in trade and supply chains.",
+   "tags": [
+    "China",
+    "supply chains",
+    "import bans"
+   ],
+   "ai": true
+  },
+  {
+   "id": "d940245c97",
+   "section": "geo",
+   "source": "Foreign Policy",
+   "weight": 0.6,
+   "title": "Jensen Huang’s Geopolitical Ignorance Is Implausible",
+   "url": "https://foreignpolicy.com/2026/12/08/jensen-huang-nvidia-hearing-geopolitics-china-taiwan/",
+   "snippet": "The beleaguered Nvidia CEO has done extensive business in Taiwan, where his scandal may have yet to fully sink in.",
+   "published": "2026-12-08T22:36:34.000Z",
+   "also": [],
+   "score": 1.45,
+   "image": "/img/news/d940245c97.webp",
+   "t": "2026-12-09",
+   "summary": "Foreign Policy argues Nvidia CEO Jensen Huang’s extensive business in Taiwan makes his claimed geopolitical ignorance implausible.",
+   "why": "The item links technology leadership, Taiwan business ties and geopolitical scrutiny.",
+   "tags": [
+    "Nvidia",
+    "Taiwan",
+    "geopolitics"
+   ],
+   "ai": true
+  },
+  {
+   "id": "3f923aced7",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
+   "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
+   "snippet": "The Treasury Department targets shipping companies, individuals and two tankers as part of Operation Economic Outcast.",
+   "published": "2026-12-09T02:02:52.000Z",
+   "also": [],
+   "score": 1.42,
+   "image": "/img/news/3f923aced7.webp",
+   "t": "2026-12-09",
+   "summary": "Al Jazeera reports the US Treasury targeted shipping companies, individuals and two tankers in new Iran sanctions under Operation Economic Outcast.",
+   "why": "The targets show sanctions reaching shipping entities and vessels.",
+   "tags": [
+    "Iran",
+    "sanctions",
+    "shipping"
+   ],
+   "ai": true
+  },
+  {
+   "id": "369c5de793",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
+   "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+   "snippet": "The Houthis warned people to evacuate Kingdom Tower, calling it a 'legitimate target' ahead of Riyadh strike.",
+   "published": "2026-12-09T02:02:32.000Z",
+   "also": [],
+   "score": 1.42,
+   "image": "/img/news/369c5de793.webp",
+   "t": "2026-12-09",
+   "summary": "Al Jazeera reports the Houthis warned people to evacuate Kingdom Tower, calling it a legitimate target, before a Riyadh strike that injured 13.",
+   "why": "The report concerns a threatened and struck urban landmark in Riyadh.",
+   "tags": [
+    "Houthis",
+    "Riyadh",
+    "missile"
+   ],
+   "ai": true
+  },
+  {
+   "id": "a1d631bfeb",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "US says Iran’s economic collapse in ‘acceleration phase’",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+   "snippet": "US Treasury Secretary Scott Bessent says the world can live without Iranian oil.",
+   "published": "2026-12-09T01:54:20.000Z",
+   "also": [],
+   "score": 1.41,
+   "image": "/img/news/a1d631bfeb.webp",
+   "t": "2026-12-09",
+   "summary": "US Treasury Secretary Scott Bessent said Iran’s economic collapse is in an acceleration phase and the world can live without Iranian oil.",
+   "why": "The remarks frame Iran’s economy and oil exports as subjects of strategic pressure.",
+   "tags": [
+    "Iran",
+    "oil",
+    "sanctions"
+   ],
+   "ai": true
+  },
+  {
+   "id": "aeff8e1b76",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles?traffic_source=rss",
+   "snippet": "Smoke rose over Riyadh as the Saudi-led coalition said it intercepted two Houthi missiles fired from Yemen.",
+   "published": "2026-12-09T01:16:30.000Z",
+   "also": [],
+   "score": 1.4,
+   "image": "/img/news/aeff8e1b76.webp",
+   "t": "2026-12-09",
+   "summary": "Al Jazeera reports smoke rose over Riyadh as the Saudi-led coalition said it intercepted two Houthi missiles fired from Yemen.",
+   "why": "The report highlights missile interception in the regional security environment.",
+   "tags": [
+    "Riyadh",
+    "missiles",
+    "interception"
+   ],
+   "ai": true
+  },
+  {
+   "id": "df09a791f9",
+   "section": "geo",
+   "source": "Atlantic Council",
+   "weight": 0.6,
+   "title": "Ukraine’s new army chief helps stem the tide of Russia’s invasion",
+   "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraines-new-army-chief-helps-stem-the-tide-of-russias-invasion/",
+   "snippet": "Since his appointment in July 2026, Ukraine’s new Commander-in-Chief Mykhailo Drapatyi has helped Ukraine stem the tide of Russia's invasion by sidelining the old guard and empowering a new generation of commanders, writes Mykola Bielieskov. The post Ukraine’s new army chief helps stem the tide of Russia’s invasion app",
+   "published": "2026-12-08T18:55:50.000Z",
+   "also": [],
+   "score": 1.37,
+   "image": "/img/news/df09a791f9.webp",
+   "t": "2026-12-08",
+   "summary": "Mykola Bielieskov writes that Ukraine’s new army chief, appointed in July 2026, helped stem Russia’s invasion by sidelining the old guard and empowering new commanders.",
+   "why": "The account links command appointments and leadership changes to Ukraine’s military response.",
+   "tags": [
+    "Ukraine",
+    "army chief",
+    "commanders"
+   ],
+   "ai": true
+  },
+  {
+   "id": "3c720250fc",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "Iran war live: US tightens sanctions; 13 wounded in attack on Riyadh tower",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
+   "snippet": "US slaps new sanctions on Iran as Houthis fire ballistic and cruise missiles at Saudi Arabia, hitting a tower in Riyadh.",
+   "published": "2026-12-09T00:00:00.000Z",
+   "also": [],
+   "score": 1.37,
+   "image": "/img/news/3c720250fc.webp",
+   "t": "2026-12-09",
+   "summary": "Al Jazeera reports the US imposed new Iran sanctions as Houthis fired ballistic and cruise missiles at Saudi Arabia, hitting a Riyadh tower.",
+   "why": "The item links sanctions with missile attacks affecting Saudi Arabia.",
+   "tags": [
+    "Iran",
+    "sanctions",
+    "missiles"
+   ],
+   "ai": true
+  }
+ ],
+ "kev": [
+  {
+   "cve": "CVE-2026-145693",
+   "vendor": "Microsoft",
+   "product": "Exchange Server",
+   "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+   "added": "2026-12-07",
+   "due": "2026-12-10",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 9.3,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
+  },
+  {
+   "cve": "CVE-2026-139934",
+   "vendor": "Microsoft",
+   "product": "Azure API Management (APIM)",
+   "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+   "added": "2026-12-04",
+   "due": "2026-12-07",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 9.8,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934"
+  },
+  {
+   "cve": "CVE-2026-80325",
+   "vendor": "Ping Identity",
+   "product": "PingIDM",
+   "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+   "added": "2026-12-04",
+   "due": "2026-12-07",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 9.3,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
+  },
+  {
+   "cve": "CVE-2026-80326",
+   "vendor": "Ping Identity",
+   "product": "PingIDM",
+   "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+   "added": "2026-12-04",
+   "due": "2026-12-07",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 9.3,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326"
+  },
+  {
+   "cve": "CVE-2026-87887",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+   "added": "2026-12-03",
+   "due": "2026-12-17",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 7.5,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887"
+  },
+  {
+   "cve": "CVE-2026-125160",
+   "vendor": "TYPO3",
+   "product": "TYPO3 CMS",
+   "name": "TYPO3 CMS Information Disclosure Vulnerability",
+   "added": "2026-11-30",
+   "due": "2026-12-14",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 6.3,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
+  },
+  {
+   "cve": "CVE-2026-61500",
+   "vendor": "Rejetto",
+   "product": "HTTP File Server (HFS)",
+   "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+   "added": "2026-11-30",
+   "due": "2026-12-03",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 9.3,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
+  },
+  {
+   "cve": "CVE-2026-120705",
+   "vendor": "OSGeo",
+   "product": "GeoServer",
+   "name": "OSGeo GeoServer XML Injection Vulnerability",
+   "added": "2026-11-27",
+   "due": "2026-11-30",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 8.6,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
+  },
+  {
+   "cve": "CVE-2026-129243",
+   "vendor": "OSGeo",
+   "product": "GeoServer",
+   "name": "OSGeo GeoServer Incorrect Authorization Vulnerability",
+   "added": "2026-11-27",
+   "due": "2026-11-30",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 8.8,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
+  },
+  {
+   "cve": "CVE-2026-136716",
+   "vendor": "Drupal",
+   "product": "Core",
+   "name": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
+   "added": "2026-11-27",
+   "due": "2026-11-30",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 9.8,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
+  },
+  {
+   "cve": "CVE-2026-103406",
+   "vendor": "Hewlett Packard Enterprise (HPE)",
+   "product": "Juniper Session Smart Conductor and Session Smart Router",
+   "name": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
+   "added": "2026-11-25",
+   "due": "2026-11-28",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 9.8,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103406"
+  },
+  {
+   "cve": "CVE-2026-133469",
+   "vendor": "Vates",
+   "product": "Xen Orchestra",
+   "name": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
+   "added": "2026-11-25",
+   "due": "2026-11-28",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 9.8,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469"
+  }
+ ],
+ "run_today": [
+  "Prioritize Microsoft updates that address applicable Windows and related-software flaws.",
+  "Check Outlook exposure to the unpatched critical bug and monitor for exploitation.",
+  "Track patch status and document systems awaiting updates."
+ ],
+ "learn": [
+  {
+   "domain": "cyber",
+   "term": "zero-day",
+   "explainer": "A zero-day is a software flaw that attackers may exploit before a fix is available. The title identifies an Outlook zero-day, and the snippet says Microsoft warned of exploitation.",
+   "from_id": "a1a2256693",
+   "from": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+   "fromSource": "Krebs on Security"
+  },
+  {
+   "domain": "warfare",
+   "term": "fire-and-forget",
+   "explainer": "A fire-and-forget weapon is described as not requiring continued guidance from its launcher after firing. The item uses the term for a proposed 70mm interceptor.",
+   "from_id": "dc581d7416",
+   "from": "https://www.twz.com/air/new-radio-frequency-guided-anti-air-interceptor-fits-into-70mm-rocket-pods",
+   "fromSource": "The War Zone"
+  },
+  {
+   "domain": "geo",
+   "term": "supply chain",
+   "explainer": "A supply chain is the network through which goods and inputs are sourced and moved. The item says Brussels is preparing rules intended to reduce reliance on China.",
+   "from_id": "4e5330bcc3",
+   "from": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
+   "fromSource": "Al Jazeera"
+  }
+ ],
+ "analysis": {
+  "headline": "Patch pressure and operational resilience",
+  "paragraphs": [
+   "The top stories bring together broad software patching and several industrial-control security advisories. Microsoft says its updates address more than 1,300 flaws, while the advisory titles identify products from Siemens, CISA Malcolm, Hitachi Energy and CEFALY. The available snippets do not describe the advisories’ specific issues.",
+   "For defenders, the Microsoft warning about an unpatched Outlook bug makes it important to distinguish fixes already available from exposure that still needs attention. The industrial-control advisories suggest that security work also spans specialized products, not only general-purpose software. Teams may need to check which listed products they operate and consult the underlying advisories.",
+   "For analysts, the shared theme is the breadth of the maintenance and exposure picture, rather than a single confirmed connection among the items. Watch for clearer details on the Outlook bug and the products named in the advisories. The supplied top-story snippets do not establish whether these issues are related."
+  ],
+  "takeaways": [
+   "Prioritize applicable Microsoft fixes and separately assess exposure to the Outlook bug.",
+   "Check whether systems use products named in the industrial-control advisory titles.",
+   "Avoid inferring shared causes or exploitation details from the available snippets."
+  ]
+ },
+ "health": [
+  {
+   "name": "CISA Advisories",
+   "section": "cyber",
+   "ok": true,
+   "n": 9
+  },
+  {
+   "name": "Krebs on Security",
+   "section": "cyber",
+   "ok": true,
+   "n": 1
+  },
+  {
+   "name": "BleepingComputer",
+   "section": "cyber",
+   "ok": true,
+   "n": 15
+  },
+  {
+   "name": "The Hacker News",
+   "section": "cyber",
+   "ok": true,
+   "n": 10
+  },
+  {
+   "name": "The Record",
+   "section": "cyber",
+   "ok": true,
+   "n": 5
+  },
+  {
+   "name": "SecurityWeek",
+   "section": "cyber",
+   "ok": true,
+   "n": 10
+  },
+  {
+   "name": "Help Net Security",
+   "section": "cyber",
+   "ok": true,
+   "n": 10
+  },
+  {
+   "name": "Dark Reading",
+   "section": "cyber",
+   "ok": true,
+   "n": 9
+  },
+  {
+   "name": "Unit 42",
+   "section": "cyber",
+   "ok": true,
+   "n": 1
+  },
+  {
+   "name": "Google Threat Intelligence",
+   "section": "cyber",
+   "ok": false,
+   "error": "not a feed (HTML or captcha page?)"
+  },
+  {
+   "name": "Microsoft Security",
+   "section": "cyber",
+   "ok": true,
+   "n": 1
+  },
+  {
+   "name": "Schneier on Security",
+   "section": "cyber",
+   "ok": true,
+   "n": 1
+  },
+  {
+   "name": "War on the Rocks",
+   "section": "warfare",
+   "ok": true,
+   "n": 3
+  },
+  {
+   "name": "The War Zone",
+   "section": "warfare",
+   "ok": true,
+   "n": 8
+  },
+  {
+   "name": "Breaking Defense",
+   "section": "warfare",
+   "ok": true,
+   "n": 11
+  },
+  {
+   "name": "Defense One",
+   "section": "warfare",
+   "ok": true,
+   "n": 1
+  },
+  {
+   "name": "Defense News",
+   "section": "warfare",
+   "ok": true,
+   "n": 6
+  },
+  {
+   "name": "Naval News",
+   "section": "warfare",
+   "ok": true,
+   "n": 3
+  },
+  {
+   "name": "Bellingcat",
+   "section": "warfare",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "Oryx (visually confirmed losses)",
+   "section": "warfare",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "UK Ministry of Defence",
+   "section": "warfare",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "International Crisis Group",
+   "section": "geo",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "Inside GNSS",
+   "section": "geo",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Atlantic Council",
+   "section": "geo",
+   "ok": true,
+   "n": 6
+  },
+  {
+   "name": "Foreign Policy",
+   "section": "geo",
+   "ok": true,
+   "n": 4
+  },
+  {
+   "name": "SpaceNews",
+   "section": "geo",
+   "ok": true,
+   "n": 1
+  },
+  {
+   "name": "RAND",
+   "section": "geo",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "The Diplomat",
+   "section": "geo",
+   "ok": true,
+   "n": 4
+  },
+  {
+   "name": "SatNews",
+   "section": "geo",
+   "ok": true,
+   "n": 3
+  },
+  {
+   "name": "BBC World",
+   "section": "geo",
+   "ok": true,
+   "n": 5
+  },
+  {
+   "name": "Al Jazeera",
+   "section": "geo",
+   "ok": true,
+   "n": 9
+  },
+  {
+   "name": "DW",
+   "section": "geo",
+   "ok": true,
+   "n": 6
+  }
+ ]
+}
