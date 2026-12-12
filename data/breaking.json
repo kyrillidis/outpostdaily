@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-12T02:43:04.965Z",
+ "updated": "2026-12-12T17:22:18.559Z",
  "health": [
+  {
+   "name": "Krebs on Security",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "n": 2
+  },
+  {
+   "name": "The Record",
+   "ok": true,
+   "n": 0
+  },
   {
    "name": "CISA Advisories",
    "ok": true,
@@ -12,34 +27,14 @@
    "error": "HTTP 402"
   },
   {
-   "name": "Krebs on Security",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "BleepingComputer",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "The Record",
-   "ok": true,
-   "n": 2
-  },
-  {
-   "name": "The Hacker News",
-   "ok": true,
-   "n": 0
-  },
-  {
    "name": "The DFIR Report",
    "ok": true,
    "n": 0
   },
   {
-   "name": "BBC World",
+   "name": "The Hacker News",
    "ok": true,
-   "n": 3
+   "n": 1
   },
   {
    "name": "MarketWatch",
@@ -47,9 +42,19 @@
    "n": 10
   },
   {
+   "name": "BBC World",
+   "ok": true,
+   "n": 3
+  },
+  {
    "name": "Al Jazeera",
    "ok": true,
-   "n": 7
+   "n": 6
+  },
+  {
+   "name": "Dark Reading",
+   "ok": true,
+   "n": 0
   },
   {
    "name": "Hackread",
@@ -67,14 +72,14 @@
    "n": 0
   },
   {
-   "name": "Security Affairs",
-   "ok": true,
-   "n": 1
+   "name": "DarkForums",
+   "ok": false,
+   "error": "fetch failed"
   },
   {
-   "name": "DarkForums",
+   "name": "Security Affairs",
    "ok": true,
-   "n": 7
+   "n": 0
   },
   {
    "name": "BreachForums",
@@ -82,14 +87,9 @@
    "n": 0
   },
   {
-   "name": "Dark Reading",
-   "ok": true,
-   "n": 1
-  },
-  {
    "name": "SOCRadar blog",
    "ok": true,
-   "n": 0
+   "n": 1
   },
   {
    "name": "X redteam",
@@ -118,6 +118,182 @@
   }
  ],
  "items": [
+  {
+   "id": "n729866a906",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Iran shuts down schools, offices as energy shortage bites",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
+   "published": "2026-12-12T17:02:40.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n5fc4ee8b0f",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "SOCRadar blog",
+   "title": "Global NemesIIS Pandemic Infects 532 Servers in 56 Countries",
+   "url": "https://socradar.io/blog/global-nemesiis-pandemic/",
+   "published": "2026-12-12T16:48:25.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nfdeeaf356a",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+   "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-12T16:46:40.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n05f6439494",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
+   "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss",
+   "published": "2026-12-12T16:27:37.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n9cc4203c15",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Is the money in my 401(k) safe? What to know as Principal Financial locks people out of their retirement accounts.",
+   "url": "https://www.marketwatch.com/story/is-the-money-in-my-401-k-safe-what-to-know-as-principal-financial-locks-people-out-of-their-retirement-accounts-2af5770d?mod=mw_rss_topstories",
+   "published": "2026-12-12T16:06:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n6053aa44f8",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
+   "url": "https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories",
+   "published": "2026-12-12T15:33:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "neb2a7f886e",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+   "published": "2026-12-12T15:16:54.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n9162caa646",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Why are tensions between Hezbollah and Lebanon’s government escalating?",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/why-are-tensions-between-hezbollah-and-lebanons-government-escalating?traffic_source=rss",
+   "published": "2026-12-12T15:05:46.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nff6308568c",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Gaza doctors deliver baby after Israeli strike kills pregnant mother",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss",
+   "published": "2026-12-12T14:58:44.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nb9af526f26",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Jerusalem Daily: Netanyahu calls himself ‘Israel’s next Prime Minister’",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/jerusalem-daily-netanyahu-calls-himself-israels-next-prime?traffic_source=rss",
+   "published": "2026-12-12T14:57:17.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n5d17619421",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Iraq denies it is seeking to buy Russian S-400 air defences",
+   "url": "https://www.aljazeera.com/news/2026/12/12/iraq-denies-it-is-seeking-to-buy-russian-s-400-air-defences?traffic_source=rss",
+   "published": "2026-12-12T14:39:43.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nd2f53bb1d2",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Congress avoided a government shutdown — but get ready for new budget battles next year",
+   "url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+   "published": "2026-12-12T14:23:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ncf0387bce1",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
+   "url": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories",
+   "published": "2026-12-12T14:16:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n45b7d51f5c",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+   "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+   "published": "2026-12-12T14:10:19.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nee68255e15",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+   "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-12T12:44:39.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "neb9f99f2e2",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+   "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+   "published": "2026-12-12T11:48:35.000Z",
+   "severity": "normal",
+   "verified": true
+  },
   {
    "id": "n2f302ba95c",
    "kind": "news",
@@ -1215,402 +1391,6 @@
    "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
    "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&amp;at_campaign=rss",
    "published": "2026-12-09T21:41:34.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n6f31fc4715",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "Iran in public shutdown over flu outbreak and gas shortages",
-   "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-09T12:34:33.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "na7bd117bda",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Why the Dow and S&P 500 are on ‘death cross’ watch on Fed decision day",
-   "url": "https://www.marketwatch.com/story/why-the-dow-and-s-p-500-are-on-death-cross-watch-on-fed-decision-day-8b8a921e?mod=mw_rss_topstories",
-   "published": "2026-12-09T12:27:00.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n5f31af369b",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Microsoft resolves SQL Server issues caused by Windows updates",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
-   "published": "2026-12-09T11:56:28.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "na9263d5b63",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Israel’s Knesset overturns Netanyahu’s judicial reforms",
-   "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-overturns-netanyahus-judicial-reforms?traffic_source=rss",
-   "published": "2026-12-09T11:49:56.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nad756720ee",
-   "kind": "news",
-   "group": "cyber",
-   "source": "SecurityWeek",
-   "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
-   "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
-   "published": "2026-12-09T11:41:47.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n6236373530",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Beirut roads reopen after ninth and largest day of Hezbollah protests",
-   "url": "https://www.aljazeera.com/news/2026/12/9/beirut-roads-reopen-after-ninth-and-largest-day-of-hezbollah-protests?traffic_source=rss",
-   "published": "2026-12-09T11:41:07.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n7465da2248",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Putin says Russia will take all of Zaporizhia, Donetsk regions",
-   "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions?traffic_source=rss",
-   "published": "2026-12-09T11:33:10.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "na2e151f550",
-   "kind": "news",
-   "group": "cyber",
-   "source": "SecurityWeek",
-   "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
-   "url": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/",
-   "published": "2026-12-09T11:30:21.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "ne1edf236ba",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
-   "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
-   "published": "2026-12-09T11:30:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n738d16ee7a",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-   "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-   "published": "2026-12-09T11:26:24.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n134fc4ed2e",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Cybersecurity stocks are having a banner year. Here’s why Michael Burry is betting against two of the biggest winners.",
-   "url": "https://www.marketwatch.com/story/cybersecurity-stocks-are-having-a-banner-year-heres-why-michael-burry-is-betting-against-two-of-the-biggest-winners-92d5b7df?mod=mw_rss_topstories",
-   "published": "2026-12-09T11:24:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nb66b781a1b",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Iran FM Araghchi’s Iraq visit to discuss borders, oil and Kurdish groups",
-   "url": "https://www.aljazeera.com/news/2026/12/9/iran-fm-araghchis-iraq-visit-to-discuss-borders-oil-and-kurdish-groups?traffic_source=rss",
-   "published": "2026-12-09T11:23:48.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nfa5cf93de0",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Microsoft runs 1 million AI agents against 200,000 employees. Its security chief says frontier AI labs won’t win the cybersecurity battle.",
-   "url": "https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e?mod=mw_rss_topstories",
-   "published": "2026-12-09T11:08:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n1726a447b5",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
-   "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
-   "published": "2026-12-09T11:07:42.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n53605713ae",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Hackread",
-   "title": "New Fake Chrome Update Campaign Turns Trusted Software Against US Businesses",
-   "url": "https://hackread.com/new-fake-chrome-update-rusted-software-businesses/",
-   "published": "2026-12-09T11:04:28.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n53ea0e9884",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-   "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-   "published": "2026-12-09T11:00:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n74fc59f039",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Nvidia’s delayed 10-Q is due today. Here’s what’s at stake.",
-   "url": "https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323?mod=mw_rss_topstories",
-   "published": "2026-12-09T11:00:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nf4b69977e7",
-   "kind": "news",
-   "group": "cyber",
-   "source": "SecurityWeek",
-   "title": "Cyberattacks Hit Several Munich Re Group Companies",
-   "url": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
-   "published": "2026-12-09T10:54:02.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nb71f0a258b",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
-   "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
-   "published": "2026-12-09T10:50:25.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "nb18baa7566",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
-   "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss",
-   "published": "2026-12-09T10:46:41.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "ne0efe84833",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-   "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-09T10:33:42.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n5ce362631e",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Damage seen at Saudi Arabia’s Kingdom Tower after Houthi attack",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss",
-   "published": "2026-12-09T10:33:41.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n3e6a639bfe",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
-   "url": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
-   "published": "2026-12-09T10:15:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n749a64f290",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Kristen Wiig sells striking Pasadena home at a loss for $4.6 million",
-   "url": "https://www.marketwatch.com/story/kristen-wiig-sells-striking-pasadena-home-at-a-loss-for-4-6-million-2cbba5d5?mod=mw_rss_topstories",
-   "published": "2026-12-09T10:00:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nf98c5c36c9",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Israel’s Knesset to hold confidence vote on new Eisenkot government",
-   "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government?traffic_source=rss",
-   "published": "2026-12-09T09:51:31.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nad0f18feb4",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Security Affairs",
-   "title": "iis2bleed: how an HTTP/2 crash in Windows became remote code execution on IIS",
-   "url": "https://securityaffairs.com/205069/hacking/iis2bleed-how-an-http-2-crash-in-windows-became-remote-code-execution-on-iis.html",
-   "published": "2026-12-09T09:46:02.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n80f8fe46f5",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Microsoft fixes boot issues caused by recent Windows updates",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
-   "published": "2026-12-09T09:44:22.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nf9d3591fc9",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "SOCRadar blog",
-   "title": "December 2026 Patch Tuesday: 1,329 Flaws, Exchange Zero-Day Still Open",
-   "url": "https://socradar.io/blog/december-2026-patch-tuesday/",
-   "published": "2026-12-09T09:24:52.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n4b8af7d801",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed",
-   "url": "https://www.marketwatch.com/story/trump-reportedly-emailed-fed-board-members-but-theres-still-one-line-he-hasnt-crossed-62ad23ab?mod=mw_rss_topstories",
-   "published": "2026-12-09T09:19:00.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "nee4180b5a2",
-   "kind": "news",
-   "group": "cyber",
-   "source": "SecurityWeek",
-   "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
-   "url": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
-   "published": "2026-12-09T09:11:10.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n27bfce7b1d",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-   "published": "2026-12-09T09:00:37.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "na578a46491",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "SOCRadar blog",
-   "title": "NemesIIS RCE (CVE-2026-142748) Exploited in IIS and ASP.NET: Everything You Need to Know",
-   "url": "https://socradar.io/blog/nemesiis-iis-aspnet-rce-cve-2026-142748-patched/",
-   "published": "2026-12-09T08:43:55.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n904d25cbad",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
-   "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
-   "published": "2026-12-09T08:25:38.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n8b94d5f747",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Security Affairs",
-   "title": "Microsoft December Patch Tuesday fixes 1,329 vulnerabilities, including two zero-days",
-   "url": "https://securityaffairs.com/205030/security/microsoft-december-patch-tuesday-fixes-1329-vulnerabilities-including-two-zero-days.html",
-   "published": "2026-12-09T08:09:28.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n6348a63569",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-   "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-   "published": "2026-12-09T07:04:21.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n134cf6f58f",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-   "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-   "published": "2026-12-09T06:42:54.000Z",
    "severity": "normal",
    "verified": true
   }
