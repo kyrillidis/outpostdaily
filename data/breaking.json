@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-13T22:31:27.765Z",
+ "updated": "2026-12-14T10:09:56.750Z",
  "health": [
-  {
-   "name": "BleepingComputer",
-   "ok": true,
-   "n": 0
-  },
   {
    "name": "CISA Advisories",
    "ok": true,
    "n": 0
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "n": 1
   },
   {
    "name": "X cyber",
@@ -17,9 +17,19 @@
    "error": "HTTP 402"
   },
   {
-   "name": "The Record",
+   "name": "Krebs on Security",
    "ok": true,
    "n": 0
+  },
+  {
+   "name": "BBC World",
+   "ok": true,
+   "n": 5
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "n": 2
   },
   {
    "name": "The DFIR Report",
@@ -27,27 +37,32 @@
    "n": 0
   },
   {
-   "name": "Krebs on Security",
+   "name": "MarketWatch",
+   "ok": true,
+   "n": 2
+  },
+  {
+   "name": "The Record",
    "ok": true,
    "n": 0
   },
   {
    "name": "Al Jazeera",
    "ok": true,
-   "n": 6
-  },
-  {
-   "name": "The Hacker News",
-   "ok": false,
-   "error": "fetch failed"
-  },
-  {
-   "name": "BBC World",
-   "ok": true,
-   "n": 1
+   "n": 9
   },
   {
    "name": "Hackread",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": true,
+   "n": 2
+  },
+  {
+   "name": "Daily Dark Web",
    "ok": true,
    "n": 0
   },
@@ -57,24 +72,14 @@
    "n": 0
   },
   {
-   "name": "SecurityWeek",
+   "name": "Security Affairs",
    "ok": true,
-   "n": 0
-  },
-  {
-   "name": "MarketWatch",
-   "ok": true,
-   "n": 4
-  },
-  {
-   "name": "Daily Dark Web",
-   "ok": true,
-   "n": 0
+   "n": 2
   },
   {
    "name": "DarkForums",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "n": 7
   },
   {
    "name": "BreachForums",
@@ -83,11 +88,6 @@
   },
   {
    "name": "SOCRadar blog",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "Security Affairs",
    "ok": true,
    "n": 1
   },
@@ -118,6 +118,270 @@
   }
  ],
  "items": [
+  {
+   "id": "neda984899c",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown",
+   "url": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories",
+   "published": "2026-12-14T10:04:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nca640318ba",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+   "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-14T10:00:36.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n1a1202e554",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "UK accuses Russia of cyberattack on energy sector",
+   "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
+   "published": "2026-12-14T09:54:45.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ne02feedbdc",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "China earthquake kills at least 61 : Why Gansu region is so vulnerable",
+   "url": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss",
+   "published": "2026-12-14T09:53:22.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n675e50f1bd",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+   "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-14T09:52:37.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "naabd65a7b9",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise.",
+   "url": "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories",
+   "published": "2026-12-14T09:49:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nb0a7b517d1",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Israeli arms firms expand overseas factories to skirt boycotts, sanctions",
+   "url": "https://www.aljazeera.com/news/2026/12/14/israeli-arms-firms-expand-overseas-factories-to-skirt-boycotts-sanctions?traffic_source=rss",
+   "published": "2026-12-14T09:46:51.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n99d6a993d9",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+   "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-14T09:43:56.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n2d2ab7efcc",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "China, Japan and South Korea bring competing interests to G20",
+   "url": "https://www.aljazeera.com/economy/2026/12/14/china-japan-and-south-korea-bring-competing-interests-to-g20?traffic_source=rss",
+   "published": "2026-12-14T09:41:33.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nf6507bc352",
+   "kind": "news",
+   "group": "cyber",
+   "source": "SecurityWeek",
+   "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+   "url": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+   "published": "2026-12-14T09:26:25.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n5bdf6aa887",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Pro-Hezbollah protesters block roads near Lebanon’s central bank",
+   "url": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
+   "published": "2026-12-14T09:20:39.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n230da9a668",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Scores killed as earthquake strikes mountainous Chinese region",
+   "url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-14T09:19:52.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "na03ac84dd5",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Aston Martin ends F1 deal with Ondas, US drone maker with links to Israel",
+   "url": "https://www.aljazeera.com/sports/2026/12/14/aston-martin-ends-f1-deal-with-ondas-us-drone-maker-with-links-to-israel?traffic_source=rss",
+   "published": "2026-12-14T09:07:40.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n807a9faf64",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss",
+   "published": "2026-12-14T09:06:21.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n0d972e5b30",
+   "kind": "news",
+   "group": "cyber",
+   "source": "SecurityWeek",
+   "title": "Five European Airlines Disclose Customer Data Breaches",
+   "url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+   "published": "2026-12-14T09:02:47.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n7138daeb69",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Serbia bolsters security at military facilities following deadly blast",
+   "url": "https://www.aljazeera.com/news/2026/12/14/serbia-bolsters-security-at-military-facilities-following-deadly-blast?traffic_source=rss",
+   "published": "2026-12-14T09:02:28.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n852eb693f2",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Security Affairs",
+   "title": "Woolworths Puts a A$180 Million Price on a Week of Cyber Attacks",
+   "url": "https://securityaffairs.com/205481/hacking/woolworths-puts-a-a180-million-price-on-a-week-of-cyber-attacks.html",
+   "published": "2026-12-14T08:57:55.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n17c5038010",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+   "published": "2026-12-14T08:44:29.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ne2d1f4719a",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Even the dead are not safe from settlers as Palestinian cemeteries attacked",
+   "url": "https://www.aljazeera.com/news/2026/12/14/even-the-dead-are-not-safe-from-settlers-as-palestinian-cemeteries-attacked?traffic_source=rss",
+   "published": "2026-12-14T08:34:18.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n3e56e12bb5",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+   "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+   "published": "2026-12-14T07:57:25.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nfcb3a3aec3",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Security Affairs",
+   "title": "NemesIIS Exploitation Hits 96 Organizations, Including US Government",
+   "url": "https://securityaffairs.com/205454/hacking/nemesiis-exploitation-hits-96-organizations-including-us-government.html",
+   "published": "2026-12-14T07:54:59.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n42c9ac6e16",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+   "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+   "published": "2026-12-14T07:48:35.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nbb5c4f92b3",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "SOCRadar blog",
+   "title": "Adobe, IHG, Israeli Air Defense, Vexy RaaS, Houston ISD, Taiwan SCADA, and Drone Spoofing Tool",
+   "url": "https://socradar.io/blog/adobe-ihg-israeli-air-defense-vexy-raas/",
+   "published": "2026-12-14T07:42:59.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n68e0d30f66",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Trump to host new Israeli PM in Florida next week",
+   "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-14T05:17:58.000Z",
+   "severity": "normal",
+   "verified": true
+  },
   {
    "id": "n2e97978832",
    "kind": "news",
@@ -787,193 +1051,6 @@
    "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
    "published": "2026-12-11T21:02:00.000Z",
    "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n4682b140e9",
-   "kind": "news",
-   "group": "cyber",
-   "source": "SecurityWeek",
-   "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
-   "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
-   "published": "2026-12-11T08:56:38.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nb686276e0a",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "US chip controls are alienating allies rather than containing China",
-   "url": "https://www.aljazeera.com/opinions/2026/12/11/us-chip-controls-are-alienating-allies-rather-than-containing-china?traffic_source=rss",
-   "published": "2026-12-11T08:30:44.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n432a74b117",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Microsoft confirms Windows Hello issues after December updates",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-   "published": "2026-12-11T08:23:15.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "ne0028eb348",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "‘Seven minutes to paralysis’: UK defence tech chief’s warning of AI attacks",
-   "url": "https://www.aljazeera.com/news/2026/12/11/seven-minutes-to-paralysis-uk-defence-tech-chiefs-warning-of-ai-attacks?traffic_source=rss",
-   "published": "2026-12-11T08:21:20.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n38cc0b5e2c",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Security Affairs",
-   "title": "Vulnerability Findings Management and Remediation Tracking Tools: What Earns a Ticket, and What Closes One?",
-   "url": "https://securityaffairs.com/205244/security/vulnerability-findings-management-and-remediation-tracking-tools-what-earns-a-ticket-and-what-closes-one.html",
-   "published": "2026-12-11T08:21:10.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n3ca338a17d",
-   "kind": "news",
-   "group": "cyber",
-   "source": "SecurityWeek",
-   "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
-   "url": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
-   "published": "2026-12-11T08:15:39.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "na10399d12c",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-   "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-   "published": "2026-12-11T08:13:21.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n84d4070085",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Security Affairs",
-   "title": "U.S. CISA adds JetBrains TeamCity, Fortinet, and Palo Alto Networks PAN-OS flaws to its Known Exploited Vulnerabilities catalog",
-   "url": "https://securityaffairs.com/205223/uncategorized/u-s-cisa-adds-jetbrains-teamcity-fortinet-and-palo-alto-networks-pan-os-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
-   "published": "2026-12-11T07:45:43.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nb8d2019336",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-   "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-   "published": "2026-12-11T07:19:57.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "na51ebae2e5",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-   "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-   "published": "2026-12-11T07:06:30.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nf905860283",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-   "published": "2026-12-11T07:04:46.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n7a2c7fe020",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-   "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-   "published": "2026-12-11T06:35:13.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nfc7f1d59e1",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Lebanese army launch flares as pro-Hezbollah protests enter 10th day",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss",
-   "published": "2026-12-11T05:11:05.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n4b9c2913f3",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Can a government-backed telecoms company weaken Yemen’s Houthis?",
-   "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss",
-   "published": "2026-12-11T05:04:56.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n9675ffafb6",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-   "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-   "published": "2026-12-11T05:03:54.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n286c845e15",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Sudanese find refuge in Chad again as war upturns West Darfur",
-   "url": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss",
-   "published": "2026-12-11T05:02:53.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n366946ecb5",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
-   "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-11T04:22:31.000Z",
-   "severity": "normal",
    "verified": true
   }
  ]
