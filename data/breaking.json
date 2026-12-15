@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:09:56.750Z",
+ "updated": "2026-12-15T07:36:59.924Z",
  "health": [
   {
    "name": "CISA Advisories",
@@ -7,29 +7,14 @@
    "n": 0
   },
   {
-   "name": "BleepingComputer",
-   "ok": true,
-   "n": 1
-  },
-  {
    "name": "X cyber",
    "ok": false,
    "error": "HTTP 402"
   },
   {
-   "name": "Krebs on Security",
+   "name": "BleepingComputer",
    "ok": true,
-   "n": 0
-  },
-  {
-   "name": "BBC World",
-   "ok": true,
-   "n": 5
-  },
-  {
-   "name": "The Hacker News",
-   "ok": true,
-   "n": 2
+   "n": 1
   },
   {
    "name": "The DFIR Report",
@@ -37,7 +22,7 @@
    "n": 0
   },
   {
-   "name": "MarketWatch",
+   "name": "BBC World",
    "ok": true,
    "n": 2
   },
@@ -47,9 +32,29 @@
    "n": 0
   },
   {
+   "name": "Dark Reading",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "MarketWatch",
+   "ok": true,
+   "n": 1
+  },
+  {
    "name": "Al Jazeera",
    "ok": true,
-   "n": 9
+   "n": 4
+  },
+  {
+   "name": "Krebs on Security",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "n": 0
   },
   {
    "name": "Hackread",
@@ -59,7 +64,7 @@
   {
    "name": "SecurityWeek",
    "ok": true,
-   "n": 2
+   "n": 0
   },
   {
    "name": "Daily Dark Web",
@@ -67,14 +72,9 @@
    "n": 0
   },
   {
-   "name": "Dark Reading",
-   "ok": true,
-   "n": 0
-  },
-  {
    "name": "Security Affairs",
    "ok": true,
-   "n": 2
+   "n": 0
   },
   {
    "name": "DarkForums",
@@ -82,14 +82,14 @@
    "n": 7
   },
   {
-   "name": "BreachForums",
+   "name": "SOCRadar blog",
    "ok": true,
    "n": 0
   },
   {
-   "name": "SOCRadar blog",
+   "name": "BreachForums",
    "ok": true,
-   "n": 1
+   "n": 0
   },
   {
    "name": "X redteam",
@@ -118,6 +118,94 @@
   }
  ],
  "items": [
+  {
+   "id": "n4941ee6ec4",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "Barnes & Noble discloses data breach exposing customer info",
+   "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+   "published": "2026-12-15T07:29:12.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n53a0057707",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Full speech: Putin tells G20 Ukraine war was not an ‘invasion’",
+   "url": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion?traffic_source=rss",
+   "published": "2026-12-15T07:03:02.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n81177c87d1",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "G20 summit opens with leaders divided on Ukraine war, international trade",
+   "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss",
+   "published": "2026-12-15T05:57:44.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n172699a935",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "91-year-old Greek woman evicted from Athens home by Israeli owner",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/91-year-old-greek-woman-evicted-from-athens-home-by-israeli-owner?traffic_source=rss",
+   "published": "2026-12-15T04:26:05.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n7c48e45ff8",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+   "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-15T04:15:13.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n672b9085e0",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Israeli forces arrest Al Jazeera correspondent in occupied West Bank",
+   "url": "https://www.aljazeera.com/news/2026/12/15/israeli-forces-arrest-al-jazeera-correspondent-in-occupied-west-bank?traffic_source=rss",
+   "published": "2026-12-15T04:05:36.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n485cbca9af",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Guterres laments deepening conflict and division in farewell to United Nations",
+   "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-15T02:18:29.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n9cd5b2eed5",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
+   "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+   "published": "2026-12-15T02:15:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
   {
    "id": "neda984899c",
    "kind": "news",
@@ -809,248 +897,6 @@
    "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
    "published": "2026-12-12T11:48:35.000Z",
    "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n2f302ba95c",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-   "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-   "published": "2026-12-12T01:31:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n493c6d8ce7",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-   "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-12T01:25:30.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n379364a6ca",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
-   "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
-   "published": "2026-12-12T01:02:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n3536e2f26a",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss",
-   "published": "2026-12-12T00:12:08.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n5b418581e5",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Somali military helicopter crash kills 13",
-   "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13?traffic_source=rss",
-   "published": "2026-12-12T00:00:40.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n9740d2ec2d",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
-   "published": "2026-12-12T00:00:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n8397e87ec2",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Security Affairs",
-   "title": "Ryanair Confirms 500,000 Passengers Exposed in Breach at Payment Firm Apexx",
-   "url": "https://securityaffairs.com/205313/data-breach/ryanair-confirms-500000-passengers-exposed-in-breach-at-payment-firm-apexx.html",
-   "published": "2026-12-11T23:08:44.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n8367f88104",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "At least one killed in shooting at Milwaukee Islamic centre",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/at-least-one-killed-in-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
-   "published": "2026-12-11T23:04:02.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n386a1593ca",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
-   "url": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
-   "published": "2026-12-11T22:33:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "neec0422cbb",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
-   "url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
-   "published": "2026-12-11T22:27:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n37942ef305",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
-   "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
-   "published": "2026-12-11T22:23:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n9ae04ca229",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-   "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-11T22:21:56.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n2ea577f99b",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-   "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-11T22:08:16.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n946d1f1c4f",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
-   "url": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
-   "published": "2026-12-11T22:08:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nc456cbf711",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-   "url": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-   "published": "2026-12-11T22:00:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n16aab0f403",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-   "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
-   "published": "2026-12-11T21:41:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "na567b74146",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
-   "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss",
-   "published": "2026-12-11T21:26:44.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n170d055c07",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
-   "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
-   "published": "2026-12-11T21:22:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n422af2bc81",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss",
-   "published": "2026-12-11T21:15:44.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n7576f24162",
-   "kind": "news",
-   "group": "cyber",
-   "source": "Dark Reading",
-   "title": "International Police Take Down Chaos Ransomware, Arrest 4",
-   "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-   "published": "2026-12-11T21:13:30.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nb4e7ffbbaa",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Mamdani welcomes Netanyahu’s exit, calls for end to Gaza genocide",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-clip-mamdani-netanyahu-israel-gaza?traffic_source=rss",
-   "published": "2026-12-11T21:11:36.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n8df47c6e1f",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
-   "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
-   "published": "2026-12-11T21:02:00.000Z",
-   "severity": "high",
    "verified": true
   }
  ]
