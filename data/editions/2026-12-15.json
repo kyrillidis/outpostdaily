@@ -1,610 +1,599 @@
 {
  "date": "2026-12-15",
  "edition": 274,
- "compiled": "2026-12-15T03:01:45.726Z",
+ "compiled": "2026-12-15T23:34:18.471Z",
  "model": "gpt-6-luna",
  "items": [
   {
-   "id": "898ba13ce5",
-   "section": "cyber",
-   "source": "BleepingComputer",
-   "weight": 0.6,
-   "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-   "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-   "snippet": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...]",
-   "published": "2026-12-14T16:36:17.000Z",
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
-    },
-    {
-     "source": "Help Net Security",
-     "url": "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/"
-    }
-   ],
-   "score": 2.08,
-   "image": "/img/news/898ba13ce5.webp",
-   "t": "2026-12-15",
-   "summary": "An international law enforcement operation targeting the Akira ransomware gang led to an arrest in Romania and the seizure or disruption of more than 300 servers and domains.",
-   "why": "Check whether incident-response plans account for ransomware infrastructure disruption and possible follow-on activity.",
-   "tags": [
-    "Akira",
-    "ransomware",
-    "takedown"
-   ],
-   "ai": true
-  },
-  {
-   "id": "866887b8bf",
-   "section": "cyber",
-   "source": "BleepingComputer",
-   "weight": 0.6,
-   "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-   "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-   "snippet": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
-   "published": "2026-12-14T14:04:56.000Z",
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
-    }
-   ],
-   "score": 1.68,
-   "image": "/img/news/866887b8bf.webp",
-   "t": "2026-12-15",
-   "summary": "BleepingComputer reports attackers sent more than 10 million phishing emails impersonating brands, exploiting a Microsoft 365 flaw called SoftSeal to pass email authentication checks.",
-   "why": "Review email authentication and phishing controls; authentication checks may not catch messages exploiting this flaw.",
-   "tags": [
-    "Microsoft 365",
-    "SoftSeal",
-    "phishing"
-   ],
-   "ai": true
-  },
-  {
-   "id": "d982b6e35c",
-   "section": "cyber",
-   "source": "Unit 42",
-   "weight": 0.7,
-   "title": "Booba Project: A New Extortion Group Targeting Healthcare",
-   "url": "https://unit42.paloaltonetworks.com/booba-project-extortion/",
-   "snippet": "Unit 42 analyzes a rising extortion threat hitting medical groups. Discover why reactive recovery fails and how to protect patient data. The post Booba Project: A New Extortion Group Targeting Healthcare appeared first on Unit 42 .",
-   "published": "2026-12-14T23:00:26.000Z",
-   "also": [],
-   "score": 1.62,
-   "image": "/img/news/d982b6e35c.webp",
-   "t": "2026-12-15",
-   "summary": "Unit 42 analyzes the Booba Project, an extortion threat targeting medical groups, and discusses protecting patient data and the limits of reactive recovery.",
-   "why": "Healthcare defenders should assess patient-data protections and recovery plans before an extortion incident.",
-   "tags": [
-    "Booba Project",
-    "extortion",
-    "healthcare"
-   ],
-   "ai": true
-  },
-  {
-   "id": "2695eb3bd9",
+   "id": "993bf72a48",
    "section": "cyber",
    "source": "CISA Advisories",
    "weight": 0.9,
-   "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
-   "url": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
-   "snippet": "<p>This <a href=\"https://cyber.gouv.fr/en/publications/jointly-led-international-publications/statement-on-strengthening-small-and-medium-sized-enterprises-cybersecurity-capabilities/\" target=\"_blank\">joint statement</a> from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecur",
-   "published": "2026-12-14T12:00:00.000Z",
+   "title": "Siemens Polarion",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+   "snippet": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-08.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary cod",
+   "published": "2026-12-15T12:00:00.000Z",
    "also": [],
-   "score": 1.59,
+   "score": 1.66,
    "t": "2026-12-15",
-   "summary": "CISA lists a G7 Cybersecurity Working Group statement on strengthening cybersecurity capabilities for small and medium-sized enterprises.",
-   "why": "SMEs can use the statement as a prompt to review their cybersecurity capabilities.",
+   "summary": "CISA says Siemens Polarion versions before V2512 are affected by multiple vulnerabilities; the advisory snippet does not complete its description of potential effects.",
+   "why": "Check whether your Polarion version is affected and review the advisory for mitigation guidance.",
    "tags": [
-    "G7",
-    "SMEs",
-    "cybersecurity"
+    "Polarion",
+    "vulnerabilities"
    ],
    "ai": true
   },
   {
-   "id": "5ff47bf485",
+   "id": "9dae1759e8",
    "section": "cyber",
-   "source": "SecurityWeek",
-   "weight": 0.5,
-   "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
-   "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
-   "snippet": "A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS. The post US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks appeared first on SecurityWeek .",
-   "published": "2026-12-14T11:03:06.000Z",
-   "also": [
-    {
-     "source": "Help Net Security",
-     "url": "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/"
-    }
-   ],
-   "score": 1.52,
-   "image": "/img/news/5ff47bf485.webp",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "Siemens COMOS",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
+   "snippet": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-07.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>COMOS is affected by multiple heap-based buffer overflows in the third-party component PDFium. An attacker could exploit these vulnerabilities to achieve ",
+   "published": "2026-12-15T12:00:00.000Z",
+   "also": [],
+   "score": 1.66,
    "t": "2026-12-15",
-   "summary": "SecurityWeek reports that an actor likely leveraged Artex to plant webshells on US government servers as ransomware groups began exploiting the NemesIIS flaw.",
-   "why": "Check for NemesIIS exposure and webshells, and review systems for exploitation.",
+   "summary": "CISA says Siemens COMOS is affected by multiple heap-based buffer overflows in the third-party component PDFium.",
+   "why": "Check whether COMOS uses the affected component and review the advisory for fixes.",
    "tags": [
-    "NemesIIS",
-    "webshells",
-    "ransomware"
+    "COMOS",
+    "PDFium",
+    "buffer overflows"
    ],
    "ai": true
   },
   {
-   "id": "a0ba47e25f",
+   "id": "66f9073e55",
    "section": "cyber",
-   "source": "BleepingComputer",
-   "weight": 0.6,
-   "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-   "snippet": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
-   "published": "2026-12-14T21:56:54.000Z",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "Siemens WIBU CodeMeter Runtime",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+   "snippet": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-17.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and",
+   "published": "2026-12-15T12:00:00.000Z",
    "also": [],
-   "score": 1.49,
-   "image": "/img/news/a0ba47e25f.webp",
+   "score": 1.66,
    "t": "2026-12-15",
-   "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin to distribute malicious JavaScript in a supply-chain attack.",
-   "why": "Review plugin feeds and site behavior for unexpected JavaScript, including on systems using Popup Maker.",
+   "summary": "CISA says WIBU Systems published information about multiple vulnerabilities and associated fix releases for CodeMeter Runtime.",
+   "why": "Check CodeMeter Runtime deployments and apply relevant fixes after reviewing the advisory.",
    "tags": [
-    "WordPress",
-    "Popup Maker",
-    "supply chain"
+    "CodeMeter Runtime",
+    "vulnerabilities",
+    "fix releases"
    ],
    "ai": true
   },
   {
-   "id": "8b4c150c76",
+   "id": "6889123e11",
    "section": "cyber",
-   "source": "BleepingComputer",
-   "weight": 0.6,
-   "title": "Official Windows Mailbird installer compromised to push malware",
-   "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-   "snippet": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
-   "published": "2026-12-14T20:59:49.000Z",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "Schneider Electric PowerLogic Engineering Suite",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+   "snippet": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-05.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a con",
+   "published": "2026-12-15T12:00:00.000Z",
    "also": [],
-   "score": 1.47,
-   "image": "/img/news/8b4c150c76.webp",
+   "score": 1.66,
    "t": "2026-12-15",
-   "summary": "An official Mailbird installer and update packages were modified in a supply-chain attack to deliver malware and give attackers access to Windows systems.",
-   "why": "Verify installer and update integrity, and check Windows systems that received affected packages.",
+   "summary": "CISA says Schneider Electric is aware of a vulnerability in PowerLogic Engineering Suite; the snippet does not provide further details.",
+   "why": "Check PowerLogic Engineering Suite deployments and review Schneider Electric's advisory for details.",
    "tags": [
-    "Mailbird",
-    "installer",
-    "supply chain"
-   ],
-   "ai": true
-  },
-  {
-   "id": "ff6e448e63",
-   "section": "cyber",
-   "source": "The Record",
-   "weight": 0.6,
-   "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
-   "url": "https://therecord.media/ransomware-kazu-morocco-arrest",
-   "snippet": "An alleged key operator behind the Kazu ransomware gang was arrested in Morocco after several law enforcement agencies partnered to dismantle the group’s operation this weekend.",
-   "published": "2026-12-14T20:00:00.000Z",
-   "also": [],
-   "score": 1.45,
-   "image": "/img/news/ff6e448e63.webp",
-   "t": "2026-12-15",
-   "summary": "The Record reports an alleged Kazu ransomware operator was arrested in Morocco after US and New Zealand agencies partnered to dismantle the group’s operation.",
-   "why": "Track law-enforcement disruption alongside ransomware response and threat monitoring.",
-   "tags": [
-    "Kazu",
-    "ransomware",
-    "arrest"
-   ],
-   "ai": true
-  },
-  {
-   "id": "0d092bdeb2",
-   "section": "cyber",
-   "source": "BleepingComputer",
-   "weight": 0.6,
-   "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-   "snippet": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
-   "published": "2026-12-14T19:32:22.000Z",
-   "also": [],
-   "score": 1.44,
-   "image": "/img/news/0d092bdeb2.webp",
-   "t": "2026-12-15",
-   "summary": "A critical vulnerability in the Python library fastcore remains unpatched months after disclosure, with proof-of-concept exploit code available.",
-   "why": "Check for fastcore use and assess exposure while the vulnerability remains unpatched.",
-   "tags": [
-    "fastcore",
-    "Python",
+    "PowerLogic Engineering Suite",
     "vulnerability"
    ],
    "ai": true
   },
   {
-   "id": "2e3d2a824b",
+   "id": "193061f201",
    "section": "cyber",
-   "source": "Microsoft Security",
-   "weight": 0.6,
-   "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
-   "snippet": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensive framework used in software supply cha",
-   "published": "2026-12-14T18:45:07.000Z",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
+   "snippet": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-11.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel’s IPv4 TCP connection handling t",
+   "published": "2026-12-15T12:00:00.000Z",
    "also": [],
-   "score": 1.43,
-   "image": "/img/news/2e3d2a824b.webp",
+   "score": 1.66,
    "t": "2026-12-15",
-   "summary": "Microsoft describes an agentic operation delivering a credential stealer through a trusted diagnostic software updater and outlines detection, containment, and recovery.",
-   "why": "Review trusted updater activity and credential-stealer detection, containment, and recovery procedures.",
+   "summary": "CISA says Siemens SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432, a use-after vulnerability.",
+   "why": "Check whether the affected data manager is deployed and consult the advisory for remediation.",
    "tags": [
-    "software updater",
-    "credential stealer",
-    "supply chain"
+    "SENTRON",
+    "CVE-2026-98432",
+    "use-after"
    ],
    "ai": true
   },
   {
-   "id": "a96d83860a",
+   "id": "e34630868a",
+   "section": "cyber",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "snippet": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\"> <p>CISA has added two new vulnerabilities to its <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exp",
+   "published": "2026-12-15T12:00:00.000Z",
+   "also": [],
+   "score": 1.66,
+   "t": "2026-12-15",
+   "summary": "CISA says it has added two vulnerabilities to its Known Exploited Vulnerabilities Catalog.",
+   "why": "Review the catalog entries and prioritize any affected products in your environment.",
+   "tags": [
+    "CISA",
+    "Known Exploited Vulnerabilit"
+   ],
+   "ai": true
+  },
+  {
+   "id": "04a7cf3ac9",
+   "section": "cyber",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "Siemens SIMATIC S7 PLCs Web Server",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+   "snippet": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-13.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access thro",
+   "published": "2026-12-15T12:00:00.000Z",
+   "also": [],
+   "score": 1.66,
+   "t": "2026-12-15",
+   "summary": "CISA says Siemens SIMATIC S7-1500 devices have multiple vulnerabilities in the integrated web server; the snippet does not complete the description of their effects.",
+   "why": "Check affected SIMATIC S7-1500 devices and review the advisory for mitigations.",
+   "tags": [
+    "SIMATIC S7-1500",
+    "web server",
+    "vulnerabilities"
+   ],
+   "ai": true
+  },
+  {
+   "id": "baa8b775c7",
+   "section": "cyber",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+   "snippet": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-04.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and",
+   "published": "2026-12-15T12:00:00.000Z",
+   "also": [],
+   "score": 1.66,
+   "t": "2026-12-15",
+   "summary": "CISA says Schneider Electric is aware of a critical vulnerability, CVE-2026-127148, associated with PLC2Shell and affecting listed product families.",
+   "why": "Check listed Schneider Electric product deployments and review the advisory for protective steps.",
+   "tags": [
+    "CVE-2026-127148",
+    "PLC2Shell",
+    "Schneider Electric"
+   ],
+   "ai": true
+  },
+  {
+   "id": "7c0546592b",
+   "section": "cyber",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "Schneider Electric Google Brotli Decoder",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+   "snippet": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-03.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Go",
+   "published": "2026-12-15T12:00:00.000Z",
+   "also": [],
+   "score": 1.66,
+   "t": "2026-12-15",
+   "summary": "CISA says Schneider Electric is aware of a critical vulnerability referred to as Node2Shell in Google Brotli Decoder.",
+   "why": "Check whether the affected decoder is present and consult the advisory for mitigation guidance.",
+   "tags": [
+    "Node2Shell",
+    "Brotli Decoder",
+    "vulnerability"
+   ],
+   "ai": true
+  },
+  {
+   "id": "fcfc1b4ea8",
+   "section": "cyber",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "Siemens SCALANCE LPE9403 and LPE9423",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
+   "snippet": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-10.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>SCALANCE LPE9403 and LPE9423 with Firmware ≤ V5.0 contain memory corruption vulnerabilities. This could allow an unauthenticated attacker with adjacent ne",
+   "published": "2026-12-15T12:00:00.000Z",
+   "also": [],
+   "score": 1.66,
+   "t": "2026-12-15",
+   "summary": "CISA says SCALANCE LPE9403 and LPE9423 devices with firmware at or below V5.0 contain memory corruption vulnerabilities.",
+   "why": "Check device models and firmware versions, then review the advisory for fixes.",
+   "tags": [
+    "SCALANCE",
+    "memory corruption",
+    "firmware"
+   ],
+   "ai": true
+  },
+  {
+   "id": "be23f22990",
    "section": "warfare",
    "source": "The War Zone",
    "weight": 0.6,
-   "title": "USAF Accelerating 1,000-Mile-Range Air-To-Air Missile Program",
-   "url": "https://www.twz.com/air/usaf-accelerating-1000-mile-range-air-to-air-missile-program",
-   "snippet": "More about the Air Force Long Range Weapon is coming out into the light as the USAF looks to meet an \"aggressive\" delivery schedule. The post USAF Accelerating 1,000-Mile-Range Air-To-Air Missile Program appeared first on TWZ .",
-   "published": "2026-12-14T23:38:11.000Z",
+   "title": "Medium Uncrewed Surface Vessels Could Replace Crewed Ships For Iran Blockade, Acting Navy Secretary Claims",
+   "url": "https://www.twz.com/sea/medium-uncrewed-surface-vessels-could-replace-crewed-ships-for-iran-blockade-acting-navy-secretary-claims",
+   "snippet": "Fielding significant numbers of fully operational MUSVs in the near-term seems unrealistic, pointing to a blockade that could last many more months, if not years. The post Medium Uncrewed Surface Vessels Could Replace Crewed Ships For Iran Blockade, Acting Navy Secretary Claims appeared first on TWZ .",
+   "published": "2026-12-15T22:53:16.000Z",
    "also": [],
-   "score": 1.53,
-   "image": "/img/news/a96d83860a.webp",
+   "score": 1.59,
+   "image": "/img/news/be23f22990.webp",
    "t": "2026-12-15",
-   "summary": "The War Zone reports the USAF is accelerating its Air Force Long Range Weapon program and plans to meet an aggressive delivery schedule.",
-   "why": "The program highlights the operational relevance of long-range air-to-air weapons.",
+   "summary": "The War Zone reports that an acting Navy secretary claims medium uncrewed surface vessels could replace crewed ships for an Iran blockade; the snippet questions near-term feasibility.",
+   "why": "The story highlights the operational trade-off between uncrewed vessels and crewed ships in a blockade.",
    "tags": [
-    "USAF",
-    "Air Force Long Range Weapon",
-    "missile"
+    "uncrewed surface vessels",
+    "blockade"
    ],
    "ai": true
   },
   {
-   "id": "bb1ceb4e70",
+   "id": "6b37008147",
+   "section": "warfare",
+   "source": "The War Zone",
+   "weight": 0.6,
+   "title": "We Get Our Best Look At Lockheed’s Ramjet-Powered PrSM Increment 4 After Its First HIMARS Launch",
+   "url": "https://www.twz.com/land/we-get-our-best-look-at-lockheeds-ramjet-powered-prsm-increment-4-after-its-first-himars-flight",
+   "snippet": "The missile is designed to double the range of the existing PrSM and give ground forces a greater ability to threaten ships across vast maritime theaters. The post We Get Our Best Look At Lockheed’s Ramjet-Powered PrSM Increment 4 After Its First HIMARS Launch appeared first on TWZ .",
+   "published": "2026-12-15T21:34:42.000Z",
+   "also": [],
+   "score": 1.56,
+   "image": "/img/news/6b37008147.webp",
+   "t": "2026-12-15",
+   "summary": "The War Zone says Lockheed’s ramjet-powered PrSM Increment 4 has been seen after its first HIMARS launch; it is designed to double existing PrSM range and threaten ships.",
+   "why": "The reported range and maritime role point to a potential expansion of ground forces’ reach.",
+   "tags": [
+    "PrSM Increment 4",
+    "ramjet",
+    "HIMARS"
+   ],
+   "ai": true
+  },
+  {
+   "id": "b9b5833de6",
    "section": "warfare",
    "source": "Breaking Defense",
    "weight": 0.6,
-   "title": "EU backs visa ban for foreign personnel who served with Russian military",
-   "url": "https://breakingdefense.com/2026/12/eu-backs-visa-ban-for-foreign-personnel-who-served-with-russian-military/",
-   "snippet": "The ban would require member states to deny short-stay Schengen visas to Russian and other foreign nationals who have fought alongside Moscow’s forces in Ukraine since February 2022, with limited exceptions.",
-   "published": "2026-12-14T21:38:08.000Z",
+   "title": "Estonian defense plan delays ballistic missile push, outlines CV90 future",
+   "url": "https://breakingdefense.com/2026/12/estonian-defense-plan-delays-ballistic-missile-push-outlines-cv90-future/",
+   "snippet": "Estonia Defense Minister Martin Herem warned today that “Russia’s objectives have not changed, and the threat they pose to Estonia’s security is existential.”",
+   "published": "2026-12-15T21:30:56.000Z",
    "also": [],
-   "score": 1.49,
-   "image": "/img/news/bb1ceb4e70.webp",
+   "score": 1.56,
+   "image": "/img/news/b9b5833de6.webp",
    "t": "2026-12-15",
-   "summary": "A proposed ban would require EU member states to deny short-stay Schengen visas to Russian and other foreign nationals who fought alongside Moscow’s forces in Ukraine, with limited exceptions.",
-   "why": "The proposal links participation in the war to EU visa policy.",
+   "summary": "Breaking Defense reports that Estonia’s defense plan delays a ballistic missile push and outlines a future for CV90; the defense minister calls Russia’s threat existential.",
+   "why": "The plan and threat assessment indicate priorities in Estonia’s defense posture.",
    "tags": [
-    "Schengen visas",
-    "Ukraine",
-    "visa ban"
+    "Estonia",
+    "CV90",
+    "ballistic missile"
    ],
    "ai": true
   },
   {
-   "id": "45c8cf9d9e",
-   "section": "warfare",
-   "source": "The War Zone",
-   "weight": 0.6,
-   "title": "Upgraded Tiger Mk III May Be This Attack Helicopter’s Last Roll Of The Dice",
-   "url": "https://www.twz.com/air/upgraded-tiger-mk-iii-may-be-this-attack-helicopters-last-roll-of-the-dice",
-   "snippet": "The upgraded helicopter’s future may rest less on killing tanks than on intercepting one-way attack drones. The post Upgraded Tiger Mk III May Be This Attack Helicopter’s Last Roll Of The Dice appeared first on TWZ .",
-   "published": "2026-12-14T20:59:58.000Z",
-   "also": [],
-   "score": 1.47,
-   "image": "/img/news/45c8cf9d9e.webp",
-   "t": "2026-12-15",
-   "summary": "The War Zone says the upgraded Tiger Mk III’s future may depend less on tank-killing and more on intercepting one-way attack drones.",
-   "why": "The story points to a possible shift in the helicopter’s operational role toward countering drones.",
-   "tags": [
-    "Tiger Mk III",
-    "attack drones",
-    "helicopter"
-   ],
-   "ai": true
-  },
-  {
-   "id": "fa5ac21b83",
+   "id": "b5a4e4f80f",
    "section": "warfare",
    "source": "War on the Rocks",
    "weight": 0.6,
-   "title": "The Information Front: Ukraine Looks to Europe as Elections Near",
-   "url": "https://warontherocks.com/the-information-front-ukraine-looks-to-europe-as-elections-near/",
-   "snippet": "Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and analysis from across the political spectrum, only for War on the Rocks members. Each week, we bring you a curated selection of articles from Ukrainian media offering insight into how Ukrainians themselves debate the issues shaping their country",
-   "published": "2026-12-14T20:30:34.000Z",
+   "title": "Realists at Odds: The Greatest Family Feud in International Affairs",
+   "url": "https://warontherocks.com/realists-at-odds-the-greatest-family-feud-in-international-affairs/",
+   "snippet": "Realism is one of the richest intellectual traditions in international affairs, but its meaning has become increasingly contested. What does it mean to be a realist today? And what, if anything, does realism actually prescribe for American foreign policy? Rebecca Lissner (CFR), Jennifer Kavanaugh (Defense Priorities), ",
+   "published": "2026-12-15T21:05:50.000Z",
    "also": [],
-   "score": 1.46,
-   "image": "/img/news/fa5ac21b83.webp",
+   "score": 1.55,
+   "image": "/img/news/b5a4e4f80f.webp",
    "t": "2026-12-15",
-   "summary": "War on the Rocks presents a weekly digest of Ukrainian commentary and analysis as elections near in Europe.",
-   "why": "The digest offers a source of Ukrainian perspectives on the information front.",
+   "summary": "War on the Rocks describes realism as a contested tradition in international affairs and asks what it means and prescribes for American foreign policy.",
+   "why": "The debate concerns how analysts interpret foreign policy and strategic choices.",
    "tags": [
-    "Ukraine",
-    "Europe",
-    "commentary"
+    "realism",
+    "foreign policy"
    ],
    "ai": true
   },
   {
-   "id": "cd282df3c1",
-   "section": "warfare",
-   "source": "The War Zone",
-   "weight": 0.6,
-   "title": "Carrier Tracker December 14, 2026: USS George Washington Returns Home To Japan",
-   "url": "https://www.twz.com/sea/navys-only-forward-deployed-carrier-uss-george-washington-returns-to-japan-after-combat-ops-against-iran",
-   "snippet": "Washington's homecoming leaves two carrier strike groups and a fresh amphibious group in the Middle East. The post Carrier Tracker December 14, 2026: USS George Washington Returns Home To Japan appeared first on TWZ .",
-   "published": "2026-12-14T20:24:49.000Z",
-   "also": [],
-   "score": 1.46,
-   "image": "/img/news/cd282df3c1.webp",
-   "t": "2026-12-15",
-   "summary": "The War Zone reports that USS George Washington has returned to Japan, leaving two carrier strike groups and a fresh amphibious group in the Middle East.",
-   "why": "The reported movements provide a snapshot of naval deployments across regions.",
-   "tags": [
-    "USS George Washington",
-    "carrier strike groups",
-    "Middle East"
-   ],
-   "ai": true
-  },
-  {
-   "id": "b9aa166b79",
+   "id": "ddeec22cac",
    "section": "warfare",
    "source": "Breaking Defense",
    "weight": 0.6,
-   "title": "Space firm Katalyst to demo on-orbit fuel depot for Space Force",
-   "url": "https://breakingdefense.com/2026/12/space-firm-katalyst-to-demo-on-orbit-fuel-depot-for-space-force/",
-   "snippet": "Katalyst touts the Propellant Orbital Delivery (POD) as able to carry different types of fuel and multiple refueling interfaces in order to service both government and commercial satellites.",
-   "published": "2026-12-14T19:57:35.000Z",
+   "title": "SPACECOM looking to allies to fill ‘gaps’ in space capabilities: Whiting",
+   "url": "https://breakingdefense.com/2026/12/spacecom-looking-to-allies-to-fill-gaps-in-space-capabilities-whiting/",
+   "snippet": "Gen. Stephen Whiting, who retires in January, also said that US Space Command is already testing the Space Force’s new satellites for tracking airborne targets.",
+   "published": "2026-12-15T19:40:00.000Z",
    "also": [],
-   "score": 1.45,
-   "image": "/img/news/b9aa166b79.webp",
+   "score": 1.52,
+   "image": "/img/news/ddeec22cac.webp",
    "t": "2026-12-15",
-   "summary": "Katalyst says its Propellant Orbital Delivery can carry different types of fuel and refueling interfaces to service government and commercial satellites.",
-   "why": "The concept is relevant to satellite servicing and on-orbit refueling.",
+   "summary": "Breaking Defense reports that US Space Command is looking to allies to fill gaps in space capabilities and is testing Space Force satellites for tracking airborne targets.",
+   "why": "The story connects allied space capabilities with satellite-based tracking of airborne targets.",
    "tags": [
-    "Katalyst",
-    "orbital fuel depot",
+    "Space Command",
+    "allies",
     "satellites"
    ],
    "ai": true
   },
   {
-   "id": "557a1a4154",
-   "section": "warfare",
-   "source": "Breaking Defense",
-   "weight": 0.6,
-   "title": "The missing ingredient in AI-powered military intelligence is persistent satellite coverage",
-   "url": "https://breakingdefense.com/2026/12/the-missing-ingredient-in-ai-powered-military-intelligence-is-persistent-satellite-coverage/",
-   "snippet": "[Sponsored] A steady flow of big-picture intelligence helps paint a clear picture of what is changing and why it matters.",
-   "published": "2026-12-14T19:20:14.000Z",
-   "also": [],
-   "score": 1.44,
-   "image": "/img/news/557a1a4154.webp",
-   "t": "2026-12-15",
-   "summary": "A sponsored article argues that persistent satellite coverage is the missing ingredient in AI-powered military intelligence.",
-   "why": "The claim highlights satellite coverage as a consideration in military intelligence.",
-   "tags": [
-    "satellite coverage",
-    "military intelligence",
-    "AI"
-   ],
-   "ai": true
-  },
-  {
-   "id": "4e6eacf738",
+   "id": "610c2d0065",
    "section": "warfare",
    "source": "The War Zone",
    "weight": 0.6,
-   "title": "F-15EX Ordered FQ-44 To Fire AIM-120 At Live Target In Major Milestone For CCA Drone Program",
-   "url": "https://www.twz.com/air/f-15ex-ordered-fq-44-to-fire-aim-120-at-live-target-in-major-milestone-for-cca-drone-program",
-   "snippet": "The F-15EX's role in the test is telling, as the jet is not even slated to control CCAs operationally, but it is clearly very well suited for the mission. The post F-15EX Ordered FQ-44 To Fire AIM-120 At Live Target In Major Milestone For CCA Drone Program appeared first on TWZ .",
-   "published": "2026-12-14T18:42:13.000Z",
+   "title": "Russia’s New Geran-5K “Pelargonia” Heavy-Warhead Jet Drone Reportedly Used Against Kherson Bridge",
+   "url": "https://www.twz.com/air/russias-new-geran-5k-pelargonia-heavy-warhead-jet-drone-reportedly-used-against-kherson-bridge",
+   "snippet": "If reports of a 441-pound warhead are accurate, the new variant more than doubles the baseline Geran-5’s payload. The post Russia’s New Geran-5K “Pelargonia” Heavy-Warhead Jet Drone Reportedly Used Against Kherson Bridge appeared first on TWZ .",
+   "published": "2026-12-15T18:56:34.000Z",
    "also": [],
-   "score": 1.43,
-   "image": "/img/news/4e6eacf738.webp",
+   "score": 1.5,
+   "image": "/img/news/610c2d0065.webp",
    "t": "2026-12-15",
-   "summary": "The War Zone reports that an F-15EX ordered an FQ-44 to fire an AIM-120 at a live target in a CCA drone program milestone.",
-   "why": "The test is relevant to how crewed aircraft may interact with CCA drones and weapons.",
+   "summary": "The War Zone says a Russian Geran-5K heavy-warhead jet drone was reportedly used against a bridge near Kherson; the claimed warhead size is presented conditionally.",
+   "why": "The reported variant raises questions about drone payloads and their use against infrastructure.",
    "tags": [
-    "F-15EX",
-    "FQ-44",
-    "CCA"
+    "Geran-5K",
+    "jet drone",
+    "Kherson"
    ],
    "ai": true
   },
   {
-   "id": "ea38faa457",
+   "id": "7265507cd3",
+   "section": "warfare",
+   "source": "Breaking Defense",
+   "weight": 0.6,
+   "title": "DIU awards Hermeus $921 million for high-speed aircraft work",
+   "url": "https://breakingdefense.com/2026/12/diu-awards-hermeus-921-million-for-high-speed-aircraft-work/",
+   "snippet": "The contract modification brings the cumulative value of Hermeus’ contract ceiling to $1.15 billion, which the company says is the largest in the Defense Innovation Unit’s history.",
+   "published": "2026-12-15T18:44:05.000Z",
+   "also": [],
+   "score": 1.5,
+   "image": "/img/news/7265507cd3.webp",
+   "t": "2026-12-15",
+   "summary": "Breaking Defense reports that DIU awarded Hermeus a contract modification for high-speed aircraft work; the company says its cumulative contract ceiling is the agency’s largest.",
+   "why": "The contract concerns development work on high-speed aircraft.",
+   "tags": [
+    "Hermeus",
+    "DIU",
+    "high-speed aircraft"
+   ],
+   "ai": true
+  },
+  {
+   "id": "7f45c46cd7",
+   "section": "warfare",
+   "source": "War on the Rocks",
+   "weight": 0.6,
+   "title": "Stretched Thin: Iran, Readiness, and the First Island Chain",
+   "url": "https://warontherocks.com/stretched-thin-iran-readiness-and-the-first-island-chain/",
+   "snippet": "In October 2025, Noel Williams wrote “Two Dangerous Assumptions in U.S. Defense Planning and How to Fix Them,” where he argued that U.S. military planners have not tested whether they could actually move, sustain, and reinforce large forces in the first island chain during a war with China.Image: Cpl. Joseph Helms via ",
+   "published": "2026-12-15T18:30:31.000Z",
+   "also": [],
+   "score": 1.49,
+   "image": "/img/news/7f45c46cd7.webp",
+   "t": "2026-12-15",
+   "summary": "War on the Rocks revisits an argument that US military planners have not tested whether they could move, sustain, and reinforce large forces in the first island chain.",
+   "why": "The article focuses on force movement, sustainment, and reinforcement in the first island chain.",
+   "tags": [
+    "first island chain",
+    "force sustainment"
+   ],
+   "ai": true
+  },
+  {
+   "id": "3870b6175a",
    "section": "geo",
    "source": "BBC World",
    "weight": 0.6,
-   "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-   "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&amp;at_campaign=rss",
-   "snippet": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
-   "published": "2026-12-14T16:23:19.000Z",
+   "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&amp;at_campaign=rss",
+   "snippet": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+   "published": "2026-12-15T21:32:38.000Z",
    "also": [
     {
-     "source": "DW",
-     "url": "https://www.dw.com/en/russia-confirms-three-christmas-and-new-year-ceasefires-in-ukraine/a-80222328?maca=en-rss-en-all-1573-rdf"
-    }
-   ],
-   "score": 1.73,
-   "image": "/img/news/ea38faa457.webp",
-   "t": "2026-12-15",
-   "summary": "Russia confirmed Christmas and New Year ceasefires in Ukraine; if observed, Ukraine would have six days of respite.",
-   "why": "Whether the ceasefires are observed matters to the conflict’s near-term conditions.",
-   "tags": [
-    "ceasefires",
-    "Ukraine",
-    "Russia"
-   ],
-   "ai": true
-  },
-  {
-   "id": "09766f7137",
-   "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Russia-Ukraine war dominates discussions at G20 summit",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/russia-ukraine-war-dominates-discussions-at-g20-summit?traffic_source=rss",
-   "snippet": "Russia’s war on Ukraine dominated heated discussions at the G20 summit in Miami.",
-   "published": "2026-12-14T21:05:35.000Z",
-   "also": [
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss"
+    },
     {
      "source": "DW",
-     "url": "https://www.dw.com/en/g20-summit-germany-s-merz-calls-out-russia-over-ukraine-war/live-80214236?maca=en-rss-en-all-1573-rdf"
+     "url": "https://www.dw.com/en/russia-and-ukraine-stage-largest-prisoner-exchange/live-80226795?maca=en-rss-en-all-1573-rdf"
     }
    ],
-   "score": 1.73,
-   "image": "/img/news/09766f7137.webp",
+   "score": 2.26,
+   "image": "/img/news/3870b6175a.webp",
    "t": "2026-12-15",
-   "summary": "Al Jazeera reports that Russia’s war on Ukraine dominated heated discussions at the G20 summit in Miami.",
-   "why": "The summit discussions show the war’s place on the G20 agenda.",
+   "summary": "The BBC reports that Russia and Ukraine have begun the first part of a prisoner exchange in Belarus, agreed during talks in Abu Dhabi.",
+   "why": "The exchange links talks in Abu Dhabi with an implementation step in Belarus.",
    "tags": [
-    "G20",
-    "Ukraine",
-    "Russia"
-   ],
-   "ai": true
-  },
-  {
-   "id": "189f4cfcbc",
-   "section": "geo",
-   "source": "BBC World",
-   "weight": 0.6,
-   "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-   "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&amp;at_campaign=rss",
-   "snippet": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
-   "published": "2026-12-15T00:57:29.000Z",
-   "also": [],
-   "score": 1.56,
-   "image": "/img/news/189f4cfcbc.webp",
-   "t": "2026-12-15",
-   "summary": "Putin told G20 leaders by video link that the Ukraine war was not an invasion and criticized Western sanctions; Burnham urged him to end the killing.",
-   "why": "The remarks and criticism show competing positions on the war and sanctions.",
-   "tags": [
-    "G20",
-    "sanctions",
+    "prisoner exchange",
+    "Belarus",
     "Ukraine"
    ],
    "ai": true
   },
   {
-   "id": "555faefd49",
-   "section": "geo",
-   "source": "Atlantic Council",
-   "weight": 0.6,
-   "title": "Washington fears learning the wrong lessons from Ukraine. Here are the right ones.",
-   "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/washington-fears-learning-the-wrong-lessons-from-ukraine-here-are-the-right-ones/",
-   "snippet": "Defense sector policymakers should examine how Ukrainian military technologies are built, bought, and adapted, from the tight loop between troops and factories, to the way Ukraine is able to engineer extremely cost-effective systems, writes Clara Kaluderovic. The post Washington fears learning the wrong lessons from Uk",
-   "published": "2026-12-14T21:59:48.000Z",
-   "also": [],
-   "score": 1.5,
-   "image": "/img/news/555faefd49.webp",
-   "t": "2026-12-15",
-   "summary": "The Atlantic Council argues policymakers should study how Ukrainian military technologies are built, bought, and adapted, including links between troops and factories.",
-   "why": "The account highlights technology development and adaptation as strategic considerations.",
-   "tags": [
-    "Ukraine",
-    "military technologies",
-    "adaptation"
-   ],
-   "ai": true
-  },
-  {
-   "id": "f168f4f818",
-   "section": "geo",
-   "source": "BBC World",
-   "weight": 0.6,
-   "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
-   "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&amp;at_campaign=rss",
-   "snippet": "King Mohammed VI expresses hope that the new Israeli PM, who has Moroccan Jewish roots, would mend ties with the Arab world.",
-   "published": "2026-12-14T22:17:46.000Z",
-   "also": [],
-   "score": 1.5,
-   "image": "/img/news/f168f4f818.webp",
-   "t": "2026-12-15",
-   "summary": "Morocco’s King Mohammed VI expressed hope that Israel’s new prime minister would help mend ties with the Arab world after Morocco appointed its first ambassador to Israel.",
-   "why": "The appointment and stated hope are relevant to Morocco-Israel ties and regional diplomacy.",
-   "tags": [
-    "Morocco",
-    "Israel",
-    "diplomacy"
-   ],
-   "ai": true
-  },
-  {
-   "id": "3d9eb3660e",
-   "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Israel strikes Lebanon in first attack under new Eisenkot government",
-   "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss",
-   "snippet": "The Israeli military claims the strikes aimed to halt weapons production in eastern Lebanon.",
-   "published": "2026-12-15T02:22:15.000Z",
-   "also": [],
-   "score": 1.49,
-   "image": "/img/news/3d9eb3660e.webp",
-   "t": "2026-12-15",
-   "summary": "The Israeli military says strikes in Lebanon aimed to halt weapons production in eastern Lebanon.",
-   "why": "The stated target connects the strikes to weapons production in eastern Lebanon.",
-   "tags": [
-    "Israel",
-    "Lebanon",
-    "weapons production"
-   ],
-   "ai": true
-  },
-  {
-   "id": "242516bece",
+   "id": "787df6792f",
    "section": "geo",
    "source": "Inside GNSS",
    "weight": 0.7,
-   "title": "Advanced Navigation Opens UK PNT Centre, Targets European Technology for Faster Front-Line Deployment",
-   "url": "https://insidegnss.com/advanced-navigation-opens-uk-pnt-centre-targets-european-technology-for-faster-front-line-deployment/",
-   "snippet": "Newcastle upon Tyne site will integrate and qualify GNSS-resilient navigation systems for defense primes as jamming spreads across Europe Advanced Navigation EMEA has... The post Advanced Navigation Opens UK PNT Centre, Targets European Technology for Faster Front-Line Deployment appeared first on Inside GNSS - Global ",
-   "published": "2026-12-14T16:34:40.000Z",
+   "title": "BAE Systems M-Code GNSS Module Achieves Security Certification",
+   "url": "https://insidegnss.com/bae-systems-m-code-gnss-module-achieves-security-certification/",
+   "snippet": "Critical milestone unlocks expanded integration and testing for next‑generation M‑Code GNSS receivers. BAE Systems has received security certification from the U.S. Space Force... The post BAE Systems M-Code GNSS Module Achieves Security Certification appeared first on Inside GNSS - Global Navigation Satellite Systems ",
+   "published": "2026-12-15T22:09:15.000Z",
    "also": [],
-   "score": 1.48,
+   "score": 1.67,
    "t": "2026-12-15",
-   "summary": "Advanced Navigation opened a UK PNT centre to integrate and qualify GNSS-resilient navigation systems for defense primes, with a focus on faster front-line deployment.",
-   "why": "The centre links GNSS-resilient navigation development to defense deployment.",
+   "summary": "Inside GNSS reports that BAE Systems received U.S. Space Force security certification for an M-Code GNSS module, enabling expanded integration and testing.",
+   "why": "Certification supports further integration and testing of M-Code GNSS receivers.",
    "tags": [
-    "PNT",
+    "M-Code",
     "GNSS",
-    "navigation"
+    "security certification"
    ],
    "ai": true
   },
   {
-   "id": "ea7f5e86ec",
+   "id": "93178704d3",
+   "section": "geo",
+   "source": "Atlantic Council",
+   "weight": 0.6,
+   "title": "Putin just confirmed at G20 that he has no interest whatsoever in peace",
+   "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-just-confirmed-at-g20-that-he-has-no-interest-whatsoever-in-peace/",
+   "snippet": "Russian President Vladimir Putin used his video link with G20 leaders to justify the invasion of Ukraine while offering up absurd excuses for his refusal to engage in genuine negotiations, writes Peter Dickinson. The post Putin just confirmed at G20 that he has no interest whatsoever in peace appeared first on Atlantic",
+   "published": "2026-12-15T21:39:20.000Z",
+   "also": [],
+   "score": 1.56,
+   "image": "/img/news/93178704d3.webp",
+   "t": "2026-12-15",
+   "summary": "The Atlantic Council argues that Putin used a video link with G20 leaders to justify the invasion of Ukraine and did not engage in genuine negotiations.",
+   "why": "The account bears on interpretations of Russia’s position toward negotiations over Ukraine.",
+   "tags": [
+    "G20",
+    "Ukraine",
+    "negotiations"
+   ],
+   "ai": true
+  },
+  {
+   "id": "1dc90b4436",
+   "section": "geo",
+   "source": "Foreign Policy",
+   "weight": 0.6,
+   "title": "Xi Brings His Game Face to G-20 Summit",
+   "url": "https://foreignpolicy.com/2026/12/15/xi-trump-g20-summit-meeting-us-china-trade/",
+   "snippet": "The Chinese leader’s fourth meeting with Trump this year could send a signal back in Beijing.",
+   "published": "2026-12-15T21:23:08.000Z",
+   "also": [],
+   "score": 1.55,
+   "image": "/img/news/1dc90b4436.webp",
+   "t": "2026-12-15",
+   "summary": "Foreign Policy says Xi’s fourth meeting with Trump this year at the G-20 could send a signal back to Beijing.",
+   "why": "The meeting may carry diplomatic significance for observers in Beijing.",
+   "tags": [
+    "G-20",
+    "China",
+    "meeting"
+   ],
+   "ai": true
+  },
+  {
+   "id": "ede568f60a",
+   "section": "geo",
+   "source": "Foreign Policy",
+   "weight": 0.6,
+   "title": "The Pipeline Threatening Bosnia",
+   "url": "https://foreignpolicy.com/2026/12/15/bosnia-pipeline-dodik-putin-trump-property/",
+   "snippet": "Once intended to curb Russian influence, the Southern Interconnection is now, with Trump’s help, sowing further division in the Balkans.",
+   "published": "2026-12-15T18:08:05.000Z",
+   "also": [],
+   "score": 1.49,
+   "image": "/img/news/ede568f60a.webp",
+   "t": "2026-12-15",
+   "summary": "Foreign Policy says the Southern Interconnection, once intended to curb Russian influence, is now sowing further division in the Balkans, with Trump’s help.",
+   "why": "The pipeline story links energy infrastructure with influence and divisions in the Balkans.",
+   "tags": [
+    "Southern Interconnection",
+    "Balkans",
+    "pipeline"
+   ],
+   "ai": true
+  },
+  {
+   "id": "a154149fff",
+   "section": "geo",
+   "source": "BBC World",
+   "weight": 0.6,
+   "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+   "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&amp;at_campaign=rss",
+   "snippet": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
+   "published": "2026-12-15T17:42:03.000Z",
+   "also": [],
+   "score": 1.48,
+   "image": "/img/news/a154149fff.webp",
+   "t": "2026-12-15",
+   "summary": "The BBC reports that around 1,000 prisoners were exchanged in a Ukraine-Russia swap, with more expected in coming days.",
+   "why": "The exchange provides a measure of ongoing cross-border negotiations and arrangements.",
+   "tags": [
+    "prisoner swap",
+    "Ukraine",
+    "Russia"
+   ],
+   "ai": true
+  },
+  {
+   "id": "9d238c6b2a",
    "section": "geo",
    "source": "Al Jazeera",
    "weight": 0.5,
-   "title": "North Korea sets nuclear programme goals, defying calls to denuclearise",
-   "url": "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise?traffic_source=rss",
-   "snippet": "State media says Pyongyang plans nuclear build-up revisions after Kim's base visit amid US-South Korea talks.",
-   "published": "2026-12-15T01:00:39.000Z",
+   "title": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
+   "url": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss",
+   "snippet": "Kazakhstan, Uzbekistan and Turkiye have joined a US-backed corridor that bypasses Russia and Iran.",
+   "published": "2026-12-15T22:40:47.000Z",
+   "also": [],
+   "score": 1.48,
+   "image": "/img/news/9d238c6b2a.webp",
+   "t": "2026-12-15",
+   "summary": "Al Jazeera reports that Kazakhstan, Uzbekistan, and Turkiye joined a US-backed Asia-Europe trade corridor that bypasses Russia and Iran.",
+   "why": "The corridor’s route and participating countries are strategically relevant to regional connectivity.",
+   "tags": [
+    "TRIPP",
+    "trade corridor",
+    "Central Asia"
+   ],
+   "ai": true
+  },
+  {
+   "id": "34c21c28e4",
+   "section": "geo",
+   "source": "Foreign Policy",
+   "weight": 0.6,
+   "title": "Where Does Myanmar Stand With ASEAN?",
+   "url": "https://foreignpolicy.com/2026/12/15/myanmar-asean-engagement-singapore-malaysia-icj-ruling/",
+   "snippet": "Singapore, the bloc’s 2027 chair, remains a holdout on deeper engagement with the military regime.",
+   "published": "2026-12-15T16:51:07.000Z",
    "also": [],
    "score": 1.46,
-   "image": "/img/news/ea7f5e86ec.webp",
+   "image": "/img/news/34c21c28e4.webp",
    "t": "2026-12-15",
-   "summary": "North Korean state media says Pyongyang plans revisions to its nuclear build-up after Kim’s base visit, amid US-South Korea talks.",
-   "why": "The announcement is relevant to nuclear policy and regional security discussions.",
+   "summary": "Foreign Policy says Singapore, ASEAN’s 2027 chair, remains a holdout on deeper engagement with Myanmar’s military regime.",
+   "why": "Singapore’s position may shape ASEAN’s approach to engagement with Myanmar.",
    "tags": [
-    "North Korea",
-    "nuclear programme",
-    "US-South Korea"
+    "ASEAN",
+    "Singapore",
+    "Myanmar"
    ],
    "ai": true
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-142119",
+   "vendor": "ONLYOFFICE",
+   "product": "Workspace",
+   "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+   "added": "2026-12-15",
+   "due": "2026-12-18",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 9.8,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119"
+  },
+  {
+   "cve": "CVE-2026-123903",
+   "vendor": "Broadcom",
+   "product": "VMware vCenter Server",
+   "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+   "added": "2026-12-15",
+   "due": "2026-12-18",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 9.8,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
+  },
   {
    "cve": "CVE-2026-140097",
    "vendor": "Vite",
@@ -724,74 +713,50 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "cvss": 8.5,
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435"
-  },
-  {
-   "cve": "CVE-2026-131530",
-   "vendor": "Cisco",
-   "product": "Secure Email Gateway",
-   "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
-   "added": "2026-12-09",
-   "due": "2026-12-12",
-   "ransomware": false,
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "cvss": 6.5,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530"
-  },
-  {
-   "cve": "CVE-2026-145693",
-   "vendor": "Microsoft",
-   "product": "Exchange Server",
-   "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
-   "added": "2026-12-07",
-   "due": "2026-12-10",
-   "ransomware": false,
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "cvss": 9.3,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
   }
  ],
  "run_today": [
-  "Review email authentication and phishing controls for messages exploiting the Microsoft 365 SoftSeal flaw.",
-  "Check plugin feeds and site behavior for unexpected JavaScript on WordPress sites using Popup Maker.",
-  "Verify trusted software updater integrity and review systems for credential-stealer activity."
+  "Inventory Polarion versions and review the advisory for affected deployments and fixes.",
+  "Check COMOS installations for the PDFium component and track applicable fixes.",
+  "Review CISA’s Known Exploited Vulnerabilities Catalog for products in your environment."
  ],
  "learn": [
   {
    "domain": "cyber",
-   "term": "SoftSeal",
-   "explainer": "SoftSeal is the name given to a flaw in Microsoft 365 that attackers exploited to send phishing emails impersonating brands while passing email authentication checks.",
-   "from_id": "866887b8bf",
-   "from": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-   "fromSource": "BleepingComputer"
+   "term": "heap-based buffer overflow",
+   "explainer": "A heap-based buffer overflow occurs when software writes more data to a heap memory area than it can hold. The COMOS snippet identifies multiple such vulnerabilities in the third-party PDFium component.",
+   "from_id": "9dae1759e8",
+   "from": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
+   "fromSource": "CISA Advisories"
   },
   {
    "domain": "warfare",
-   "term": "Air Force Long Range Weapon",
-   "explainer": "The Air Force Long Range Weapon is a USAF air-to-air missile program. The report says the USAF is accelerating the program and aiming for an aggressive delivery schedule.",
-   "from_id": "a96d83860a",
-   "from": "https://www.twz.com/air/usaf-accelerating-1000-mile-range-air-to-air-missile-program",
-   "fromSource": "The War Zone"
+   "term": "first island chain",
+   "explainer": "The first island chain is a geographic term used here for an area where military planners consider moving, sustaining, and reinforcing forces. The article raises whether those tasks have been tested.",
+   "from_id": "7f45c46cd7",
+   "from": "https://warontherocks.com/stretched-thin-iran-readiness-and-the-first-island-chain/",
+   "fromSource": "War on the Rocks"
   },
   {
    "domain": "geo",
-   "term": "ceasefire",
-   "explainer": "A ceasefire is an agreed or announced pause in fighting. The report says the proposed Christmas and New Year ceasefires would provide respite if they are observed.",
-   "from_id": "ea38faa457",
-   "from": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&amp;at_campaign=rss",
-   "fromSource": "BBC World"
+   "term": "M-Code GNSS",
+   "explainer": "M-Code is a type of GNSS signal or capability named in the story about a certified receiver module. GNSS means Global Navigation Satellite System; the snippet says certification enables expanded integration and testing.",
+   "from_id": "787df6792f",
+   "from": "https://insidegnss.com/bae-systems-m-code-gnss-module-achieves-security-certification/",
+   "fromSource": "Inside GNSS"
   }
  ],
  "analysis": {
-  "headline": "Disruption, verification and contested signals",
+  "headline": "Security, navigation and diplomacy in focus",
   "paragraphs": [
-   "The cyber stories span law-enforcement action against Akira, phishing that passed Microsoft 365 authentication checks, and extortion targeting healthcare. Together, they show different pressure points: infrastructure, trust in email controls, and the protection of sensitive patient data. The Akira operation also demonstrates that disrupting servers and domains does not itself describe what happens to affected organizations.",
-   "The Ukraine stories put diplomatic statements and battlefield conditions alongside one another. Russia confirmed proposed ceasefires, while the war dominated G20 discussions and Putin disputed the characterization of the conflict. If observed, the ceasefires would provide six days of respite; the reports do not establish whether they will hold. Analysts should distinguish stated positions from developments on the ground.",
-   "For defenders and analysts, the common thread is the need to test what claims and controls actually establish. An email passing authentication checks may still be deceptive; a declared ceasefire is conditional on being observed. The stories suggest monitoring technical signals and official statements separately, while watching for evidence that clarifies whether announced disruptions or pauses change conditions."
+   "Today’s top stories span a Russia-Ukraine prisoner exchange, security certification for a BAE Systems M-Code GNSS module, and Siemens Polarion vulnerabilities. They concern different domains, but each turns on how systems, agreements, or capabilities are verified and put into practice.",
+   "For defenders, the Polarion advisory is a prompt to identify affected versions and consult vendor guidance; its supplied description is incomplete. The GNSS certification story points to a step toward expanded integration and testing, not a claim that every receiver is deployed or operational.",
+   "The exchange’s first part took place in Belarus after talks in Abu Dhabi, connecting negotiation and implementation across locations. Analysts may watch for further exchange details, additional GNSS integration and testing, and complete vulnerability guidance. The snippets alone do not establish broader outcomes."
   ],
   "takeaways": [
-   "Test email defenses beyond authentication checks.",
-   "Treat disruption and recovery as separate questions.",
-   "Distinguish announced ceasefires from observed conditions."
+   "Verify Polarion versions and use the full advisory for remediation details.",
+   "Certification enables expanded M-Code integration and testing.",
+   "The prisoner exchange links talks in Abu Dhabi with action in Belarus."
   ]
  },
  "health": [
@@ -799,7 +764,7 @@
    "name": "CISA Advisories",
    "section": "cyber",
    "ok": true,
-   "n": 1
+   "n": 21
   },
   {
    "name": "Krebs on Security",
@@ -811,13 +776,13 @@
    "name": "BleepingComputer",
    "section": "cyber",
    "ok": true,
-   "n": 11
+   "n": 15
   },
   {
    "name": "The Hacker News",
    "section": "cyber",
    "ok": true,
-   "n": 11
+   "n": 14
   },
   {
    "name": "The Record",
@@ -841,13 +806,13 @@
    "name": "Dark Reading",
    "section": "cyber",
    "ok": true,
-   "n": 3
+   "n": 7
   },
   {
    "name": "Unit 42",
    "section": "cyber",
    "ok": true,
-   "n": 1
+   "n": 2
   },
   {
    "name": "Google Threat Intelligence",
@@ -859,49 +824,49 @@
    "name": "Microsoft Security",
    "section": "cyber",
    "ok": true,
-   "n": 1
+   "n": 2
   },
   {
    "name": "Schneier on Security",
    "section": "cyber",
    "ok": true,
-   "n": 2
+   "n": 3
   },
   {
    "name": "War on the Rocks",
    "section": "warfare",
    "ok": true,
-   "n": 3
+   "n": 4
   },
   {
    "name": "The War Zone",
    "section": "warfare",
    "ok": true,
-   "n": 5
+   "n": 9
   },
   {
    "name": "Breaking Defense",
    "section": "warfare",
    "ok": true,
-   "n": 4
+   "n": 9
   },
   {
    "name": "Defense One",
    "section": "warfare",
    "ok": true,
-   "n": 2
+   "n": 3
   },
   {
    "name": "Defense News",
    "section": "warfare",
    "ok": true,
-   "n": 5
+   "n": 6
   },
   {
    "name": "Naval News",
    "section": "warfare",
    "ok": true,
-   "n": 0
+   "n": 4
   },
   {
    "name": "Bellingcat",
@@ -931,19 +896,19 @@
    "name": "Inside GNSS",
    "section": "geo",
    "ok": true,
-   "n": 1
+   "n": 2
   },
   {
    "name": "Atlantic Council",
    "section": "geo",
    "ok": true,
-   "n": 1
+   "n": 5
   },
   {
    "name": "Foreign Policy",
    "section": "geo",
    "ok": true,
-   "n": 2
+   "n": 5
   },
   {
    "name": "SpaceNews",
@@ -955,37 +920,37 @@
    "name": "RAND",
    "section": "geo",
    "ok": true,
-   "n": 0
+   "n": 1
   },
   {
    "name": "The Diplomat",
    "section": "geo",
    "ok": true,
-   "n": 4
+   "n": 7
   },
   {
    "name": "SatNews",
    "section": "geo",
    "ok": true,
-   "n": 5
+   "n": 8
   },
   {
    "name": "BBC World",
    "section": "geo",
    "ok": true,
-   "n": 8
+   "n": 2
   },
   {
    "name": "Al Jazeera",
    "section": "geo",
    "ok": true,
-   "n": 10
+   "n": 9
   },
   {
    "name": "DW",
    "section": "geo",
    "ok": true,
-   "n": 9
+   "n": 6
   }
  ]
 }
