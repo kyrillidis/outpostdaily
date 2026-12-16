@@ -1,18 +1,23 @@
 {
- "updated": "2026-12-16T03:09:04.937Z",
+ "updated": "2026-12-16T14:14:06.050Z",
  "health": [
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "n": 4
+  },
   {
    "name": "X cyber",
    "ok": false,
    "error": "HTTP 402"
   },
   {
-   "name": "BleepingComputer",
+   "name": "The Record",
    "ok": true,
-   "n": 0
+   "n": 1
   },
   {
-   "name": "The Record",
+   "name": "Krebs on Security",
    "ok": true,
    "n": 0
   },
@@ -22,19 +27,19 @@
    "n": 0
   },
   {
-   "name": "The Hacker News",
-   "ok": true,
-   "n": 0
-  },
-  {
    "name": "MarketWatch",
    "ok": true,
-   "n": 9
+   "n": 10
   },
   {
-   "name": "Krebs on Security",
+   "name": "The Hacker News",
    "ok": true,
-   "n": 1
+   "n": 4
+  },
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "n": 5
   },
   {
    "name": "The DFIR Report",
@@ -42,22 +47,32 @@
    "n": 0
   },
   {
-   "name": "Al Jazeera",
+   "name": "BBC World",
    "ok": true,
-   "n": 10
+   "n": 1
   },
   {
-   "name": "BBC World",
+   "name": "SecurityWeek",
+   "ok": true,
+   "n": 8
+  },
+  {
+   "name": "Hackread",
    "ok": true,
    "n": 2
   },
   {
-   "name": "SOCRadar blog",
+   "name": "DarkForums",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "name": "Dark Reading",
    "ok": true,
    "n": 0
   },
   {
-   "name": "Hackread",
+   "name": "Daily Dark Web",
    "ok": true,
    "n": 0
   },
@@ -67,24 +82,9 @@
    "n": 1
   },
   {
-   "name": "Daily Dark Web",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "SecurityWeek",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "Dark Reading",
+   "name": "SOCRadar blog",
    "ok": true,
    "n": 2
-  },
-  {
-   "name": "DarkForums",
-   "ok": true,
-   "n": 7
   },
   {
    "name": "BreachForums",
@@ -118,6 +118,391 @@
   }
  ],
  "items": [
+  {
+   "id": "n1f3a8ef67e",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "‘We want to avoid costly mistakes’: My son will receive a $300,000 settlement. How does he protect it from the IRS?",
+   "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+   "published": "2026-12-16T14:00:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n0fc851aed1",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Plunging gas prices give shoppers a boost. Retail sales rose sharply and pointed to a strong economy.",
+   "url": "https://www.marketwatch.com/story/plunging-gas-prices-give-shoppers-a-boost-retail-sales-rose-sharply-in-november-ac52c185?mod=mw_rss_topstories",
+   "published": "2026-12-16T13:46:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n5b013436b7",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Principal Financial and Allstate say its outages were no big deal. The stock market says otherwise.",
+   "url": "https://www.marketwatch.com/story/principal-financial-and-allstate-say-its-outages-were-no-big-deal-the-stock-market-says-otherwise-0bbbc9b4?mod=mw_rss_topstories",
+   "published": "2026-12-16T13:45:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n358afb00df",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Record",
+   "title": "Scottish health board warned twice before hackers stole two decades of patient data",
+   "url": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
+   "published": "2026-12-16T13:30:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n6bf13a7b91",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+   "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-16T13:16:43.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n0329ed7aa1",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "What’s behind killings of state-linked Muslim leaders near Iran’s borders?",
+   "url": "https://www.aljazeera.com/news/2026/12/16/whats-behind-killings-of-state-linked-muslim-leaders-near-irans-borders?traffic_source=rss",
+   "published": "2026-12-16T13:09:47.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n49379f800c",
+   "kind": "news",
+   "group": "cyber",
+   "source": "SecurityWeek",
+   "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
+   "url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
+   "published": "2026-12-16T13:05:45.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n6442ecdbd8",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
+   "url": "https://www.marketwatch.com/story/microsoft-apple-and-alphabet-need-new-dividend-playbooks-for-the-ai-age-analyst-says-932ab67c?mod=mw_rss_topstories",
+   "published": "2026-12-16T13:04:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n622fc8ddfb",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Hackread",
+   "title": "Top UK Brands The Range, Gumtree, Travelodge and Sainsbury’s Disclose Breaches",
+   "url": "https://hackread.com/uk-brands-range-travelodge-gumtree-sainsburys-breaches/",
+   "published": "2026-12-16T13:01:25.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n795c2344da",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+   "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+   "published": "2026-12-16T13:01:09.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n9903268652",
+   "kind": "news",
+   "group": "cyber",
+   "source": "SecurityWeek",
+   "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+   "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
+   "published": "2026-12-16T13:00:23.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n10d3d7a075",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here’s the possible danger to markets.",
+   "url": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories",
+   "published": "2026-12-16T13:00:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nd0b6930b62",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+   "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+   "published": "2026-12-16T12:54:08.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n21c13ef9df",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Modi accused of ‘clear conflict of interest’ over diaspora rally funding",
+   "url": "https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest?traffic_source=rss",
+   "published": "2026-12-16T12:49:57.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n96a719ba40",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "SOCRadar blog",
+   "title": "Oktos: An Agentic C2 Framework for Post-Exploitation",
+   "url": "https://socradar.io/blog/oktos-agentic-c2-framework/",
+   "published": "2026-12-16T12:36:48.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n91ceb669fa",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Iran says it has begun to break the US naval blockade: What are its options?",
+   "url": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss",
+   "published": "2026-12-16T12:36:18.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nb0f6fcaccd",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Hackread",
+   "title": "Vendict Closes 2026 With Gartner and IDC MarketScape Recognition and Expanded AI for Third-Party Risk",
+   "url": "https://hackread.com/vendict-closes-2026-with-gartner-and-idc-marketscape-recognition-and-expanded-ai-for-third-party-risk/",
+   "published": "2026-12-16T12:35:06.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n24a5919027",
+   "kind": "news",
+   "group": "cyber",
+   "source": "SecurityWeek",
+   "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+   "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
+   "published": "2026-12-16T12:30:20.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n730bbfaa6d",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "The ‘godfather’ of technical analysis expected a stock-market correction. What he sees now is worse.",
+   "url": "https://www.marketwatch.com/story/the-godfather-of-technical-analysis-expected-a-stock-market-correction-what-he-sees-now-is-worse-acbc285c?mod=mw_rss_topstories",
+   "published": "2026-12-16T12:10:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n30e83aad99",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Inside the artificial-intelligence money loop: 97% of chip-makers’ revenue is tied to circular deals, new calculations show",
+   "url": "https://www.marketwatch.com/story/inside-the-artificial-intelligence-money-loop-97-of-chip-makers-revenue-is-tied-to-circular-deals-new-calculations-show-ec03e4b3?mod=mw_rss_topstories",
+   "published": "2026-12-16T12:05:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n0c4016648d",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "Rebuild the planet",
+   "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
+   "published": "2026-12-16T11:46:04.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n022f09b65b",
+   "kind": "news",
+   "group": "cyber",
+   "source": "SecurityWeek",
+   "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+   "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+   "published": "2026-12-16T11:31:30.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nbcce8936e7",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+   "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+   "published": "2026-12-16T11:24:34.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ndfdd22e584",
+   "kind": "news",
+   "group": "cyber",
+   "source": "SecurityWeek",
+   "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+   "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+   "published": "2026-12-16T11:18:31.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n55f7efff60",
+   "kind": "news",
+   "group": "cyber",
+   "source": "SecurityWeek",
+   "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
+   "url": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
+   "published": "2026-12-16T11:08:31.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ncaa8577573",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "Microsoft fixes Windows Hello issues caused by December updates",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+   "published": "2026-12-16T10:54:04.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nabb6aaa552",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "SOCRadar blog",
+   "title": "Oracle24Shell (CVE-2026-127507): What You Need to Know",
+   "url": "https://socradar.io/blog/oracle24shell-cve-2026-127507/",
+   "published": "2026-12-16T10:46:26.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n33b1db4364",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+   "published": "2026-12-16T10:24:02.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n11857f534e",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Security Affairs",
+   "title": "After Athene and Principal, MetLife Joins the List of Insurers Hit by Cyber Attacks",
+   "url": "https://securityaffairs.com/205689/data-breach/after-athene-and-principal-metlife-joins-the-list-of-insurers-hit-by-cyber-attacks.html",
+   "published": "2026-12-16T09:56:01.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n18a3c28a90",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
+   "url": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
+   "published": "2026-12-16T09:48:44.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n5bf8e756fb",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Why have sanctions failed to make Iran and Russia back down?",
+   "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/16/why-have-sanctions-failed-to-make-iran-and-russia-back-down?traffic_source=rss",
+   "published": "2026-12-16T09:43:27.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "na8fd15d0d4",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+   "published": "2026-12-16T09:34:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n5f79b12195",
+   "kind": "news",
+   "group": "cyber",
+   "source": "SecurityWeek",
+   "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+   "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
+   "published": "2026-12-16T09:30:43.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "ncebddd228a",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+   "published": "2026-12-16T08:29:14.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nf48f74f09b",
+   "kind": "news",
+   "group": "cyber",
+   "source": "SecurityWeek",
+   "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+   "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
+   "published": "2026-12-16T08:18:44.000Z",
+   "severity": "normal",
+   "verified": true
+  },
   {
    "id": "n8d286c5d2a",
    "kind": "news",
@@ -842,138 +1227,6 @@
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss",
    "published": "2026-12-13T16:55:58.000Z",
    "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "fcbed596190",
-   "kind": "forum",
-   "group": "darkweb",
-   "source": "DarkForums",
-   "title": "Access to DarkForums Private Archive Telegram Channel",
-   "url": "https://darkforums.team/Thread-News-DarkForums-Archive-Telegram-Channel",
-   "published": "2026-12-13T06:56:35.104Z",
-   "severity": "normal",
-   "verified": false
-  },
-  {
-   "id": "fa678a403e4",
-   "kind": "forum",
-   "group": "darkweb",
-   "source": "DarkForums",
-   "title": "GTA 5 SOURCE CODE",
-   "url": "https://darkforums.team/Thread-Source-Code-GTA-5-SOURCE-CODE",
-   "published": "2026-12-13T06:56:35.104Z",
-   "severity": "normal",
-   "verified": false
-  },
-  {
-   "id": "f19f091a40e",
-   "kind": "forum",
-   "group": "darkweb",
-   "source": "DarkForums",
-   "title": "Discord CEO Dox Leak",
-   "url": "https://darkforums.team/Thread-Discord-CEO-Dox-Leak",
-   "published": "2026-12-13T06:56:35.104Z",
-   "severity": "high",
-   "verified": false
-  },
-  {
-   "id": "f72e0664177",
-   "kind": "forum",
-   "group": "darkweb",
-   "source": "DarkForums",
-   "title": "вњ…пёЏ SimpleSwap API Exploit...",
-   "url": "https://darkforums.team/Thread-%E2%9C%85%EF%B8%8F-SimpleSwap-API-Exploit-%E2%AD%90-I-made-12-000-in-a-2-days--90974",
-   "published": "2026-12-13T06:56:35.104Z",
-   "severity": "normal",
-   "verified": false
-  },
-  {
-   "id": "f21c3d90f7e",
-   "kind": "forum",
-   "group": "darkweb",
-   "source": "DarkForums",
-   "title": "golfcanada.ca data breach",
-   "url": "https://darkforums.team/Thread-golfcanada-ca-data-breach",
-   "published": "2026-12-13T06:56:35.104Z",
-   "severity": "high",
-   "verified": false
-  },
-  {
-   "id": "n28046050d6",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "US Senator displays bomb casing decorated for Christmas",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_us-senator-displays-bomb-casing-for-christmas-131226?traffic_source=rss",
-   "published": "2026-12-13T06:34:03.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n66826358e6",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "What the Houthis really want",
-   "url": "https://www.aljazeera.com/opinions/2026/12/13/what-the-houthis-really-want?traffic_source=rss",
-   "published": "2026-12-13T06:28:21.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n9dacc191d4",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Hezbollah supporters protest in Lebanon for 12th straight day",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/hezbollah-supporters-protest-in-lebanon-for-12th-straight-day?traffic_source=rss",
-   "published": "2026-12-13T06:25:30.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nb757b2a88f",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Israel’s new government seals the exclusion of Palestinian citizens",
-   "url": "https://www.aljazeera.com/opinions/2026/12/13/israels-new-government-seals-the-exclusion-of-palestinian-citizens?traffic_source=rss",
-   "published": "2026-12-13T06:24:40.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n56a924eb7a",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-   "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-   "published": "2026-12-13T06:14:43.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n5a7263c0ba",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Huckabee: Palestinians cause more violence than Israelis in the West Bank",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/huckabee-says-palestinians-cause-more-violence-than-israelis-in-the-occupie?traffic_source=rss",
-   "published": "2026-12-13T06:06:10.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nf0dee5f1a9",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Haiti evacuates thousands from city near capital as forces battle gangs",
-   "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss",
-   "published": "2026-12-13T04:18:59.000Z",
-   "severity": "normal",
    "verified": true
   }
  ]
