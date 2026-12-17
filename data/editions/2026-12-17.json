@@ -1,0 +1,948 @@
+{
+ "date": "2026-12-17",
+ "edition": 276,
+ "compiled": "2026-12-17T01:29:42.454Z",
+ "model": "gpt-6-luna",
+ "items": [
+  {
+   "id": "d48dfdfb3e",
+   "section": "cyber",
+   "source": "BleepingComputer",
+   "weight": 0.6,
+   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+   "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+   "snippet": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+   "published": "2026-12-16T18:15:05.000Z",
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html"
+    }
+   ],
+   "score": 1.8,
+   "image": "/img/news/d48dfdfb3e.webp",
+   "t": "2026-12-16",
+   "summary": "The report says a critical pre-authentication Oracle Database flaw in the default configuration could let attackers run commands with system privileges.",
+   "why": "Check Oracle Database exposure and prioritize review of the default configuration.",
+   "tags": [
+    "Oracle Database",
+    "RCE"
+   ],
+   "ai": true
+  },
+  {
+   "id": "bded8154ec",
+   "section": "cyber",
+   "source": "BleepingComputer",
+   "weight": 0.6,
+   "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+   "snippet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
+   "published": "2026-12-16T15:28:51.000Z",
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/"
+    }
+   ],
+   "score": 1.74,
+   "image": "/img/news/bded8154ec.webp",
+   "t": "2026-12-16",
+   "summary": "CISA warns that attackers are exploiting critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute commands.",
+   "why": "Check for affected systems and assess exposure to the reported exploited vulnerabilities.",
+   "tags": [
+    "vCenter Server",
+    "ONLYOFFICE"
+   ],
+   "ai": true
+  },
+  {
+   "id": "3ac01d71b0",
+   "section": "cyber",
+   "source": "Unit 42",
+   "weight": 0.7,
+   "title": "The Future of OAuth Threats",
+   "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+   "snippet": "Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent. The post The Future of OAuth Threats appeared first on Unit 42 .",
+   "published": "2026-12-16T23:00:45.000Z",
+   "also": [],
+   "score": 1.65,
+   "image": "/img/news/3ac01d71b0.webp",
+   "t": "2026-12-17",
+   "summary": "Unit 42 says static OAuth tokens can leave AI agents vulnerable to prompt injection hijacks, and recommends verifying execution intent.",
+   "why": "Review token use and verify that agent actions match the intended workflow.",
+   "tags": [
+    "OAuth",
+    "AI agents"
+   ],
+   "ai": true
+  },
+  {
+   "id": "5699739de2",
+   "section": "cyber",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+   "snippet": "<p>CISA has added 22 new vulnerabilities to its <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p> <ul> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-2022-0342\" target=\"_blank\"><u>CVE-2022-034",
+   "published": "2026-12-16T12:00:00.000Z",
+   "also": [],
+   "score": 1.62,
+   "t": "2026-12-17",
+   "summary": "CISA says it added 22 vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of active exploitation.",
+   "why": "Check the KEV Catalog and prioritize applicable vulnerabilities for remediation.",
+   "tags": [
+    "CISA",
+    "KEV"
+   ],
+   "ai": true
+  },
+  {
+   "id": "fe64bcefc2",
+   "section": "cyber",
+   "source": "BleepingComputer",
+   "weight": 0.6,
+   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+   "snippet": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+   "published": "2026-12-16T22:32:21.000Z",
+   "also": [],
+   "score": 1.54,
+   "image": "/img/news/fe64bcefc2.webp",
+   "t": "2026-12-17",
+   "summary": "OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data.",
+   "why": "Review third-party components and assess whether customer data could be exposed.",
+   "tags": [
+    "data breach",
+    "third-party component"
+   ],
+   "ai": true
+  },
+  {
+   "id": "0e570f4b2e",
+   "section": "cyber",
+   "source": "BleepingComputer",
+   "weight": 0.6,
+   "title": "Hostelworld data breach exposes guest bookings, contact details",
+   "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+   "snippet": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+   "published": "2026-12-16T21:37:40.000Z",
+   "also": [],
+   "score": 1.52,
+   "image": "/img/news/0e570f4b2e.webp",
+   "t": "2026-12-17",
+   "summary": "Hostelworld is notifying customers after attackers exploited a vulnerability in its IT systems to access guest booking information.",
+   "why": "Check booking-system vulnerabilities and the exposure of guest information.",
+   "tags": [
+    "data breach",
+    "booking information"
+   ],
+   "ai": true
+  },
+  {
+   "id": "404e8f36ce",
+   "section": "cyber",
+   "source": "The Record",
+   "weight": 0.6,
+   "title": "Warner plans AI focus as Senate Intel Committee chair",
+   "url": "https://therecord.media/warner-senate-intelligence-ai",
+   "snippet": "The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. national security posture towards adversaries like Iran and Russia.",
+   "published": "2026-12-16T21:00:00.000Z",
+   "also": [],
+   "score": 1.51,
+   "image": "/img/news/404e8f36ce.webp",
+   "t": "2026-12-17",
+   "summary": "The incoming Senate Intelligence Committee chair is eyeing an agenda centered on AI, the spy community, and U.S. national security posture toward Iran and Russia.",
+   "why": "The agenda links AI and intelligence priorities with national security posture.",
+   "tags": [
+    "AI",
+    "intelligence"
+   ],
+   "ai": true
+  },
+  {
+   "id": "15568c30b1",
+   "section": "cyber",
+   "source": "BleepingComputer",
+   "weight": 0.6,
+   "title": "Resy dining reservation service taken offline after security incident",
+   "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+   "snippet": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+   "published": "2026-12-16T20:46:03.000Z",
+   "also": [],
+   "score": 1.5,
+   "image": "/img/news/15568c30b1.webp",
+   "t": "2026-12-17",
+   "summary": "Resy says it is investigating suspicious activity that took its restaurant booking service offline for more than seven hours.",
+   "why": "Review service availability and investigate suspicious activity affecting booking systems.",
+   "tags": [
+    "suspicious activity",
+    "service outage"
+   ],
+   "ai": true
+  },
+  {
+   "id": "05223b703a",
+   "section": "cyber",
+   "source": "BleepingComputer",
+   "weight": 0.6,
+   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+   "snippet": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+   "published": "2026-12-16T20:42:34.000Z",
+   "also": [],
+   "score": 1.5,
+   "image": "/img/news/05223b703a.webp",
+   "t": "2026-12-17",
+   "summary": "Hackers are exploiting a FortiWeb authentication bypass to create rogue administrator accounts, steal device configurations, and access internal applications.",
+   "why": "Check FortiWeb devices for rogue administrator accounts and unauthorized access.",
+   "tags": [
+    "FortiWeb",
+    "authentication bypass"
+   ],
+   "ai": true
+  },
+  {
+   "id": "ab60c85c03",
+   "section": "cyber",
+   "source": "The Record",
+   "weight": 0.6,
+   "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+   "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+   "snippet": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug.",
+   "published": "2026-12-16T20:52:00.000Z",
+   "also": [],
+   "score": 1.5,
+   "image": "/img/news/ab60c85c03.webp",
+   "t": "2026-12-17",
+   "summary": "Researchers say hacking groups have deployed ransomware within a minute of initial intrusion by exploiting the NemesIIS bug.",
+   "why": "Review exposed systems for the NemesIIS bug and prepare to detect rapid intrusion activity.",
+   "tags": [
+    "NemesIIS",
+    "ransomware"
+   ],
+   "ai": true
+  },
+  {
+   "id": "6f1febe3a5",
+   "section": "warfare",
+   "source": "The War Zone",
+   "weight": 0.6,
+   "title": "Reach Of Army MV-75 Cheyenne II Tiltrotors Could Be Boosted With Portable Oxygen Generators",
+   "url": "https://www.twz.com/air/reach-of-army-mv-75-cheyenne-ii-tiltrotors-could-be-boosted-with-portable-oxygen-generators",
+   "snippet": "Supplemental oxygen would allow the unpressurized MV-75 crews to fly higher, offering major benefits for long-distance transits. The post Reach Of Army MV-75 Cheyenne II Tiltrotors Could Be Boosted With Portable Oxygen Generators appeared first on TWZ .",
+   "published": "2026-12-17T00:36:33.000Z",
+   "also": [],
+   "score": 1.58,
+   "image": "/img/news/6f1febe3a5.webp",
+   "t": "2026-12-17",
+   "summary": "Supplemental oxygen could let unpressurized MV-75 crews fly higher, with potential benefits for long-distance transits.",
+   "why": "Portable oxygen could affect the tiltrotor's altitude and long-distance transit capability.",
+   "tags": [
+    "MV-75",
+    "oxygen"
+   ],
+   "ai": true
+  },
+  {
+   "id": "83988a85bd",
+   "section": "warfare",
+   "source": "The War Zone",
+   "weight": 0.6,
+   "title": "Air Force Gives Sobering Details On Sentinel ICBM Program’s Dramatically Ballooning Cost",
+   "url": "https://www.twz.com/nuclear/air-force-gives-sobering-details-on-sentinel-icbm-programs-dramatically-ballooning-cost",
+   "snippet": "The need for new silos and other factors continue to drive uncertainty about Sentinel's price tag even after more than two years of deep review. The post Air Force Gives Sobering Details On Sentinel ICBM Program’s Dramatically Ballooning Cost appeared first on TWZ .",
+   "published": "2026-12-16T21:01:52.000Z",
+   "also": [],
+   "score": 1.51,
+   "image": "/img/news/83988a85bd.webp",
+   "t": "2026-12-17",
+   "summary": "The Air Force says new silos and other factors continue to drive uncertainty about the Sentinel program's price tag after more than two years of review.",
+   "why": "Silo requirements and cost uncertainty are relevant to assessing the program's scope.",
+   "tags": [
+    "Sentinel",
+    "silos"
+   ],
+   "ai": true
+  },
+  {
+   "id": "c39de83a98",
+   "section": "warfare",
+   "source": "Bellingcat",
+   "weight": 0.7,
+   "title": "Ukrainian ‘Intelligence Operatives’ Pictured on DRC Frontline in Photo Shared by Former Spy Chief",
+   "url": "https://www.bellingcat.com/news/2026/12/16/ukrainian-intelligence-operatives-pictured-on-drc-frontline-in-photo-shared-by-former-spy-chief/",
+   "snippet": "This article is the result of a collaboration with Jeune Afrique. You can find their corresponding piece here. Livio Spani, Nicole Kies, Mathis Noizet and Riccardo Giannardi from Bellingcat’s volunteer community contributed to this report. In September, Kyrylo Budanov, the head of the Office of the President of Ukraine",
+   "published": "2026-12-16T15:53:20.000Z",
+   "also": [],
+   "score": 1.5,
+   "image": "/img/news/c39de83a98.webp",
+   "t": "2026-12-16",
+   "summary": "Bellingcat describes a collaborative report about people pictured on the DRC frontline; the supplied snippet gives no further findings.",
+   "why": "The report’s imagery and geolocation context may be relevant to understanding the frontline.",
+   "tags": [
+    "DRC",
+    "frontline"
+   ],
+   "ai": true
+  },
+  {
+   "id": "7ebb7d1afb",
+   "section": "warfare",
+   "source": "Defense News",
+   "weight": 0.5,
+   "title": "Senators prepared to work through weekend as NDAA remains unresolved",
+   "url": "https://www.defensenews.com/pentagon/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved/",
+   "snippet": "Passage of the annual defense budget bill hinges on language that limits funding for the Iran war, Hill staffers said.",
+   "published": "2026-12-17T01:20:54.000Z",
+   "also": [],
+   "score": 1.5,
+   "image": "/img/news/7ebb7d1afb.webp",
+   "t": "2026-12-17",
+   "summary": "Passage of the annual defense budget bill hinges on language limiting funding for the Iran war, Hill staffers said.",
+   "why": "The funding language may shape the defense budget bill.",
+   "tags": [
+    "defense budget",
+    "Iran war"
+   ],
+   "ai": true
+  },
+  {
+   "id": "bf5aa706f6",
+   "section": "warfare",
+   "source": "The War Zone",
+   "weight": 0.6,
+   "title": "Oil Tankers Face New Threat In Northern Persian Gulf",
+   "url": "https://www.twz.com/news-features/oil-tankers-face-new-threat-in-northern-persian-gulf",
+   "snippet": "The strikes, far from the Strait of Hormuz, mark a new turn in the simmering Middle East conflict. The post Oil Tankers Face New Threat In Northern Persian Gulf appeared first on TWZ .",
+   "published": "2026-12-16T20:11:44.000Z",
+   "also": [],
+   "score": 1.49,
+   "image": "/img/news/bf5aa706f6.webp",
+   "t": "2026-12-17",
+   "summary": "The report describes strikes on oil tankers in the northern Persian Gulf, far from the Strait of Hormuz, as a new turn in the conflict.",
+   "why": "The reported threat location beyond the Strait of Hormuz has regional maritime relevance.",
+   "tags": [
+    "oil tankers",
+    "Persian Gulf"
+   ],
+   "ai": true
+  },
+  {
+   "id": "ab894c9328",
+   "section": "warfare",
+   "source": "Breaking Defense",
+   "weight": 0.6,
+   "title": "Pentagon sees decade-long slip in aircraft readiness rates: GAO",
+   "url": "https://breakingdefense.com/2026/12/pentagon-sees-decade-long-slip-in-aircraft-readiness-rates-gao/",
+   "snippet": "The new watchdog report shows the Air Force experienced the most acute drop, but even for services with positive numbers, maintenance and supply issues persisted.",
+   "published": "2026-12-16T19:50:00.000Z",
+   "also": [],
+   "score": 1.48,
+   "image": "/img/news/ab894c9328.webp",
+   "t": "2026-12-16",
+   "summary": "A watchdog report found a decade-long decline in aircraft readiness rates, with the Air Force seeing the steepest drop and maintenance and supply issues persisting.",
+   "why": "Readiness rates indicate how maintenance and supply constraints may affect aircraft availability.",
+   "tags": [
+    "aircraft",
+    "readiness",
+    "maintenance"
+   ],
+   "ai": true
+  },
+  {
+   "id": "cbed311208",
+   "section": "warfare",
+   "source": "The War Zone",
+   "weight": 0.6,
+   "title": "Ursa Major’s Bid For A $3 Million Hypersonic Missile Gets Another Flight Test",
+   "url": "https://www.twz.com/land/ursa-majors-bid-for-a-3-million-hypersonic-missile-gets-another-flight-test",
+   "snippet": "Ursa Major is aiming to provide a relatively low-cost missile capable of very high speeds. The post Ursa Major’s Bid For A $3 Million Hypersonic Missile Gets Another Flight Test appeared first on TWZ .",
+   "published": "2026-12-16T19:00:22.000Z",
+   "also": [],
+   "score": 1.46,
+   "image": "/img/news/cbed311208.webp",
+   "t": "2026-12-16",
+   "summary": "Ursa Major is seeking to provide a relatively low-cost, very high-speed missile; the report says it has had another flight test.",
+   "why": "The flight test is relevant to development of a high-speed missile capability.",
+   "tags": [
+    "hypersonic missile",
+    "flight test"
+   ],
+   "ai": true
+  },
+  {
+   "id": "acab848ea8",
+   "section": "warfare",
+   "source": "Defense News",
+   "weight": 0.5,
+   "title": "Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program",
+   "url": "https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
+   "snippet": "Defense Secretary Pete Hegseth announced that the Pentagon’s Drone Dominance program will expand beyond small attack drones to eight categories he dubbed the “Elite 8.\"",
+   "published": "2026-12-16T20:10:17.000Z",
+   "also": [],
+   "score": 1.39,
+   "image": "/img/news/acab848ea8.webp",
+   "t": "2026-12-17",
+   "summary": "Hegseth announced that the Pentagon's Drone Dominance program will expand beyond small attack drones to eight categories.",
+   "why": "The expansion signals a broader scope for the Pentagon's drone program.",
+   "tags": [
+    "drones",
+    "Drone Dominance"
+   ],
+   "ai": true
+  },
+  {
+   "id": "8e92771ec2",
+   "section": "geo",
+   "source": "BBC World",
+   "weight": 0.6,
+   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&amp;at_campaign=rss",
+   "snippet": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+   "published": "2026-12-17T01:00:52.000Z",
+   "also": [],
+   "score": 1.59,
+   "image": "/img/news/8e92771ec2.webp",
+   "t": "2026-12-16",
+   "summary": "Nepal says three UN peacekeepers were killed by Israeli artillery in southern Syria; the Israeli military says fire inadvertently hit a UN position in the Golan Heights.",
+   "why": "The incident highlights the risks to peacekeepers near artillery activity in the Golan Heights.",
+   "tags": [
+    "Golan Heights",
+    "UN peacekeepers"
+   ],
+   "ai": true
+  },
+  {
+   "id": "c316cb52d8",
+   "section": "geo",
+   "source": "BBC World",
+   "weight": 0.6,
+   "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+   "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&amp;at_campaign=rss",
+   "snippet": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
+   "published": "2026-12-17T00:30:57.000Z",
+   "also": [],
+   "score": 1.58,
+   "image": "/img/news/c316cb52d8.webp",
+   "t": "2026-12-17",
+   "summary": "Police say around 60 Ukrainian soldiers have fallen victim to a tactic involving girls groomed by Russia to poison soldiers; some suspects were children.",
+   "why": "The reported tactic is relevant to force protection and assessing recruitment risks.",
+   "tags": [
+    "Ukraine",
+    "poison"
+   ],
+   "ai": true
+  },
+  {
+   "id": "2dd78cb1d7",
+   "section": "geo",
+   "source": "BBC World",
+   "weight": 0.6,
+   "title": "Latvian security guard jailed for spying for Russia",
+   "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&amp;at_campaign=rss",
+   "snippet": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
+   "published": "2026-12-16T22:15:30.000Z",
+   "also": [],
+   "score": 1.53,
+   "image": "/img/news/2dd78cb1d7.webp",
+   "t": "2026-12-17",
+   "summary": "Igors Andrejevs was jailed for eight years for gathering information on Ukraine supporters and border defences.",
+   "why": "The case highlights the security relevance of information about border defences.",
+   "tags": [
+    "spying",
+    "border defences"
+   ],
+   "ai": true
+  },
+  {
+   "id": "6a7cc6342a",
+   "section": "geo",
+   "source": "Atlantic Council",
+   "weight": 0.6,
+   "title": "How the US, South Korea, and Japan can cooperate more effectively in Northeast Asia",
+   "url": "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/how-the-us-south-korea-and-japan-can-cooperate-more-effectively-in-northeast-asia/",
+   "snippet": "With China gaming out plans to isolate Japan, and North Korea fighting alongside Russia in Ukraine, South Korea, Japan, and the US must work together more effectively. Despite bilateral tensions, there are practical steps they can take to keep the trilateral relationship moving. The post How the US, South Korea, and Ja",
+   "published": "2026-12-16T21:25:07.000Z",
+   "also": [],
+   "score": 1.52,
+   "image": "/img/news/6a7cc6342a.webp",
+   "t": "2026-12-17",
+   "summary": "The Atlantic Council says the U.S., South Korea, and Japan should work together more effectively, despite bilateral tensions, amid regional concerns involving China and North Korea.",
+   "why": "Trilateral cooperation is relevant to Northeast Asian security amid tensions and regional alignments.",
+   "tags": [
+    "Northeast Asia",
+    "cooperation"
+   ],
+   "ai": true
+  },
+  {
+   "id": "a49669b647",
+   "section": "geo",
+   "source": "Foreign Policy",
+   "weight": 0.6,
+   "title": "Russia and Ukraine Conduct Their Biggest Prisoner Swap to Date",
+   "url": "https://foreignpolicy.com/2026/12/16/russia-ukraine-prisoner-swap-diplomacy-zelensky-putin-trump-g20/",
+   "snippet": "The exchange marks a rare moment of successful U.S. peacemaking.",
+   "published": "2026-12-16T20:34:13.000Z",
+   "also": [],
+   "score": 1.5,
+   "image": "/img/news/a49669b647.webp",
+   "t": "2026-12-17",
+   "summary": "The report describes a Russia-Ukraine prisoner exchange as their biggest to date and a rare moment of successful U.S. peacemaking.",
+   "why": "The exchange is a diplomatic development in the Russia-Ukraine conflict.",
+   "tags": [
+    "prisoner exchange",
+    "peacemaking"
+   ],
+   "ai": true
+  },
+  {
+   "id": "c21e82b358",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "Israeli attack on UN troops raises questions over Syria mission",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
+   "snippet": "A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.",
+   "published": "2026-12-17T00:24:27.000Z",
+   "also": [],
+   "score": 1.48,
+   "image": "/img/news/c21e82b358.webp",
+   "t": "2026-12-17",
+   "summary": "An Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.",
+   "why": "The attack raises questions about the role and future of the UN mission.",
+   "tags": [
+    "UN peacekeepers",
+    "Syria"
+   ],
+   "ai": true
+  },
+  {
+   "id": "ef44b5379c",
+   "section": "geo",
+   "source": "SpaceNews",
+   "weight": 0.6,
+   "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
+   "url": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
+   "snippet": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific observatories the MVPCU establishes a […] The post MVPCU: The Game-Changing Centralized Power Conditio",
+   "published": "2026-12-16T19:02:39.000Z",
+   "also": [],
+   "score": 1.47,
+   "image": "/img/news/ef44b5379c.webp",
+   "t": "2026-12-16",
+   "summary": "The MVPCU is designed to support satellite platforms ranging from SmallGEO and BigGEO satellites to multi-orbit constellations and scientific observatories.",
+   "why": "The unit’s stated range of platforms makes it relevant to satellite power systems.",
+   "tags": [
+    "MVPCU",
+    "satellites"
+   ],
+   "ai": true
+  },
+  {
+   "id": "f7abb1d037",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "Another miserable night in Gaza",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
+   "snippet": "Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse.",
+   "published": "2026-12-17T00:07:52.000Z",
+   "also": [],
+   "score": 1.47,
+   "image": "/img/news/f7abb1d037.webp",
+   "t": "2026-12-17",
+   "summary": "Thunder, lightning, and heavy rain swept through Gaza, worsening a winter night.",
+   "why": "The reported weather conditions are relevant to understanding local conditions in Gaza.",
+   "tags": [
+    "Gaza",
+    "heavy rain"
+   ],
+   "ai": true
+  }
+ ],
+ "kev": [
+  {
+   "cve": "CVE-2022-32793",
+   "vendor": "Apple",
+   "product": "Multiple Products",
+   "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 7.5,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
+  },
+  {
+   "cve": "CVE-2022-26771",
+   "vendor": "Apple",
+   "product": "Multiple Products",
+   "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 7.8,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
+  },
+  {
+   "cve": "CVE-2024-3157",
+   "vendor": "Google",
+   "product": "Chromium",
+   "name": "Google Chromium Out-of-Bounds Write Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-30",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 9.6,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
+  },
+  {
+   "cve": "CVE-2026-120017",
+   "vendor": "SAP",
+   "product": "NetWeaver AS ABAP and ABAP Platform",
+   "name": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 10,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017"
+  },
+  {
+   "cve": "CVE-2025-29927",
+   "vendor": "Vercel",
+   "product": "Next.js",
+   "name": "Vercel Next.js Improper Authorization Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+   "cvss": 9.1,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927"
+  },
+  {
+   "cve": "CVE-2026-86934",
+   "vendor": "Claris",
+   "product": "FileMaker Server",
+   "name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 9.1,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934"
+  },
+  {
+   "cve": "CVE-2026-58072",
+   "vendor": "Veeam",
+   "product": "Service Provider Console",
+   "name": "Veeam Service Provider Console Path Traversal Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 9,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072"
+  },
+  {
+   "cve": "CVE-2026-58073",
+   "vendor": "Veeam",
+   "product": "Service Provider Console",
+   "name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 9.5,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073"
+  },
+  {
+   "cve": "CVE-2026-41225",
+   "vendor": "F5",
+   "product": "BIG-IP",
+   "name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 8.6,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
+  },
+  {
+   "cve": "CVE-2025-54249",
+   "vendor": "Adobe",
+   "product": "Experience Manager",
+   "name": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-30",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 6.5,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249"
+  },
+  {
+   "cve": "CVE-2025-4576",
+   "vendor": "Liferay",
+   "product": "Portal and DXP",
+   "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 6.9,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576"
+  },
+  {
+   "cve": "CVE-2025-4123",
+   "vendor": "Grafana",
+   "product": "Grafana",
+   "name": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-30",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 7.6,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123"
+  }
+ ],
+ "run_today": [
+  "Check whether your systems are affected by vulnerabilities in CISA's KEV Catalog.",
+  "Review OAuth workflows and verify that agent actions match execution intent.",
+  "Check FortiWeb devices for rogue administrator accounts and unauthorized access."
+ ],
+ "learn": [
+  {
+   "domain": "cyber",
+   "term": "OAuth tokens",
+   "explainer": "OAuth tokens are credentials used to authorize access in a workflow. Unit 42 says static tokens may leave AI agents vulnerable to prompt injection hijacks.",
+   "from_id": "3ac01d71b0",
+   "from": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+   "fromSource": "Unit 42"
+  },
+  {
+   "domain": "warfare",
+   "term": "portable oxygen generators",
+   "explainer": "Portable oxygen generators can provide supplemental oxygen. The report says this could let crews of an unpressurized MV-75 fly higher.",
+   "from_id": "6f1febe3a5",
+   "from": "https://www.twz.com/air/reach-of-army-mv-75-cheyenne-ii-tiltrotors-could-be-boosted-with-portable-oxygen-generators",
+   "fromSource": "The War Zone"
+  },
+  {
+   "domain": "geo",
+   "term": "border defences",
+   "explainer": "Border defences are measures or positions used to protect a border. The report says information about Ukraine supporters and border defences was gathered in a spying case.",
+   "from_id": "2dd78cb1d7",
+   "from": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&amp;at_campaign=rss",
+   "fromSource": "BBC World"
+  }
+ ],
+ "analysis": {
+  "headline": "Access, readiness, and uncertainty across today's stories",
+  "paragraphs": [
+   "Several cyber reports describe weaknesses or suspicious activity affecting access to systems and data: CISA's catalog update, OAuth risks for AI agents, and breaches involving customer or booking information. Together, they suggest defenders should track both known exploited flaws and how access is granted and used.",
+   "The warfare and security stories also turn on operational conditions. Supplemental oxygen may expand MV-75 transit options, while the Sentinel account describes continuing cost uncertainty. Reports from Syria and Ukraine raise questions about force safety and the security environment, but the snippets leave many details open.",
+   "For analysts, the common thread is the gap between capability and control: technology can enable access, movement, or missions, while vulnerabilities and uncertainty complicate oversight. Watch for updates on remediation, program requirements, and mission implications; the supplied reports do not establish what happens next."
+  ],
+  "takeaways": [
+   "Prioritize applicable exploited vulnerabilities and scrutinize access pathways.",
+   "Treat reported operational benefits and program costs as subject to uncertainty.",
+   "Follow developments in the Syria mission and Ukraine-related security reporting."
+  ]
+ },
+ "health": [
+  {
+   "name": "CISA Advisories",
+   "section": "cyber",
+   "ok": true,
+   "n": 1
+  },
+  {
+   "name": "Krebs on Security",
+   "section": "cyber",
+   "ok": true,
+   "n": 1
+  },
+  {
+   "name": "BleepingComputer",
+   "section": "cyber",
+   "ok": true,
+   "n": 15
+  },
+  {
+   "name": "The Hacker News",
+   "section": "cyber",
+   "ok": true,
+   "n": 15
+  },
+  {
+   "name": "The Record",
+   "section": "cyber",
+   "ok": true,
+   "n": 5
+  },
+  {
+   "name": "SecurityWeek",
+   "section": "cyber",
+   "ok": true,
+   "n": 10
+  },
+  {
+   "name": "Help Net Security",
+   "section": "cyber",
+   "ok": true,
+   "n": 10
+  },
+  {
+   "name": "Dark Reading",
+   "section": "cyber",
+   "ok": true,
+   "n": 10
+  },
+  {
+   "name": "Unit 42",
+   "section": "cyber",
+   "ok": true,
+   "n": 2
+  },
+  {
+   "name": "Google Threat Intelligence",
+   "section": "cyber",
+   "ok": false,
+   "error": "not a feed (HTML or captcha page?)"
+  },
+  {
+   "name": "Microsoft Security",
+   "section": "cyber",
+   "ok": true,
+   "n": 1
+  },
+  {
+   "name": "Schneier on Security",
+   "section": "cyber",
+   "ok": true,
+   "n": 1
+  },
+  {
+   "name": "War on the Rocks",
+   "section": "warfare",
+   "ok": true,
+   "n": 4
+  },
+  {
+   "name": "The War Zone",
+   "section": "warfare",
+   "ok": true,
+   "n": 8
+  },
+  {
+   "name": "Breaking Defense",
+   "section": "warfare",
+   "ok": true,
+   "n": 8
+  },
+  {
+   "name": "Defense One",
+   "section": "warfare",
+   "ok": true,
+   "n": 2
+  },
+  {
+   "name": "Defense News",
+   "section": "warfare",
+   "ok": true,
+   "n": 7
+  },
+  {
+   "name": "Naval News",
+   "section": "warfare",
+   "ok": true,
+   "n": 6
+  },
+  {
+   "name": "Bellingcat",
+   "section": "warfare",
+   "ok": true,
+   "n": 1
+  },
+  {
+   "name": "Oryx (visually confirmed losses)",
+   "section": "warfare",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "UK Ministry of Defence",
+   "section": "warfare",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "International Crisis Group",
+   "section": "geo",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "Inside GNSS",
+   "section": "geo",
+   "ok": true,
+   "n": 1
+  },
+  {
+   "name": "Atlantic Council",
+   "section": "geo",
+   "ok": true,
+   "n": 5
+  },
+  {
+   "name": "Foreign Policy",
+   "section": "geo",
+   "ok": true,
+   "n": 4
+  },
+  {
+   "name": "SpaceNews",
+   "section": "geo",
+   "ok": true,
+   "n": 1
+  },
+  {
+   "name": "RAND",
+   "section": "geo",
+   "ok": true,
+   "n": 1
+  },
+  {
+   "name": "The Diplomat",
+   "section": "geo",
+   "ok": true,
+   "n": 9
+  },
+  {
+   "name": "SatNews",
+   "section": "geo",
+   "ok": true,
+   "n": 9
+  },
+  {
+   "name": "BBC World",
+   "section": "geo",
+   "ok": true,
+   "n": 10
+  },
+  {
+   "name": "Al Jazeera",
+   "section": "geo",
+   "ok": true,
+   "n": 12
+  },
+  {
+   "name": "DW",
+   "section": "geo",
+   "ok": true,
+   "n": 7
+  }
+ ]
+}
