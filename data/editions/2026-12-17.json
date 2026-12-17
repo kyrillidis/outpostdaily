@@ -1,9 +1,35 @@
 {
  "date": "2026-12-17",
  "edition": 276,
- "compiled": "2026-12-17T01:29:42.454Z",
+ "compiled": "2026-12-17T07:39:39.153Z",
  "model": "gpt-6-luna",
  "items": [
+  {
+   "id": "05223b703a",
+   "section": "cyber",
+   "source": "BleepingComputer",
+   "weight": 0.6,
+   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+   "snippet": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+   "published": "2026-12-16T20:42:34.000Z",
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
+    }
+   ],
+   "score": 1.72,
+   "image": "/img/news/05223b703a.webp",
+   "t": "2026-12-17",
+   "summary": "Hackers are exploiting a FortiWeb authentication bypass to create rogue administrator accounts, steal device configurations, and access internal applications.",
+   "why": "Check FortiWeb devices for rogue administrator accounts and unauthorized access.",
+   "tags": [
+    "FortiWeb",
+    "authentication bypass"
+   ],
+   "ai": true
+  },
   {
    "id": "d48dfdfb3e",
    "section": "cyber",
@@ -19,7 +45,7 @@
      "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html"
     }
    ],
-   "score": 1.8,
+   "score": 1.67,
    "image": "/img/news/d48dfdfb3e.webp",
    "t": "2026-12-16",
    "summary": "The report says a critical pre-authentication Oracle Database flaw in the default configuration could let attackers run commands with system privileges.",
@@ -45,7 +71,7 @@
      "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/"
     }
    ],
-   "score": 1.74,
+   "score": 1.61,
    "image": "/img/news/bded8154ec.webp",
    "t": "2026-12-16",
    "summary": "CISA warns that attackers are exploiting critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute commands.",
@@ -53,6 +79,32 @@
    "tags": [
     "vCenter Server",
     "ONLYOFFICE"
+   ],
+   "ai": true
+  },
+  {
+   "id": "d258602b7f",
+   "section": "cyber",
+   "source": "BleepingComputer",
+   "weight": 0.6,
+   "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+   "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+   "snippet": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
+   "published": "2026-12-16T15:00:10.000Z",
+   "also": [
+    {
+     "source": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/17/rapidfort-kev-exposure-management/"
+    }
+   ],
+   "score": 1.6,
+   "image": "/img/news/d258602b7f.webp",
+   "t": "2026-12-16",
+   "summary": "RapidFort says runtime visibility, continuous vulnerability intelligence, and container hardening can help teams determine exposure as CISA’s known-exploited catalog grows.",
+   "why": "Assess whether runtime visibility and container hardening help identify exposure.",
+   "tags": [
+    "exposure",
+    "containers"
    ],
    "ai": true
   },
@@ -66,7 +118,7 @@
    "snippet": "Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent. The post The Future of OAuth Threats appeared first on Unit 42 .",
    "published": "2026-12-16T23:00:45.000Z",
    "also": [],
-   "score": 1.65,
+   "score": 1.52,
    "image": "/img/news/3ac01d71b0.webp",
    "t": "2026-12-17",
    "summary": "Unit 42 says static OAuth tokens can leave AI agents vulnerable to prompt injection hijacks, and recommends verifying execution intent.",
@@ -87,13 +139,78 @@
    "snippet": "<p>CISA has added 22 new vulnerabilities to its <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p> <ul> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-2022-0342\" target=\"_blank\"><u>CVE-2022-034",
    "published": "2026-12-16T12:00:00.000Z",
    "also": [],
-   "score": 1.62,
+   "score": 1.49,
    "t": "2026-12-17",
    "summary": "CISA says it added 22 vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of active exploitation.",
    "why": "Check the KEV Catalog and prioritize applicable vulnerabilities for remediation.",
    "tags": [
     "CISA",
     "KEV"
+   ],
+   "ai": true
+  },
+  {
+   "id": "d8320cc8fc",
+   "section": "cyber",
+   "source": "The Hacker News",
+   "weight": 0.5,
+   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+   "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+   "snippet": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the t",
+   "published": "2026-12-17T07:14:15.000Z",
+   "also": [],
+   "score": 1.49,
+   "image": "/img/news/d8320cc8fc.webp",
+   "t": "2026-12-17",
+   "summary": "Drupal’s security team says attackers are exploiting a critical flaw in its core JSON:API module that can expose restricted site data.",
+   "why": "Check whether JSON:API is installed and review Drupal security guidance for the vulnerability.",
+   "tags": [
+    "Drupal",
+    "JSON:API",
+    "data exposure"
+   ],
+   "ai": true
+  },
+  {
+   "id": "25817a02b5",
+   "section": "cyber",
+   "source": "BleepingComputer",
+   "weight": 0.6,
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "snippet": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+   "published": "2026-12-17T01:34:34.000Z",
+   "also": [],
+   "score": 1.47,
+   "image": "/img/news/25817a02b5.webp",
+   "t": "2026-12-17",
+   "summary": "The U.S. Department of Justice is investigating a breach after hackers compromised its emergency communications system in an AI-powered attack, the report says.",
+   "why": "Review access and incident monitoring for emergency communications systems and critical vulnerabilities.",
+   "tags": [
+    "DOJ",
+    "AI-powered attack",
+    "data breach"
+   ],
+   "ai": true
+  },
+  {
+   "id": "e46542bc36",
+   "section": "cyber",
+   "source": "SecurityWeek",
+   "weight": 0.5,
+   "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+   "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+   "snippet": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek .",
+   "published": "2026-12-17T05:31:30.000Z",
+   "also": [],
+   "score": 1.46,
+   "t": "2026-12-17",
+   "summary": "Irregular will invest in research and engineering talent, compute and training infrastructure, according to the report.",
+   "why": "The snippet describes planned investment in research, engineering and compute infrastructure.",
+   "tags": [
+    "research",
+    "compute",
+    "training"
    ],
    "ai": true
   },
@@ -107,7 +224,7 @@
    "snippet": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
    "published": "2026-12-16T22:32:21.000Z",
    "also": [],
-   "score": 1.54,
+   "score": 1.41,
    "image": "/img/news/fe64bcefc2.webp",
    "t": "2026-12-17",
    "summary": "OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data.",
@@ -119,107 +236,68 @@
    "ai": true
   },
   {
-   "id": "0e570f4b2e",
-   "section": "cyber",
-   "source": "BleepingComputer",
-   "weight": 0.6,
-   "title": "Hostelworld data breach exposes guest bookings, contact details",
-   "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-   "snippet": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-   "published": "2026-12-16T21:37:40.000Z",
-   "also": [],
-   "score": 1.52,
-   "image": "/img/news/0e570f4b2e.webp",
-   "t": "2026-12-17",
-   "summary": "Hostelworld is notifying customers after attackers exploited a vulnerability in its IT systems to access guest booking information.",
-   "why": "Check booking-system vulnerabilities and the exposure of guest information.",
-   "tags": [
-    "data breach",
-    "booking information"
-   ],
-   "ai": true
-  },
-  {
-   "id": "404e8f36ce",
-   "section": "cyber",
-   "source": "The Record",
-   "weight": 0.6,
-   "title": "Warner plans AI focus as Senate Intel Committee chair",
-   "url": "https://therecord.media/warner-senate-intelligence-ai",
-   "snippet": "The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. national security posture towards adversaries like Iran and Russia.",
-   "published": "2026-12-16T21:00:00.000Z",
-   "also": [],
-   "score": 1.51,
-   "image": "/img/news/404e8f36ce.webp",
-   "t": "2026-12-17",
-   "summary": "The incoming Senate Intelligence Committee chair is eyeing an agenda centered on AI, the spy community, and U.S. national security posture toward Iran and Russia.",
-   "why": "The agenda links AI and intelligence priorities with national security posture.",
-   "tags": [
-    "AI",
-    "intelligence"
-   ],
-   "ai": true
-  },
-  {
-   "id": "15568c30b1",
-   "section": "cyber",
-   "source": "BleepingComputer",
-   "weight": 0.6,
-   "title": "Resy dining reservation service taken offline after security incident",
-   "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-   "snippet": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
-   "published": "2026-12-16T20:46:03.000Z",
+   "id": "542f9d598e",
+   "section": "warfare",
+   "source": "Naval News",
+   "weight": 0.5,
+   "title": "French Navy Stands Up Flottille 41F, Its First Dedicated Aerial Drone Squadron",
+   "url": "https://www.navalnews.com/features/2026/12/french-navy-stands-up-flottille-41f-drone-squadron/",
+   "snippet": "The French Navy inaugurated Flottille 41F, its first aerial drone squadron, at BAN Hyères on Dec. 15, 2026, to operate S-100, Capa-X, AR3, and U070 UAVs. The post French Navy Stands Up Flottille 41F, Its First Dedicated Aerial Drone Squadron appeared first on Naval News .",
+   "published": "2026-12-17T07:26:54.000Z",
    "also": [],
    "score": 1.5,
-   "image": "/img/news/15568c30b1.webp",
+   "image": "/img/news/542f9d598e.webp",
    "t": "2026-12-17",
-   "summary": "Resy says it is investigating suspicious activity that took its restaurant booking service offline for more than seven hours.",
-   "why": "Review service availability and investigate suspicious activity affecting booking systems.",
+   "summary": "The French Navy inaugurated its first dedicated aerial drone squadron, Flottille 41F, to operate four UAV types.",
+   "why": "A dedicated squadron formalizes the French Navy’s use of aerial drones.",
    "tags": [
-    "suspicious activity",
-    "service outage"
+    "French Navy",
+    "drone squadron",
+    "UAVs"
    ],
    "ai": true
   },
   {
-   "id": "05223b703a",
-   "section": "cyber",
-   "source": "BleepingComputer",
-   "weight": 0.6,
-   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-   "snippet": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
-   "published": "2026-12-16T20:42:34.000Z",
+   "id": "8255631086",
+   "section": "warfare",
+   "source": "Defense One",
+   "weight": 0.5,
+   "title": "Defense Business Brief: 1:1 with the Army’s chief weapons buyer",
+   "url": "https://www.defenseone.com/business/2026/12/defense-business-brief-11-armys-chief-weapons-buyer/417855/",
+   "snippet": "<![CDATA[<p>I recently sat down with <a href=\"https://api.army.mil/e2/c/downloads/2025/09/25/59935b11/hon-ingraham-biography-final.pdf\">Brent Ingraham</a>, the Army&rsquo;s acquisition executive, to talk about ongoing reform efforts, including <a href=\"https://www.defenseone.com/business/2026/12/army-cuts-red-tape-spee",
+   "published": "2026-12-17T07:05:32.000Z",
    "also": [],
-   "score": 1.5,
-   "image": "/img/news/05223b703a.webp",
+   "score": 1.49,
+   "image": "/img/news/8255631086.webp",
    "t": "2026-12-17",
-   "summary": "Hackers are exploiting a FortiWeb authentication bypass to create rogue administrator accounts, steal device configurations, and access internal applications.",
-   "why": "Check FortiWeb devices for rogue administrator accounts and unauthorized access.",
+   "summary": "Defense One reports an interview with the Army’s acquisition executive about ongoing reform efforts; the supplied snippet provides no further detail.",
+   "why": "The item concerns Army acquisition and reform, but the snippet offers no specific operational detail.",
    "tags": [
-    "FortiWeb",
-    "authentication bypass"
+    "Army",
+    "acquisition",
+    "reform"
    ],
    "ai": true
   },
   {
-   "id": "ab60c85c03",
-   "section": "cyber",
-   "source": "The Record",
-   "weight": 0.6,
-   "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
-   "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
-   "snippet": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug.",
-   "published": "2026-12-16T20:52:00.000Z",
+   "id": "0abb3d6a66",
+   "section": "warfare",
+   "source": "Naval News",
+   "weight": 0.5,
+   "title": "Australia Taps Austal to Plan Local Build of Eight Mogami-Class Frigates",
+   "url": "https://www.navalnews.com/naval-news/2026/12/australia-austal-mogami-frigate-local-build-planning/",
+   "snippet": "Australia engaged Austal for 12-month SEA3000 planning on eight Mogami-class frigates in Henderson, WA. Onshore build is targeted for the early 2030s. The post Australia Taps Austal to Plan Local Build of Eight Mogami-Class Frigates appeared first on Naval News .",
+   "published": "2026-12-17T06:13:19.000Z",
    "also": [],
-   "score": 1.5,
-   "image": "/img/news/ab60c85c03.webp",
+   "score": 1.47,
+   "image": "/img/news/0abb3d6a66.webp",
    "t": "2026-12-17",
-   "summary": "Researchers say hacking groups have deployed ransomware within a minute of initial intrusion by exploiting the NemesIIS bug.",
-   "why": "Review exposed systems for the NemesIIS bug and prepare to detect rapid intrusion activity.",
+   "summary": "Australia engaged Austal to plan an onshore build of eight Mogami-class frigates in Henderson, with construction targeted for the early 2030s.",
+   "why": "The planning concerns domestic shipbuilding and Australia’s future frigate capability.",
    "tags": [
-    "NemesIIS",
-    "ransomware"
+    "Australia",
+    "frigates",
+    "onshore build"
    ],
    "ai": true
   },
@@ -233,7 +311,7 @@
    "snippet": "Supplemental oxygen would allow the unpressurized MV-75 crews to fly higher, offering major benefits for long-distance transits. The post Reach Of Army MV-75 Cheyenne II Tiltrotors Could Be Boosted With Portable Oxygen Generators appeared first on TWZ .",
    "published": "2026-12-17T00:36:33.000Z",
    "also": [],
-   "score": 1.58,
+   "score": 1.45,
    "image": "/img/news/6f1febe3a5.webp",
    "t": "2026-12-17",
    "summary": "Supplemental oxygen could let unpressurized MV-75 crews fly higher, with potential benefits for long-distance transits.",
@@ -241,6 +319,28 @@
    "tags": [
     "MV-75",
     "oxygen"
+   ],
+   "ai": true
+  },
+  {
+   "id": "a290406308",
+   "section": "warfare",
+   "source": "Defense One",
+   "weight": 0.5,
+   "title": "Army’s new munitions tracker uses AI to forecast usage, solve problems",
+   "url": "https://www.defenseone.com/technology/2026/12/armys-new-munitions-tracker-uses-ai-forecast-usage-solve-problems/417852/",
+   "snippet": "The Total Army Combat and Training Munitions Information System took just four months to go from contract award to fully operational.",
+   "published": "2026-12-17T03:26:24.000Z",
+   "also": [],
+   "score": 1.41,
+   "image": "/img/news/a290406308.webp",
+   "t": "2026-12-17",
+   "summary": "The Army’s munitions information system uses AI to forecast usage and solve problems, and took four months to become fully operational.",
+   "why": "AI forecasting is being applied to munitions management and operational planning.",
+   "tags": [
+    "Army",
+    "AI",
+    "munitions"
    ],
    "ai": true
   },
@@ -254,7 +354,7 @@
    "snippet": "The need for new silos and other factors continue to drive uncertainty about Sentinel's price tag even after more than two years of deep review. The post Air Force Gives Sobering Details On Sentinel ICBM Program’s Dramatically Ballooning Cost appeared first on TWZ .",
    "published": "2026-12-16T21:01:52.000Z",
    "also": [],
-   "score": 1.51,
+   "score": 1.38,
    "image": "/img/news/83988a85bd.webp",
    "t": "2026-12-17",
    "summary": "The Air Force says new silos and other factors continue to drive uncertainty about the Sentinel program's price tag after more than two years of review.",
@@ -275,7 +375,7 @@
    "snippet": "This article is the result of a collaboration with Jeune Afrique. You can find their corresponding piece here. Livio Spani, Nicole Kies, Mathis Noizet and Riccardo Giannardi from Bellingcat’s volunteer community contributed to this report. In September, Kyrylo Budanov, the head of the Office of the President of Ukraine",
    "published": "2026-12-16T15:53:20.000Z",
    "also": [],
-   "score": 1.5,
+   "score": 1.37,
    "image": "/img/news/c39de83a98.webp",
    "t": "2026-12-16",
    "summary": "Bellingcat describes a collaborative report about people pictured on the DRC frontline; the supplied snippet gives no further findings.",
@@ -296,7 +396,7 @@
    "snippet": "Passage of the annual defense budget bill hinges on language that limits funding for the Iran war, Hill staffers said.",
    "published": "2026-12-17T01:20:54.000Z",
    "also": [],
-   "score": 1.5,
+   "score": 1.37,
    "image": "/img/news/7ebb7d1afb.webp",
    "t": "2026-12-17",
    "summary": "Passage of the annual defense budget bill hinges on language limiting funding for the Iran war, Hill staffers said.",
@@ -308,91 +408,6 @@
    "ai": true
   },
   {
-   "id": "bf5aa706f6",
-   "section": "warfare",
-   "source": "The War Zone",
-   "weight": 0.6,
-   "title": "Oil Tankers Face New Threat In Northern Persian Gulf",
-   "url": "https://www.twz.com/news-features/oil-tankers-face-new-threat-in-northern-persian-gulf",
-   "snippet": "The strikes, far from the Strait of Hormuz, mark a new turn in the simmering Middle East conflict. The post Oil Tankers Face New Threat In Northern Persian Gulf appeared first on TWZ .",
-   "published": "2026-12-16T20:11:44.000Z",
-   "also": [],
-   "score": 1.49,
-   "image": "/img/news/bf5aa706f6.webp",
-   "t": "2026-12-17",
-   "summary": "The report describes strikes on oil tankers in the northern Persian Gulf, far from the Strait of Hormuz, as a new turn in the conflict.",
-   "why": "The reported threat location beyond the Strait of Hormuz has regional maritime relevance.",
-   "tags": [
-    "oil tankers",
-    "Persian Gulf"
-   ],
-   "ai": true
-  },
-  {
-   "id": "ab894c9328",
-   "section": "warfare",
-   "source": "Breaking Defense",
-   "weight": 0.6,
-   "title": "Pentagon sees decade-long slip in aircraft readiness rates: GAO",
-   "url": "https://breakingdefense.com/2026/12/pentagon-sees-decade-long-slip-in-aircraft-readiness-rates-gao/",
-   "snippet": "The new watchdog report shows the Air Force experienced the most acute drop, but even for services with positive numbers, maintenance and supply issues persisted.",
-   "published": "2026-12-16T19:50:00.000Z",
-   "also": [],
-   "score": 1.48,
-   "image": "/img/news/ab894c9328.webp",
-   "t": "2026-12-16",
-   "summary": "A watchdog report found a decade-long decline in aircraft readiness rates, with the Air Force seeing the steepest drop and maintenance and supply issues persisting.",
-   "why": "Readiness rates indicate how maintenance and supply constraints may affect aircraft availability.",
-   "tags": [
-    "aircraft",
-    "readiness",
-    "maintenance"
-   ],
-   "ai": true
-  },
-  {
-   "id": "cbed311208",
-   "section": "warfare",
-   "source": "The War Zone",
-   "weight": 0.6,
-   "title": "Ursa Major’s Bid For A $3 Million Hypersonic Missile Gets Another Flight Test",
-   "url": "https://www.twz.com/land/ursa-majors-bid-for-a-3-million-hypersonic-missile-gets-another-flight-test",
-   "snippet": "Ursa Major is aiming to provide a relatively low-cost missile capable of very high speeds. The post Ursa Major’s Bid For A $3 Million Hypersonic Missile Gets Another Flight Test appeared first on TWZ .",
-   "published": "2026-12-16T19:00:22.000Z",
-   "also": [],
-   "score": 1.46,
-   "image": "/img/news/cbed311208.webp",
-   "t": "2026-12-16",
-   "summary": "Ursa Major is seeking to provide a relatively low-cost, very high-speed missile; the report says it has had another flight test.",
-   "why": "The flight test is relevant to development of a high-speed missile capability.",
-   "tags": [
-    "hypersonic missile",
-    "flight test"
-   ],
-   "ai": true
-  },
-  {
-   "id": "acab848ea8",
-   "section": "warfare",
-   "source": "Defense News",
-   "weight": 0.5,
-   "title": "Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program",
-   "url": "https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
-   "snippet": "Defense Secretary Pete Hegseth announced that the Pentagon’s Drone Dominance program will expand beyond small attack drones to eight categories he dubbed the “Elite 8.\"",
-   "published": "2026-12-16T20:10:17.000Z",
-   "also": [],
-   "score": 1.39,
-   "image": "/img/news/acab848ea8.webp",
-   "t": "2026-12-17",
-   "summary": "Hegseth announced that the Pentagon's Drone Dominance program will expand beyond small attack drones to eight categories.",
-   "why": "The expansion signals a broader scope for the Pentagon's drone program.",
-   "tags": [
-    "drones",
-    "Drone Dominance"
-   ],
-   "ai": true
-  },
-  {
    "id": "8e92771ec2",
    "section": "geo",
    "source": "BBC World",
@@ -400,9 +415,9 @@
    "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
    "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&amp;at_campaign=rss",
    "snippet": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-   "published": "2026-12-17T01:00:52.000Z",
+   "published": "2026-12-17T04:43:02.000Z",
    "also": [],
-   "score": 1.59,
+   "score": 1.54,
    "image": "/img/news/8e92771ec2.webp",
    "t": "2026-12-16",
    "summary": "Nepal says three UN peacekeepers were killed by Israeli artillery in southern Syria; the Israeli military says fire inadvertently hit a UN position in the Golan Heights.",
@@ -410,6 +425,50 @@
    "tags": [
     "Golan Heights",
     "UN peacekeepers"
+   ],
+   "ai": true
+  },
+  {
+   "id": "80a71732e6",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "Asian stock markets climb amid renewed faith in AI boom",
+   "url": "https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom?traffic_source=rss",
+   "snippet": "Taiwan leads rally as Asian markets follow gains on Wall Street.",
+   "published": "2026-12-17T06:40:48.000Z",
+   "also": [],
+   "score": 1.48,
+   "image": "/img/news/80a71732e6.webp",
+   "t": "2026-12-17",
+   "summary": "Asian stock markets climbed, with Taiwan leading the rally as markets followed gains on Wall Street, Al Jazeera reports.",
+   "why": "The report links regional market movement with gains on Wall Street and Taiwan’s lead.",
+   "tags": [
+    "Asian markets",
+    "Taiwan",
+    "AI boom"
+   ],
+   "ai": true
+  },
+  {
+   "id": "cb1ce8fc09",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "Why are the Houthis targeting Yemen’s coastguard?",
+   "url": "https://www.aljazeera.com/news/2026/12/17/why-are-the-houthis-targeting-yemens-coastguard?traffic_source=rss",
+   "snippet": "Over a decade of embargoes, blockades and naval raids have not been enough to cut the armed group's weapons supplies.",
+   "published": "2026-12-17T05:40:54.000Z",
+   "also": [],
+   "score": 1.46,
+   "image": "/img/news/cb1ce8fc09.webp",
+   "t": "2026-12-17",
+   "summary": "Al Jazeera reports that embargoes, blockades and naval raids over more than a decade have not cut the armed group’s weapons supplies.",
+   "why": "The item highlights the limits of maritime pressure on weapons supplies along Yemen’s coast.",
+   "tags": [
+    "Houthis",
+    "Yemen",
+    "coastguard"
    ],
    "ai": true
   },
@@ -423,7 +482,7 @@
    "snippet": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
    "published": "2026-12-17T00:30:57.000Z",
    "also": [],
-   "score": 1.58,
+   "score": 1.45,
    "image": "/img/news/c316cb52d8.webp",
    "t": "2026-12-17",
    "summary": "Police say around 60 Ukrainian soldiers have fallen victim to a tactic involving girls groomed by Russia to poison soldiers; some suspects were children.",
@@ -431,6 +490,28 @@
    "tags": [
     "Ukraine",
     "poison"
+   ],
+   "ai": true
+  },
+  {
+   "id": "6441d155ca",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "Arabs bear the brunt of anti-govt protests in Israel",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/arabs-bear-the-brunt-of-anti-govt-protests-in-israel?traffic_source=rss",
+   "snippet": "Arab citizens in Israel are facing attacks and racist abuse amid ongoing right-wing demonstrations against Gadi Eisenkot",
+   "published": "2026-12-17T04:17:18.000Z",
+   "also": [],
+   "score": 1.43,
+   "image": "/img/news/6441d155ca.webp",
+   "t": "2026-12-17",
+   "summary": "Arab citizens in Israel are facing attacks and racist abuse amid ongoing right-wing demonstrations against Gadi Eisenkot, Al Jazeera reports.",
+   "why": "The report concerns the security and treatment of Arab citizens amid demonstrations in Israel.",
+   "tags": [
+    "Israel",
+    "protests",
+    "Arab citizens"
    ],
    "ai": true
   },
@@ -444,7 +525,7 @@
    "snippet": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
    "published": "2026-12-16T22:15:30.000Z",
    "also": [],
-   "score": 1.53,
+   "score": 1.4,
    "image": "/img/news/2dd78cb1d7.webp",
    "t": "2026-12-17",
    "summary": "Igors Andrejevs was jailed for eight years for gathering information on Ukraine supporters and border defences.",
@@ -465,7 +546,7 @@
    "snippet": "With China gaming out plans to isolate Japan, and North Korea fighting alongside Russia in Ukraine, South Korea, Japan, and the US must work together more effectively. Despite bilateral tensions, there are practical steps they can take to keep the trilateral relationship moving. The post How the US, South Korea, and Ja",
    "published": "2026-12-16T21:25:07.000Z",
    "also": [],
-   "score": 1.52,
+   "score": 1.39,
    "image": "/img/news/6a7cc6342a.webp",
    "t": "2026-12-17",
    "summary": "The Atlantic Council says the U.S., South Korea, and Japan should work together more effectively, despite bilateral tensions, amid regional concerns involving China and North Korea.",
@@ -486,7 +567,7 @@
    "snippet": "The exchange marks a rare moment of successful U.S. peacemaking.",
    "published": "2026-12-16T20:34:13.000Z",
    "also": [],
-   "score": 1.5,
+   "score": 1.37,
    "image": "/img/news/a49669b647.webp",
    "t": "2026-12-17",
    "summary": "The report describes a Russia-Ukraine prisoner exchange as their biggest to date and a rare moment of successful U.S. peacemaking.",
@@ -494,69 +575,6 @@
    "tags": [
     "prisoner exchange",
     "peacemaking"
-   ],
-   "ai": true
-  },
-  {
-   "id": "c21e82b358",
-   "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Israeli attack on UN troops raises questions over Syria mission",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
-   "snippet": "A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.",
-   "published": "2026-12-17T00:24:27.000Z",
-   "also": [],
-   "score": 1.48,
-   "image": "/img/news/c21e82b358.webp",
-   "t": "2026-12-17",
-   "summary": "An Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.",
-   "why": "The attack raises questions about the role and future of the UN mission.",
-   "tags": [
-    "UN peacekeepers",
-    "Syria"
-   ],
-   "ai": true
-  },
-  {
-   "id": "ef44b5379c",
-   "section": "geo",
-   "source": "SpaceNews",
-   "weight": 0.6,
-   "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
-   "url": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
-   "snippet": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific observatories the MVPCU establishes a […] The post MVPCU: The Game-Changing Centralized Power Conditio",
-   "published": "2026-12-16T19:02:39.000Z",
-   "also": [],
-   "score": 1.47,
-   "image": "/img/news/ef44b5379c.webp",
-   "t": "2026-12-16",
-   "summary": "The MVPCU is designed to support satellite platforms ranging from SmallGEO and BigGEO satellites to multi-orbit constellations and scientific observatories.",
-   "why": "The unit’s stated range of platforms makes it relevant to satellite power systems.",
-   "tags": [
-    "MVPCU",
-    "satellites"
-   ],
-   "ai": true
-  },
-  {
-   "id": "f7abb1d037",
-   "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Another miserable night in Gaza",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
-   "snippet": "Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse.",
-   "published": "2026-12-17T00:07:52.000Z",
-   "also": [],
-   "score": 1.47,
-   "image": "/img/news/f7abb1d037.webp",
-   "t": "2026-12-17",
-   "summary": "Thunder, lightning, and heavy rain swept through Gaza, worsening a winter night.",
-   "why": "The reported weather conditions are relevant to understanding local conditions in Gaza.",
-   "tags": [
-    "Gaza",
-    "heavy rain"
    ],
    "ai": true
   }
@@ -708,47 +726,47 @@
   }
  ],
  "run_today": [
-  "Check whether your systems are affected by vulnerabilities in CISA's KEV Catalog.",
-  "Review OAuth workflows and verify that agent actions match execution intent.",
-  "Check FortiWeb devices for rogue administrator accounts and unauthorized access."
+  "Check Drupal environments for JSON:API and review the relevant security guidance.",
+  "Review access logs and alerts for emergency communications systems.",
+  "Prioritize exposure checks for critical vulnerabilities reported as exploited."
  ],
  "learn": [
   {
    "domain": "cyber",
-   "term": "OAuth tokens",
-   "explainer": "OAuth tokens are credentials used to authorize access in a workflow. Unit 42 says static tokens may leave AI agents vulnerable to prompt injection hijacks.",
-   "from_id": "3ac01d71b0",
-   "from": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
-   "fromSource": "Unit 42"
+   "term": "JSON:API",
+   "explainer": "JSON:API is a web interface that applications can use to access site content. The Drupal snippet says its core module can expose restricted site data when affected by the reported vulnerability.",
+   "from_id": "d8320cc8fc",
+   "from": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+   "fromSource": "The Hacker News"
   },
   {
    "domain": "warfare",
-   "term": "portable oxygen generators",
-   "explainer": "Portable oxygen generators can provide supplemental oxygen. The report says this could let crews of an unpressurized MV-75 fly higher.",
-   "from_id": "6f1febe3a5",
-   "from": "https://www.twz.com/air/reach-of-army-mv-75-cheyenne-ii-tiltrotors-could-be-boosted-with-portable-oxygen-generators",
-   "fromSource": "The War Zone"
+   "term": "UAV",
+   "explainer": "A UAV is an unmanned aerial vehicle, commonly called a drone. The French Navy’s new squadron is described as operating several UAV types.",
+   "from_id": "542f9d598e",
+   "from": "https://www.navalnews.com/features/2026/12/french-navy-stands-up-flottille-41f-drone-squadron/",
+   "fromSource": "Naval News"
   },
   {
    "domain": "geo",
-   "term": "border defences",
-   "explainer": "Border defences are measures or positions used to protect a border. The report says information about Ukraine supporters and border defences was gathered in a spying case.",
-   "from_id": "2dd78cb1d7",
-   "from": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&amp;at_campaign=rss",
-   "fromSource": "BBC World"
+   "term": "blockade",
+   "explainer": "A blockade is a measure that restricts movement to or from a place. The Yemen report mentions blockades alongside embargoes and naval raids, saying these have not cut the armed group’s weapons supplies.",
+   "from_id": "cb1ce8fc09",
+   "from": "https://www.aljazeera.com/news/2026/12/17/why-are-the-houthis-targeting-yemens-coastguard?traffic_source=rss",
+   "fromSource": "Al Jazeera"
   }
  ],
  "analysis": {
-  "headline": "Access, readiness, and uncertainty across today's stories",
+  "headline": "Exposure, Operational Systems and Security",
   "paragraphs": [
-   "Several cyber reports describe weaknesses or suspicious activity affecting access to systems and data: CISA's catalog update, OAuth risks for AI agents, and breaches involving customer or booking information. Together, they suggest defenders should track both known exploited flaws and how access is granted and used.",
-   "The warfare and security stories also turn on operational conditions. Supplemental oxygen may expand MV-75 transit options, while the Sentinel account describes continuing cost uncertainty. Reports from Syria and Ukraine raise questions about force safety and the security environment, but the snippets leave many details open.",
-   "For analysts, the common thread is the gap between capability and control: technology can enable access, movement, or missions, while vulnerabilities and uncertainty complicate oversight. Watch for updates on remediation, program requirements, and mission implications; the supplied reports do not establish what happens next."
+   "Several top cyber stories describe attackers exploiting critical vulnerabilities, from FortiWeb and Oracle Database to VMware vCenter Server and ONLYOFFICE Workspace. The Drupal report also describes active exploitation that can expose restricted site data. Together, they make asset visibility and timely exposure checks central concerns for defenders.",
+   "The top items also point to questions beyond individual flaws: the exposure article stresses knowing what is actually at risk, while the OAuth report says static tokens may leave AI-agent workflows vulnerable to prompt injection. These accounts suggest defenders should examine both vulnerable systems and how credentials or automated workflows are used.",
+   "Operational technology and conflict appear alongside cyber risk: the French Navy has stood up a dedicated aerial drone squadron, and the supplied report says peacekeepers were killed by artillery fire that the Israeli military described as inadvertent. Analysts should distinguish stated claims from confirmed detail and watch how systems, access and operational context are described."
   ],
   "takeaways": [
-   "Prioritize applicable exploited vulnerabilities and scrutinize access pathways.",
-   "Treat reported operational benefits and program costs as subject to uncertainty.",
-   "Follow developments in the Syria mission and Ukraine-related security reporting."
+   "Verify which exposed systems are affected before prioritizing remediation.",
+   "Review static OAuth tokens and workflow execution intent.",
+   "Treat claims about operational incidents with careful attribution."
   ]
  },
  "health": [
@@ -774,7 +792,7 @@
    "name": "The Hacker News",
    "section": "cyber",
    "ok": true,
-   "n": 15
+   "n": 14
   },
   {
    "name": "The Record",
@@ -804,7 +822,7 @@
    "name": "Unit 42",
    "section": "cyber",
    "ok": true,
-   "n": 2
+   "n": 1
   },
   {
    "name": "Google Threat Intelligence",
@@ -816,7 +834,7 @@
    "name": "Microsoft Security",
    "section": "cyber",
    "ok": true,
-   "n": 1
+   "n": 0
   },
   {
    "name": "Schneier on Security",
@@ -828,25 +846,25 @@
    "name": "War on the Rocks",
    "section": "warfare",
    "ok": true,
-   "n": 4
+   "n": 3
   },
   {
    "name": "The War Zone",
    "section": "warfare",
    "ok": true,
-   "n": 8
+   "n": 6
   },
   {
    "name": "Breaking Defense",
    "section": "warfare",
    "ok": true,
-   "n": 8
+   "n": 4
   },
   {
    "name": "Defense One",
    "section": "warfare",
    "ok": true,
-   "n": 2
+   "n": 3
   },
   {
    "name": "Defense News",
@@ -858,7 +876,7 @@
    "name": "Naval News",
    "section": "warfare",
    "ok": true,
-   "n": 6
+   "n": 7
   },
   {
    "name": "Bellingcat",
@@ -894,13 +912,13 @@
    "name": "Atlantic Council",
    "section": "geo",
    "ok": true,
-   "n": 5
+   "n": 2
   },
   {
    "name": "Foreign Policy",
    "section": "geo",
    "ok": true,
-   "n": 4
+   "n": 2
   },
   {
    "name": "SpaceNews",
@@ -918,31 +936,31 @@
    "name": "The Diplomat",
    "section": "geo",
    "ok": true,
-   "n": 9
+   "n": 7
   },
   {
    "name": "SatNews",
    "section": "geo",
    "ok": true,
-   "n": 9
+   "n": 7
   },
   {
    "name": "BBC World",
    "section": "geo",
    "ok": true,
-   "n": 10
+   "n": 6
   },
   {
    "name": "Al Jazeera",
    "section": "geo",
    "ok": true,
-   "n": 12
+   "n": 5
   },
   {
    "name": "DW",
    "section": "geo",
    "ok": true,
-   "n": 7
+   "n": 6
   }
  ]
 }
