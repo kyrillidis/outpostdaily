@@ -1,30 +1,25 @@
 {
- "updated": "2026-12-17T02:24:42.160Z",
+ "updated": "2026-12-17T08:40:10.018Z",
  "health": [
+  {
+   "name": "CISA Advisories",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "n": 0
+  },
   {
    "name": "Krebs on Security",
    "ok": true,
    "n": 0
   },
   {
-   "name": "MarketWatch",
+   "name": "The Record",
    "ok": true,
-   "n": 10
-  },
-  {
-   "name": "BleepingComputer",
-   "ok": true,
-   "n": 5
-  },
-  {
-   "name": "Al Jazeera",
-   "ok": true,
-   "n": 8
-  },
-  {
-   "name": "X cyber",
-   "ok": false,
-   "error": "HTTP 402"
+   "n": 0
   },
   {
    "name": "The DFIR Report",
@@ -32,9 +27,29 @@
    "n": 0
   },
   {
+   "name": "X cyber",
+   "ok": false,
+   "error": "HTTP 402"
+  },
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "n": 4
+  },
+  {
+   "name": "MarketWatch",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "n": 3
+  },
+  {
    "name": "BBC World",
    "ok": true,
-   "n": 2
+   "n": 3
   },
   {
    "name": "Hackread",
@@ -42,14 +57,9 @@
    "n": 0
   },
   {
-   "name": "The Hacker News",
+   "name": "Dark Reading",
    "ok": true,
-   "n": 0
-  },
-  {
-   "name": "CISA Advisories",
-   "ok": true,
-   "n": 0
+   "n": 1
   },
   {
    "name": "Daily Dark Web",
@@ -59,7 +69,7 @@
   {
    "name": "SecurityWeek",
    "ok": true,
-   "n": 0
+   "n": 1
   },
   {
    "name": "Security Affairs",
@@ -67,14 +77,9 @@
    "n": 1
   },
   {
-   "name": "Dark Reading",
-   "ok": true,
-   "n": 2
-  },
-  {
    "name": "DarkForums",
-   "ok": true,
-   "n": 7
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "name": "BreachForums",
@@ -84,12 +89,7 @@
   {
    "name": "SOCRadar blog",
    "ok": true,
-   "n": 0
-  },
-  {
-   "name": "The Record",
-   "ok": false,
-   "error": "HTTP 520"
+   "n": 2
   },
   {
    "name": "X redteam",
@@ -118,6 +118,160 @@
   }
  ],
  "items": [
+  {
+   "id": "nb08b03fb37",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
+   "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
+   "published": "2026-12-17T08:35:06.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nbd7f6a6b68",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "SOCRadar blog",
+   "title": "Redis GitHub Breach: Hijacked Accounts Dump CI Secrets",
+   "url": "https://socradar.io/blog/redis-github-breach-ci-secrets/",
+   "published": "2026-12-17T08:20:06.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "ndfbb9f6aba",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "SOCRadar blog",
+   "title": "FortiWeb, Cisco ASA and SAP NetWeaver Flaws Exploited in the Wild",
+   "url": "https://socradar.io/blog/fortiweb-cisco-asa-sap-netweaver-flaws-exploited/",
+   "published": "2026-12-17T08:18:59.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n13cb8a387c",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+   "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+   "published": "2026-12-17T08:01:26.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nb17fb600fa",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+   "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-17T07:58:48.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n8893c90bdb",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Gaza live: Severe storms continue to batter Gaza amid Israeli blockade",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/gaza-live-severe-storms-continue-to-batter-gaza-amid-israeli-blockade?traffic_source=rss",
+   "published": "2026-12-17T07:49:26.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n59e18d8536",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Death toll rises to 33 in India coal mine explosion",
+   "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion?traffic_source=rss",
+   "published": "2026-12-17T07:29:23.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nd8320cc8fc",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+   "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+   "published": "2026-12-17T07:14:15.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n2ec68ca38f",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Security Affairs",
+   "title": "U.S. CISA adds a record-breaking 22 vulnerabilities to its Known Exploited Vulnerabilities catalog",
+   "url": "https://securityaffairs.com/205774/security/u-s-cisa-adds-a-record-breaking-22-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog.html",
+   "published": "2026-12-17T07:06:58.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nabbda4a40d",
+   "kind": "news",
+   "group": "cyber",
+   "source": "Dark Reading",
+   "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+   "published": "2026-12-17T06:00:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ncb1ce8fc09",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Why are the Houthis targeting Yemen’s coastguard?",
+   "url": "https://www.aljazeera.com/news/2026/12/17/why-are-the-houthis-targeting-yemens-coastguard?traffic_source=rss",
+   "published": "2026-12-17T05:40:54.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ne46542bc36",
+   "kind": "news",
+   "group": "cyber",
+   "source": "SecurityWeek",
+   "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+   "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+   "published": "2026-12-17T05:31:30.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nbd106659f9",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+   "published": "2026-12-17T05:16:22.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n07c7419b65",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+   "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-17T05:13:55.000Z",
+   "severity": "normal",
+   "verified": true
+  },
   {
    "id": "n25817a02b5",
    "kind": "news",
@@ -1699,72 +1853,6 @@
    "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
    "published": "2026-12-14T08:44:29.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "ne2d1f4719a",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Even the dead are not safe from settlers as Palestinian cemeteries attacked",
-   "url": "https://www.aljazeera.com/news/2026/12/14/even-the-dead-are-not-safe-from-settlers-as-palestinian-cemeteries-attacked?traffic_source=rss",
-   "published": "2026-12-14T08:34:18.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n3e56e12bb5",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-   "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-   "published": "2026-12-14T07:57:25.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nfcb3a3aec3",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Security Affairs",
-   "title": "NemesIIS Exploitation Hits 96 Organizations, Including US Government",
-   "url": "https://securityaffairs.com/205454/hacking/nemesiis-exploitation-hits-96-organizations-including-us-government.html",
-   "published": "2026-12-14T07:54:59.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n42c9ac6e16",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
-   "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-   "published": "2026-12-14T07:48:35.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "nbb5c4f92b3",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "SOCRadar blog",
-   "title": "Adobe, IHG, Israeli Air Defense, Vexy RaaS, Houston ISD, Taiwan SCADA, and Drone Spoofing Tool",
-   "url": "https://socradar.io/blog/adobe-ihg-israeli-air-defense-vexy-raas/",
-   "published": "2026-12-14T07:42:59.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n68e0d30f66",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "Trump to host new Israeli PM in Florida next week",
-   "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-14T05:17:58.000Z",
    "severity": "normal",
    "verified": true
   }
