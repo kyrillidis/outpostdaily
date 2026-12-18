@@ -1,48 +1,8 @@
 {
- "updated": "2026-12-18T02:13:01.320Z",
+ "updated": "2026-12-18T08:14:00.362Z",
  "health": [
   {
    "name": "CISA Advisories",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "BleepingComputer",
-   "ok": true,
-   "n": 1
-  },
-  {
-   "name": "Krebs on Security",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "MarketWatch",
-   "ok": true,
-   "n": 10
-  },
-  {
-   "name": "The Hacker News",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "The DFIR Report",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "BBC World",
-   "ok": true,
-   "n": 4
-  },
-  {
-   "name": "Al Jazeera",
-   "ok": true,
-   "n": 5
-  },
-  {
-   "name": "The Record",
    "ok": true,
    "n": 0
   },
@@ -52,12 +12,47 @@
    "error": "HTTP 402"
   },
   {
-   "name": "Hackread",
+   "name": "The Record",
    "ok": true,
-   "n": 2
+   "n": 0
   },
   {
-   "name": "SecurityWeek",
+   "name": "BleepingComputer",
+   "ok": true,
+   "n": 1
+  },
+  {
+   "name": "MarketWatch",
+   "ok": true,
+   "n": 1
+  },
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "n": 6
+  },
+  {
+   "name": "The DFIR Report",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "BBC World",
+   "ok": true,
+   "n": 1
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "n": 5
+  },
+  {
+   "name": "Hackread",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "Krebs on Security",
    "ok": true,
    "n": 0
   },
@@ -67,9 +62,24 @@
    "n": 0
   },
   {
+   "name": "Dark Reading",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": true,
+   "n": 0
+  },
+  {
    "name": "Security Affairs",
    "ok": true,
-   "n": 2
+   "n": 0
+  },
+  {
+   "name": "DarkForums",
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "name": "BreachForums",
@@ -77,19 +87,9 @@
    "n": 0
   },
   {
-   "name": "DarkForums",
-   "ok": true,
-   "n": 7
-  },
-  {
    "name": "SOCRadar blog",
    "ok": true,
    "n": 0
-  },
-  {
-   "name": "Dark Reading",
-   "ok": true,
-   "n": 2
   },
   {
    "name": "X redteam",
@@ -118,6 +118,149 @@
   }
  ],
  "items": [
+  {
+   "id": "nd188e5713e",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "1password links November security breach to fake job interview",
+   "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+   "published": "2026-12-18T08:13:51.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n3cc25eb2ff",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Qatar continuing mediation efforts between US and Iran, prime minister says",
+   "url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says?traffic_source=rss",
+   "published": "2026-12-18T07:57:35.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n956f94d92a",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "UN envoys demand accountability over Israeli killing of peacekeepers",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
+   "published": "2026-12-18T07:49:13.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "na39a6a71f2",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Real Madrid advance to Copa del Rey last-16 as Vinicius Jr strikes",
+   "url": "https://www.aljazeera.com/sports/2026/12/18/real-madrid-copa-del-rey-avila-vinicius-dumfries-espi-football?traffic_source=rss",
+   "published": "2026-12-18T07:31:21.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n9ad70d0ba1",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Israel’s Defence Minister Lieberman to meet Board of Peace: How will it go?",
+   "url": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go?traffic_source=rss",
+   "published": "2026-12-18T07:30:34.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nebe84aae75",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "US military strike on boat in the Caribbean kills three people",
+   "url": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss",
+   "published": "2026-12-18T07:23:53.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n131a5e9c10",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Death toll from India coal mine explosion rises to 42",
+   "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss",
+   "published": "2026-12-18T06:40:21.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n1cd8a463c6",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+   "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+   "published": "2026-12-18T06:04:58.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n2621a25523",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+   "published": "2026-12-18T06:00:54.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ne20f692d93",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "published": "2026-12-18T05:21:43.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n7ad7d1ad5b",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+   "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+   "published": "2026-12-18T05:21:26.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n559a1aa04f",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+   "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+   "published": "2026-12-18T05:18:19.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n2818a49541",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+   "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-18T05:18:13.000Z",
+   "severity": "high",
+   "verified": true
+  },
   {
    "id": "n465069b8eb",
    "kind": "news",
@@ -2590,94 +2733,6 @@
    "title": "Trump talks up fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
    "url": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
    "published": "2026-12-15T21:24:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n4941ee6ec4",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Barnes & Noble discloses data breach exposing customer info",
-   "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
-   "published": "2026-12-15T07:29:12.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n53a0057707",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Full speech: Putin tells G20 Ukraine war was not an ‘invasion’",
-   "url": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion?traffic_source=rss",
-   "published": "2026-12-15T07:03:02.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n81177c87d1",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "G20 summit opens with leaders divided on Ukraine war, international trade",
-   "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss",
-   "published": "2026-12-15T05:57:44.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n172699a935",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "91-year-old Greek woman evicted from Athens home by Israeli owner",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/91-year-old-greek-woman-evicted-from-athens-home-by-israeli-owner?traffic_source=rss",
-   "published": "2026-12-15T04:26:05.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n7c48e45ff8",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-   "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-15T04:15:13.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n672b9085e0",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Israeli forces arrest Al Jazeera correspondent in occupied West Bank",
-   "url": "https://www.aljazeera.com/news/2026/12/15/israeli-forces-arrest-al-jazeera-correspondent-in-occupied-west-bank?traffic_source=rss",
-   "published": "2026-12-15T04:05:36.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n485cbca9af",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "Guterres laments deepening conflict and division in farewell to United Nations",
-   "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-15T02:18:29.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n9cd5b2eed5",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
-   "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-   "published": "2026-12-15T02:15:00.000Z",
    "severity": "normal",
    "verified": true
   }
