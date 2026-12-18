@@ -1,9 +1,30 @@
 {
  "date": "2026-12-18",
  "edition": 277,
- "compiled": "2026-12-18T19:23:31.774Z",
+ "compiled": "2026-12-18T22:57:10.879Z",
  "model": "gpt-6-luna",
  "items": [
+  {
+   "id": "a9ddf10af1",
+   "section": "cyber",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+   "snippet": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\"> <p>CISA has added 10 new vulnerabilities to its <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p> <ul> <li><a href=\"https://www.cve.org/CVERecord",
+   "published": "2026-12-18T12:00:00.000Z",
+   "also": [],
+   "score": 1.67,
+   "t": "2026-12-18",
+   "summary": "CISA added 10 vulnerabilities to its Known Exploited Vulnerabilities Catalog.",
+   "why": "Check systems for the listed vulnerabilities and prioritize appropriate remediation.",
+   "tags": [
+    "CISA",
+    "vulnerabilities",
+    "catalog"
+   ],
+   "ai": true
+  },
   {
    "id": "d188e5713e",
    "section": "cyber",
@@ -19,7 +40,7 @@
      "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"
     }
    ],
-   "score": 1.72,
+   "score": 1.64,
    "image": "/img/news/d188e5713e.webp",
    "t": "2026-12-18",
    "summary": "1Password says attackers behind its November breach first infected a developer's personal computer with malware through a fake job interview.",
@@ -28,6 +49,93 @@
     "fake job interview",
     "malware",
     "personal computer"
+   ],
+   "ai": true
+  },
+  {
+   "id": "f2bf7c7ca8",
+   "section": "cyber",
+   "source": "BleepingComputer",
+   "weight": 0.6,
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "snippet": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+   "published": "2026-12-18T22:41:27.000Z",
+   "also": [],
+   "score": 1.59,
+   "image": "/img/news/f2bf7c7ca8.webp",
+   "t": "2026-12-18",
+   "summary": "Quest Diagnostics confirmed a breach exposed personal and medical information of approximately 2.45 million people.",
+   "why": "Review exposure of sensitive health data and relevant incident response procedures.",
+   "tags": [
+    "data breach",
+    "health data"
+   ],
+   "ai": true
+  },
+  {
+   "id": "96d4e41f6a",
+   "section": "cyber",
+   "source": "BleepingComputer",
+   "weight": 0.6,
+   "title": "FreshBooks takes accounting platform offline after security threat",
+   "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+   "snippet": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+   "published": "2026-12-18T21:11:31.000Z",
+   "also": [],
+   "score": 1.56,
+   "image": "/img/news/96d4e41f6a.webp",
+   "t": "2026-12-18",
+   "summary": "FreshBooks took its accounting platform offline after detecting a security threat; customers could not access accounts for more than 24 hours.",
+   "why": "Check continuity plans for services that may be taken offline during a security response.",
+   "tags": [
+    "FreshBooks",
+    "outage",
+    "security threat"
+   ],
+   "ai": true
+  },
+  {
+   "id": "8e65929329",
+   "section": "cyber",
+   "source": "BleepingComputer",
+   "weight": 0.6,
+   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+   "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+   "snippet": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+   "published": "2026-12-18T20:12:09.000Z",
+   "also": [],
+   "score": 1.54,
+   "image": "/img/news/8e65929329.webp",
+   "t": "2026-12-18",
+   "summary": "Cyberattacks disrupted operations at two Polish energy firms and may have compromised data.",
+   "why": "Review operational resilience and data protection for energy services.",
+   "tags": [
+    "cyberattacks",
+    "energy",
+    "operations"
+   ],
+   "ai": true
+  },
+  {
+   "id": "80944e86e4",
+   "section": "cyber",
+   "source": "BleepingComputer",
+   "weight": 0.6,
+   "title": "Side-channel attack could leak 1Password vault data to any site",
+   "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+   "snippet": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+   "published": "2026-12-18T19:54:51.000Z",
+   "also": [],
+   "score": 1.54,
+   "image": "/img/news/80944e86e4.webp",
+   "t": "2026-12-18",
+   "summary": "A vulnerability in the 1Password browser extension's default configuration could expose personal and payment data to websites when a vault is unlocked.",
+   "why": "Check extension exposure and avoid browsing untrusted sites while a password vault is unlocked.",
+   "tags": [
+    "1Password",
+    "browser extension",
+    "vault"
    ],
    "ai": true
   },
@@ -41,7 +149,7 @@
    "snippet": "Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them. The post The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement appeared first on Unit 42 .",
    "published": "2026-12-18T15:00:21.000Z",
    "also": [],
-   "score": 1.61,
+   "score": 1.53,
    "image": "/img/news/c5f88e5ab2.webp",
    "t": "2026-12-18",
    "summary": "Unit 42 describes Com-affiliated attackers hijacking enterprise identities for cloud lateral movement and extortion, and discusses how defenders can detect them.",
@@ -63,7 +171,7 @@
    "snippet": "Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.",
    "published": "2026-12-18T18:32:00.000Z",
    "also": [],
-   "score": 1.58,
+   "score": 1.51,
    "image": "/img/news/842f889b3c.webp",
    "t": "2026-12-18",
    "summary": "The Record reports that Italy’s proposed law would restrict social media use for children aged 13 or younger, joining countries that have enacted bans.",
@@ -85,7 +193,7 @@
    "snippet": "The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced. The post Accelerating the transition to stronger cryptography appeared first on Microsoft Security Blog .",
    "published": "2026-12-18T17:00:00.000Z",
    "also": [],
-   "score": 1.55,
+   "score": 1.48,
    "image": "/img/news/715f3b40e6.webp",
    "t": "2026-12-18",
    "summary": "Microsoft Security describes the move to post-quantum cryptography as a consequential security transition.",
@@ -106,7 +214,7 @@
    "snippet": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. The post MDASH helps teams strengthen cryptography in source code appeared first on Microsoft Security Blog .",
    "published": "2026-12-18T17:00:00.000Z",
    "also": [],
-   "score": 1.55,
+   "score": 1.48,
    "image": "/img/news/4794266699.webp",
    "t": "2026-12-18",
    "summary": "Microsoft Security says MDASH detects cryptography in source code to help teams assess security impact and plan a post-quantum transition.",
@@ -119,112 +227,67 @@
    "ai": true
   },
   {
-   "id": "92642746f4",
-   "section": "cyber",
-   "source": "The Record",
+   "id": "a069867468",
+   "section": "warfare",
+   "source": "The War Zone",
    "weight": 0.6,
-   "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
-   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-   "snippet": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.",
-   "published": "2026-12-18T15:22:00.000Z",
+   "title": "Swarm-Zapping High-Power Microwave Weapon To Make First U.S. Base Deployment",
+   "url": "https://www.twz.com/news-features/swarm-zapping-high-power-microwave-weapon-to-make-first-u-s-base-deployment",
+   "snippet": "Epirus' Leonidas high-power microwave counter-drone system is finally making its operational stateside debut. The post Swarm-Zapping High-Power Microwave Weapon To Make First U.S. Base Deployment appeared first on TWZ .",
+   "published": "2026-12-18T21:39:15.000Z",
    "also": [],
-   "score": 1.52,
-   "image": "/img/news/92642746f4.webp",
+   "score": 1.57,
+   "image": "/img/news/a069867468.webp",
    "t": "2026-12-18",
-   "summary": "The Record reports that Britain’s data protection watchdog reprimanded HMRC over failure to patch an easily exploitable WebLogic vulnerability.",
-   "why": "Check WebLogic systems for the cited vulnerability and verify patching.",
+   "summary": "Epirus' Leonidas high-power microwave counter-drone system is making its operational stateside debut.",
+   "why": "Its deployment highlights high-power microwave systems as a counter-drone technology.",
    "tags": [
-    "WebLogic",
-    "vulnerability",
-    "patching"
+    "high-power microwave",
+    "counter-drone"
    ],
    "ai": true
   },
   {
-   "id": "cd999295a3",
-   "section": "cyber",
-   "source": "The Record",
+   "id": "88fb963264",
+   "section": "warfare",
+   "source": "War on the Rocks",
    "weight": 0.6,
-   "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
-   "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
-   "snippet": "Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach.",
-   "published": "2026-12-18T15:21:00.000Z",
+   "title": "2026 Closes with Summits, Ceasefires, and Risks",
+   "url": "https://warontherocks.com/2026-closes-with-summits-ceasefires-and-risks/",
+   "snippet": "Welcome to The Adversarial. Every other week, we’ll provide you with expert analysis on America’s greatest challengers: China, Russia, Iran, North Korea, and jihadists. Read more below.***IranIran and the United States continue to trade low-level attacks in and around the Strait of Hormuz, including an attempted Irania",
+   "published": "2026-12-18T20:15:51.000Z",
    "also": [],
-   "score": 1.52,
-   "image": "/img/news/cd999295a3.webp",
+   "score": 1.54,
+   "image": "/img/news/88fb963264.webp",
    "t": "2026-12-18",
-   "summary": "The Record says Orlen reported a disruptive cyberattack and Tauron said it was investigating a data breach.",
-   "why": "Energy operators should review service continuity and investigate possible data exposure.",
+   "summary": "The article previews analysis of challenges including China, Russia, Iran, North Korea, and jihadists; it says Iran and the United States continue low-level attacks.",
+   "why": "The item points to ongoing security risks and the value of tracking adversarial activity.",
    "tags": [
-    "energy",
-    "cyberattack",
-    "data breach"
+    "Iran",
+    "United States",
+    "attacks"
    ],
    "ai": true
   },
   {
-   "id": "21ab7510fa",
-   "section": "cyber",
-   "source": "BleepingComputer",
+   "id": "d82a60de75",
+   "section": "warfare",
+   "source": "Breaking Defense",
    "weight": 0.6,
-   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-   "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-   "snippet": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
-   "published": "2026-12-18T15:00:10.000Z",
+   "title": "From the departure of two top Army leaders to a new campaign plan: 2026 in review",
+   "url": "https://breakingdefense.com/2026/12/from-the-departure-of-two-top-army-leaders-to-a-new-campaign-plan-2026-in-review/",
+   "snippet": "The Army had an eventful 2026, marked by leadership shakeups, efforts to modernize Arctic warfare and develop lower-cost munitions, and a strategic shift toward more centralized guidance under acting Chief of Staff Gen. Christopher LaNeve.",
+   "published": "2026-12-18T20:00:00.000Z",
    "also": [],
-   "score": 1.51,
-   "image": "/img/news/21ab7510fa.webp",
+   "score": 1.54,
+   "image": "/img/news/d82a60de75.webp",
    "t": "2026-12-18",
-   "summary": "Anaconda warns that chatbots may violate company policies, disclose sensitive information, or create regulatory risks, and argues for testing and updated guardrails.",
-   "why": "Test chatbot security and keep guardrails updated to reduce disclosure and policy risks.",
+   "summary": "The Army's 2026 included leadership changes, Arctic warfare modernization, lower-cost munitions efforts, and a shift toward more centralized guidance.",
+   "why": "These priorities indicate changes in military modernization and planning.",
    "tags": [
-    "chatbots",
-    "guardrails",
-    "sensitive information"
-   ],
-   "ai": true
-  },
-  {
-   "id": "f0c924e34c",
-   "section": "cyber",
-   "source": "The Record",
-   "weight": 0.6,
-   "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
-   "url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
-   "snippet": "In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to “lure targets into fraudulent employment interviews and ‘code review tests’ that surreptitiously installed malware on victims' computers” since July.",
-   "published": "2026-12-18T14:20:00.000Z",
-   "also": [],
-   "score": 1.49,
-   "image": "/img/news/f0c924e34c.webp",
-   "t": "2026-12-18",
-   "summary": "The FBI says TraderTraitor used the fake CITA Lab company to lure targets into interviews and code review tests that installed malware.",
-   "why": "Check hiring and code-review workflows for unexpected requests or software, and alert staff to this tactic.",
-   "tags": [
-    "CITA Lab",
-    "malware",
-    "code review"
-   ],
-   "ai": true
-  },
-  {
-   "id": "3f7cfb7c7d",
-   "section": "cyber",
-   "source": "The Hacker News",
-   "weight": 0.5,
-   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-   "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-   "snippet": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust ag",
-   "published": "2026-12-18T17:45:31.000Z",
-   "also": [],
-   "score": 1.47,
-   "image": "/img/news/3f7cfb7c7d.webp",
-   "t": "2026-12-18",
-   "summary": "The Hacker News reports that ClickFix lures on compromised WordPress sites are being used to deliver a Rust-based SUOMIRAT backdoor.",
-   "why": "Check for ClickFix lures and suspicious loader DLL delivery paths.",
-   "tags": [
-    "SUOMIRAT",
-    "ClickFix",
-    "WordPress"
+    "Arctic warfare",
+    "munitions",
+    "Army"
    ],
    "ai": true
   },
@@ -238,7 +301,7 @@
    "snippet": "The German-designed GMF140 would be more heavily armed than the canceled Constellation class and far more so than the new FF(X). The post German Bid To Sell The U.S. Navy New Frigates Expands With Tampa Shipyard Plan appeared first on TWZ .",
    "published": "2026-12-18T18:59:12.000Z",
    "also": [],
-   "score": 1.59,
+   "score": 1.52,
    "image": "/img/news/9d7b8ce49e.webp",
    "t": "2026-12-18",
    "summary": "The War Zone reports that a German-designed GMF140 frigate proposal would be more heavily armed than the canceled Constellation class and new FF(X).",
@@ -247,28 +310,6 @@
     "GMF140",
     "frigates",
     "Tampa"
-   ],
-   "ai": true
-  },
-  {
-   "id": "f07fdc86c0",
-   "section": "warfare",
-   "source": "Breaking Defense",
-   "weight": 0.6,
-   "title": "To build drones for the front lines, you have to go to the front lines",
-   "url": "https://breakingdefense.com/2026/12/to-build-drones-for-the-front-lines-you-have-to-go-to-the-front-lines/",
-   "snippet": "[Sponsored] “The Ukrainians were laughing at us and saying, ‘You guys are waiting for GPS and it doesn’t exist here.’”",
-   "published": "2026-12-18T18:40:44.000Z",
-   "also": [],
-   "score": 1.59,
-   "image": "/img/news/f07fdc86c0.webp",
-   "t": "2026-12-18",
-   "summary": "A sponsored Breaking Defense article quotes Ukrainians saying GPS may not be available where drones are built for front-line use.",
-   "why": "The quote highlights the operational relevance of drone design when GPS is unavailable.",
-   "tags": [
-    "drones",
-    "GPS",
-    "front lines"
    ],
    "ai": true
   },
@@ -282,7 +323,7 @@
    "snippet": "This was the fourth Ukrainian attack on the bridge in just over a month with just the railway span still standing. The post Ukraine Makes Another Run At Dropping Russia’s Kerch Bridge Rail Span appeared first on TWZ .",
    "published": "2026-12-18T17:29:09.000Z",
    "also": [],
-   "score": 1.56,
+   "score": 1.49,
    "image": "/img/news/688c427583.webp",
    "t": "2026-12-18",
    "summary": "The War Zone reports another Ukrainian attack on the Kerch Bridge rail span, which it says was the fourth in just over a month.",
@@ -304,7 +345,7 @@
    "snippet": "GM Defense will produce “precision-engineered components essential to Tomahawk’s long-range strike capabilities,” Raytheon’s parent company RTX stated in a news release.",
    "published": "2026-12-18T16:35:00.000Z",
    "also": [],
-   "score": 1.54,
+   "score": 1.47,
    "image": "/img/news/ffe4c94733.webp",
    "t": "2026-12-18",
    "summary": "Breaking Defense reports that GM Defense will make components for Tomahawk’s long-range strike capabilities, according to RTX.",
@@ -326,7 +367,7 @@
    "snippet": "“The Israeli ATMOS was the only tender that met the military capability requirements for a Finnish Navy coastal artillery system,” Defense Minister Antti Häkkänen said.",
    "published": "2026-12-18T15:51:34.000Z",
    "also": [],
-   "score": 1.53,
+   "score": 1.45,
    "image": "/img/news/449fba0711.webp",
    "t": "2026-12-18",
    "summary": "Breaking Defense reports that Finland’s Navy selected Israeli ATMOS artillery for a coastal artillery system.",
@@ -339,68 +380,24 @@
    "ai": true
   },
   {
-   "id": "26f478ec1f",
+   "id": "f07fdc86c0",
    "section": "warfare",
    "source": "Breaking Defense",
    "weight": 0.6,
-   "title": "Brazil to buy 16 more Gripens in $2.1B deal",
-   "url": "https://breakingdefense.com/2026/12/brazil-to-buy-16-more-gripens-in-2-1b-deal/",
-   "snippet": "The new contract amendment boosts Brazil’s total Gripen order to 52 fighters, with deliveries now set to extend until 2036.",
-   "published": "2026-12-18T14:16:29.000Z",
+   "title": "To build drones for the front lines, you have to go to the front lines",
+   "url": "https://breakingdefense.com/2026/12/to-build-drones-for-the-front-lines-you-have-to-go-to-the-front-lines/",
+   "snippet": "[Sponsored] “The Ukrainians were laughing at us and saying, ‘You guys are waiting for GPS and it doesn’t exist here.’”",
+   "published": "2026-12-18T15:39:00.000Z",
    "also": [],
-   "score": 1.49,
-   "image": "/img/news/26f478ec1f.webp",
+   "score": 1.45,
+   "image": "/img/news/f07fdc86c0.webp",
    "t": "2026-12-18",
-   "summary": "Brazil's contract amendment adds 16 Gripens, bringing its total order to 52 fighters, with deliveries extending until 2036.",
-   "why": "The expanded order and delivery timeline are relevant to Brazil's fighter fleet planning.",
+   "summary": "A sponsored Breaking Defense article quotes Ukrainians saying GPS may not be available where drones are built for front-line use.",
+   "why": "The quote highlights the operational relevance of drone design when GPS is unavailable.",
    "tags": [
-    "Brazil",
-    "Gripens",
-    "fighters"
-   ],
-   "ai": true
-  },
-  {
-   "id": "fdd108656d",
-   "section": "warfare",
-   "source": "Breaking Defense",
-   "weight": 0.6,
-   "title": "From Colombia’s cocaine-dulling gasoline experiment to ITAR-free weapons: 2026 in review",
-   "url": "https://breakingdefense.com/2026/12/from-colombias-cocaine-dulling-gasoline-experiment-to-itar-free-weapons-2026-in-review/",
-   "snippet": "US defense and foreign policy officials had a busy year while also dealing with some more under-the-radar topics, like new weapons testing along the border with Mexico and questions about the drone demand signal.",
-   "published": "2026-12-18T14:00:00.000Z",
-   "also": [],
-   "score": 1.49,
-   "image": "/img/news/fdd108656d.webp",
-   "t": "2026-12-18",
-   "summary": "A year-in-review article describes U.S. defense and foreign policy topics, including weapons testing along the Mexico border and drone demand.",
-   "why": "The topics highlight weapons testing and drone demand as areas of operational and policy interest.",
-   "tags": [
-    "weapons testing",
     "drones",
-    "U.S. defense"
-   ],
-   "ai": true
-  },
-  {
-   "id": "693c20fc88",
-   "section": "warfare",
-   "source": "Defense News",
-   "weight": 0.5,
-   "title": "Ukraine unveils rifle sight that lets soldiers see around corners",
-   "url": "https://www.defensenews.com/industry/techwatch/2026/12/18/ukraine-unveils-rifle-sight-that-lets-soldiers-see-around-corners/",
-   "snippet": "A weapons project backed by Ukraine’s Ministry of Defense unveiled a new smart sighting system this week.",
-   "published": "2026-12-18T17:57:06.000Z",
-   "also": [],
-   "score": 1.47,
-   "image": "/img/news/693c20fc88.webp",
-   "t": "2026-12-18",
-   "summary": "Defense News reports that a project backed by Ukraine’s Ministry of Defense unveiled a smart sighting system that lets soldiers see around corners.",
-   "why": "The sighting system is intended to support observation around obstacles.",
-   "tags": [
-    "Ukraine",
-    "rifle sight",
-    "sighting system"
+    "GPS",
+    "front lines"
    ],
    "ai": true
   },
@@ -412,7 +409,7 @@
    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
    "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss",
    "snippet": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-   "published": "2026-12-18T18:22:59.000Z",
+   "published": "2026-12-18T21:45:15.000Z",
    "also": [
     {
      "source": "DW",
@@ -432,6 +429,94 @@
    "ai": true
   },
   {
+   "id": "68def3120c",
+   "section": "geo",
+   "source": "Atlantic Council",
+   "weight": 0.6,
+   "title": "Slovakia’s national interests could bring it closer to Ukraine",
+   "url": "https://www.atlanticcouncil.org/dispatches/slovakias-national-interests-could-bring-it-closer-to-ukraine/",
+   "snippet": "Despite Bratislava’s overtures to Moscow, Slovakia’s interests in prosperity for its eastern regions and energy security make a compelling case for closer ties with Kyiv. The post Slovakia’s national interests could bring it closer to Ukraine appeared first on Atlantic Council .",
+   "published": "2026-12-18T21:59:38.000Z",
+   "also": [],
+   "score": 1.58,
+   "image": "/img/news/68def3120c.webp",
+   "t": "2026-12-18",
+   "summary": "The article says Slovakia's eastern-region prosperity and energy security could support closer ties with Ukraine, despite overtures to Moscow.",
+   "why": "Energy security and regional prosperity may shape Slovakia's alignment with Ukraine.",
+   "tags": [
+    "Slovakia",
+    "Ukraine",
+    "energy security"
+   ],
+   "ai": true
+  },
+  {
+   "id": "ab1ea28e21",
+   "section": "geo",
+   "source": "Foreign Policy",
+   "weight": 0.6,
+   "title": "Is Japan Still a Pacifist Nation?",
+   "url": "https://foreignpolicy.com/2026/12/18/japan-national-security-defense-strategy-military-spending-takaichi/",
+   "snippet": "Tokyo approves a national security and defense strategy that aims to prepare the country for prolonged regional war.",
+   "published": "2026-12-18T20:57:46.000Z",
+   "also": [],
+   "score": 1.56,
+   "image": "/img/news/ab1ea28e21.webp",
+   "t": "2026-12-18",
+   "summary": "Tokyo approved a national security and defense strategy intended to prepare Japan for prolonged regional war.",
+   "why": "The strategy signals how Japan is preparing for regional conflict.",
+   "tags": [
+    "Japan",
+    "defense strategy",
+    "regional war"
+   ],
+   "ai": true
+  },
+  {
+   "id": "b658350ab0",
+   "section": "geo",
+   "source": "Foreign Policy",
+   "weight": 0.6,
+   "title": "What in the World?",
+   "url": "https://foreignpolicy.com/2026/12/18/news-quiz-israel-commission-inquiry-g20-taiwan-japan-agreement/",
+   "snippet": "Test yourself on the week of Dec. 12: Israel launches a commission of inquiry, world leaders attend the G-20 summit, and Taiwan signs an agreement with Japan.",
+   "published": "2026-12-18T19:03:28.000Z",
+   "also": [],
+   "score": 1.52,
+   "image": "/img/news/b658350ab0.webp",
+   "t": "2026-12-18",
+   "summary": "A quiz on the week of Dec. 12 covers an Israel inquiry, the G-20 summit, and an agreement between Taiwan and Japan.",
+   "why": "The topics offer a snapshot of current diplomatic and political developments.",
+   "tags": [
+    "Israel",
+    "G-20",
+    "Taiwan"
+   ],
+   "ai": true
+  },
+  {
+   "id": "47451513f4",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "China launches new remote sensing satellite",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss",
+   "snippet": "China launched a new remote sensing satellite which will be used primarily for land surveying and crop yield estimation.",
+   "published": "2026-12-18T22:02:14.000Z",
+   "also": [],
+   "score": 1.48,
+   "image": "/img/news/47451513f4.webp",
+   "t": "2026-12-18",
+   "summary": "China launched a remote sensing satellite intended primarily for land surveying and crop yield estimation.",
+   "why": "The satellite has geospatial uses in land surveying and agriculture.",
+   "tags": [
+    "China",
+    "remote sensing",
+    "satellite"
+   ],
+   "ai": true
+  },
+  {
    "id": "4cbecd2fbd",
    "section": "geo",
    "source": "BBC World",
@@ -441,7 +526,7 @@
    "snippet": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
    "published": "2026-12-18T16:25:48.000Z",
    "also": [],
-   "score": 1.54,
+   "score": 1.46,
    "image": "/img/news/4cbecd2fbd.webp",
    "t": "2026-12-18",
    "summary": "The BBC reports an explosion in hacking over the last two months, hitting services and big brands, and describes an AI tool as supercharging hacking.",
@@ -450,6 +535,28 @@
     "AI tool",
     "hacking",
     "services"
+   ],
+   "ai": true
+  },
+  {
+   "id": "3335c0ca92",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "Drones, arms exports: What’s in Japan’s new national security strategy?",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
+   "snippet": "On Friday, Japan approved revisions to its security strategy documents, including a sharp increase in defence spending.",
+   "published": "2026-12-18T20:47:45.000Z",
+   "also": [],
+   "score": 1.46,
+   "image": "/img/news/3335c0ca92.webp",
+   "t": "2026-12-18",
+   "summary": "Japan approved revisions to its security strategy documents, including a sharp increase in defense spending.",
+   "why": "The revisions connect defense priorities with increased spending.",
+   "tags": [
+    "Japan",
+    "security strategy",
+    "defense spending"
    ],
    "ai": true
   },
@@ -463,7 +570,7 @@
    "snippet": "The United States and South Korea can leverage a new strategic partnership to meet demand for nuclear energy around the world. The post The US-South Korean civil nuclear alliance appeared first on Atlantic Council .",
    "published": "2026-12-18T15:32:12.000Z",
    "also": [],
-   "score": 1.52,
+   "score": 1.45,
    "image": "/img/news/81861a4bbd.webp",
    "t": "2026-12-18",
    "summary": "The Atlantic Council says the United States and South Korea can use a strategic partnership to meet global demand for nuclear energy.",
@@ -474,117 +581,129 @@
     "nuclear energy"
    ],
    "ai": true
-  },
-  {
-   "id": "cbfd769bab",
-   "section": "geo",
-   "source": "Atlantic Council",
-   "weight": 0.6,
-   "title": "Yin quoted in South Shore Press on further chip legislation leading Beijing to reinstate export controls",
-   "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/yin-quoted-in-south-shore-press-on-further-chip-legislation-leading-beijing-to-reinstate-export-controls/",
-   "snippet": "Read the full article here The post Yin quoted in South Shore Press on further chip legislation leading Beijing to reinstate export controls appeared first on Atlantic Council .",
-   "published": "2026-12-18T15:30:33.000Z",
-   "also": [],
-   "score": 1.52,
-   "t": "2026-12-18",
-   "summary": "An Atlantic Council headline links further chip legislation with Beijing reinstating export controls.",
-   "why": "The headline points to a potential connection between chip legislation and export controls.",
-   "tags": [
-    "chip legislation",
-    "Beijing",
-    "export controls"
-   ],
-   "ai": true
-  },
-  {
-   "id": "092171e714",
-   "section": "geo",
-   "source": "Atlantic Council",
-   "weight": 0.6,
-   "title": "Nikoladze cited by ACAMS on Hezbollah’s financial footprint in Venezuela",
-   "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/nikoladze-cited-by-acams-on-hezbollahs-financial-footprint-in-venezuela/",
-   "snippet": "Read the full article here The post Nikoladze cited by ACAMS on Hezbollah’s financial footprint in Venezuela appeared first on Atlantic Council .",
-   "published": "2026-12-18T15:23:02.000Z",
-   "also": [],
-   "score": 1.52,
-   "t": "2026-12-18",
-   "summary": "An Atlantic Council headline says Hezbollah’s financial footprint in Venezuela was discussed in an ACAMS citation.",
-   "why": "The headline highlights a financial network with a geographic focus on Venezuela.",
-   "tags": [
-    "Hezbollah",
-    "financial footprint",
-    "Venezuela"
-   ],
-   "ai": true
-  },
-  {
-   "id": "13121e0b9f",
-   "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
-   "url": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
-   "snippet": "US opposition stalled a deal for UK to return the islands to Mauritius and lease back military base.",
-   "published": "2026-12-18T18:50:52.000Z",
-   "also": [],
-   "score": 1.49,
-   "image": "/img/news/13121e0b9f.webp",
-   "t": "2026-12-18",
-   "summary": "Al Jazeera reports that Mauritius agreed a roadmap with the UK over the Chagos Islands; US opposition had stalled a deal involving the islands and a military base leaseback.",
-   "why": "The roadmap concerns sovereignty and the location of a military base.",
-   "tags": [
-    "Chagos Islands",
-    "Mauritius",
-    "UK"
-   ],
-   "ai": true
-  },
-  {
-   "id": "eb137fd8d0",
-   "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Protesters rally outside Israeli Embassy in Kathmandu",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
-   "snippet": "Protesters gathered outside Israel’s embassy in Kathmandu after an Israeli artillery strike killed four Nepalese troops.",
-   "published": "2026-12-18T18:46:43.000Z",
-   "also": [],
-   "score": 1.49,
-   "image": "/img/news/eb137fd8d0.webp",
-   "t": "2026-12-18",
-   "summary": "Al Jazeera reports that protesters gathered outside Israel’s embassy in Kathmandu after an Israeli artillery strike killed four Nepalese troops.",
-   "why": "The report links a strike and its reported aftermath to a diplomatic site.",
-   "tags": [
-    "Kathmandu",
-    "Israel",
-    "protests"
-   ],
-   "ai": true
-  },
-  {
-   "id": "76f117db0c",
-   "section": "geo",
-   "source": "The Diplomat",
-   "weight": 0.5,
-   "title": "Missile Defense Lessons From the Iran War for the Pacific Theater",
-   "url": "https://thediplomat.com/2026/12/missile-defense-lessons-from-the-iran-war-for-the-pacific-theater/",
-   "snippet": "The early warning and missile defense networks of the U.S. and its allies are vulnerable to concerted mass missile attack in the Pacific.",
-   "published": "2026-12-18T18:19:00.000Z",
-   "also": [],
-   "score": 1.48,
-   "image": "/img/news/76f117db0c.webp",
-   "t": "2026-12-18",
-   "summary": "The Diplomat says US and allied early warning and missile defense networks are vulnerable to concerted mass missile attack in the Pacific.",
-   "why": "The assessment concerns the resilience of regional warning and missile defense networks.",
-   "tags": [
-    "missile defense",
-    "early warning",
-    "Pacific"
-   ],
-   "ai": true
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-152070",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "name": "Acronis Backup Improper Authorization Vulnerability",
+   "added": "2026-12-18",
+   "due": "2027-01-01",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 8.8,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
+  },
+  {
+   "cve": "CVE-2026-152079",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "name": "Acronis Backup OS Command Injection Vulnerability",
+   "added": "2026-12-18",
+   "due": "2027-01-01",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 8.8,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
+  },
+  {
+   "cve": "CVE-2026-146888",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab OS Command Injection Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 9,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
+  },
+  {
+   "cve": "CVE-2026-146879",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 6.5,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
+  },
+  {
+   "cve": "CVE-2026-146868",
+   "vendor": "Mitel",
+   "product": "MiCollab and MiVoice",
+   "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 9.9,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
+  },
+  {
+   "cve": "CVE-2026-146859",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab OS Command Injection Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 7.2,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859"
+  },
+  {
+   "cve": "CVE-2026-146857",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab SQL Injection Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 7.2,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857"
+  },
+  {
+   "cve": "CVE-2026-155117",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 7.8,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117"
+  },
+  {
+   "cve": "CVE-2026-155111",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 8.1,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
+  },
+  {
+   "cve": "CVE-2026-155112",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab OS Command Injection Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 8.8,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112"
+  },
   {
    "cve": "CVE-2026-151754",
    "vendor": "Barracuda Networks",
@@ -608,169 +727,50 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "cvss": 5.3,
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
-  },
-  {
-   "cve": "CVE-2026-133146",
-   "vendor": "Ping Identity",
-   "product": "PingAM",
-   "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-   "added": "2026-12-17",
-   "due": "2026-12-20",
-   "ransomware": false,
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "cvss": 9.5,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
-  },
-  {
-   "cve": "CVE-2022-32793",
-   "vendor": "Apple",
-   "product": "Multiple Products",
-   "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "cvss": 7.5,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
-  },
-  {
-   "cve": "CVE-2022-26771",
-   "vendor": "Apple",
-   "product": "Multiple Products",
-   "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "cvss": 7.8,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
-  },
-  {
-   "cve": "CVE-2024-3157",
-   "vendor": "Google",
-   "product": "Chromium",
-   "name": "Google Chromium Out-of-Bounds Write Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-30",
-   "ransomware": false,
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "cvss": 9.6,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
-  },
-  {
-   "cve": "CVE-2026-120017",
-   "vendor": "SAP",
-   "product": "NetWeaver AS ABAP and ABAP Platform",
-   "name": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "cvss": 10,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017"
-  },
-  {
-   "cve": "CVE-2025-29927",
-   "vendor": "Vercel",
-   "product": "Next.js",
-   "name": "Vercel Next.js Improper Authorization Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
-   "cvss": 9.1,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927"
-  },
-  {
-   "cve": "CVE-2026-86934",
-   "vendor": "Claris",
-   "product": "FileMaker Server",
-   "name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "cvss": 9.1,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934"
-  },
-  {
-   "cve": "CVE-2026-58072",
-   "vendor": "Veeam",
-   "product": "Service Provider Console",
-   "name": "Veeam Service Provider Console Path Traversal Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "cvss": 9,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072"
-  },
-  {
-   "cve": "CVE-2026-58073",
-   "vendor": "Veeam",
-   "product": "Service Provider Console",
-   "name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "cvss": 9.5,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073"
-  },
-  {
-   "cve": "CVE-2026-41225",
-   "vendor": "F5",
-   "product": "BIG-IP",
-   "name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "cvss": 8.6,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
   }
  ],
  "run_today": [
-  "Review identity and cloud activity for lateral movement or misuse.",
-  "Verify that WebLogic systems are patched for CVE-2017-10271.",
-  "Test chatbot controls for sensitive information disclosure and policy violations."
+  "Check systems against the vulnerabilities CISA added to its catalog.",
+  "Review handling and incident response for exposed personal and medical data.",
+  "Check 1Password browser-extension exposure, especially when a vault is unlocked."
  ],
  "learn": [
   {
    "domain": "cyber",
-   "term": "Cloud lateral movement",
-   "explainer": "Cloud lateral movement is movement between systems or resources in a cloud environment after access is gained. The Unit 42 item connects it with hijacked enterprise identities.",
-   "from_id": "c5f88e5ab2",
-   "from": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
-   "fromSource": "Unit 42"
+   "term": "Known Exploited Vulnerabilities Catalog",
+   "explainer": "CISA's catalog of known exploited vulnerabilities. The item reports that CISA added 10 vulnerabilities to it.",
+   "from_id": "a9ddf10af1",
+   "from": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+   "fromSource": "CISA Advisories"
   },
   {
    "domain": "warfare",
-   "term": "GPS",
-   "explainer": "GPS is a satellite-based navigation system. The drone report quotes Ukrainians saying it may not be available where they build drones for front-line use.",
-   "from_id": "f07fdc86c0",
-   "from": "https://breakingdefense.com/2026/12/to-build-drones-for-the-front-lines-you-have-to-go-to-the-front-lines/",
-   "fromSource": "Breaking Defense"
+   "term": "High-power microwave",
+   "explainer": "A type of technology used in a counter-drone system. The item identifies Epirus' Leonidas as a high-power microwave system.",
+   "from_id": "a069867468",
+   "from": "https://www.twz.com/news-features/swarm-zapping-high-power-microwave-weapon-to-make-first-u-s-base-deployment",
+   "fromSource": "The War Zone"
   },
   {
    "domain": "geo",
-   "term": "Chagos Islands",
-   "explainer": "The Chagos Islands are the subject of a reported roadmap between Mauritius and the UK. The report also mentions a military base leaseback in a stalled deal.",
-   "from_id": "13121e0b9f",
-   "from": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
-   "fromSource": "Al Jazeera"
+   "term": "Energy security",
+   "explainer": "A country's interest in securing energy. The item describes energy security as one of Slovakia's interests in considering closer ties with Ukraine.",
+   "from_id": "68def3120c",
+   "from": "https://www.atlanticcouncil.org/dispatches/slovakias-national-interests-could-bring-it-closer-to-ukraine/",
+   "fromSource": "Atlantic Council"
   }
  ],
  "analysis": {
-  "headline": "Identity, GPS, and Infrastructure in Focus",
+  "headline": "Security, resilience and strategic choices",
   "paragraphs": [
-   "The 1Password report adds a human entry point: the company says attackers first infected a developer’s personal computer through a fake job interview. Taken together, the stories suggest defenders should consider identity controls, endpoint exposure, and cloud activity as connected areas to review, without assuming one incident pattern explains another.",
-   "The frigate proposal and bridge attack report also put military platforms and infrastructure in view. Their operational details differ, and the bridge report says the extent of damage is unclear. Analysts should watch what the supplied accounts establish, distinguish reported claims from confirmed outcomes, and track how access, navigation, and infrastructure shape the stories."
+   "The cyber stories point to risks spanning known vulnerabilities, compromised data, service disruption and exposed browser-extension information. The top stories add a reported breach involving a developer's personal computer and a fake job interview. Together, they suggest defenders need to consider both technical weaknesses and how access to people or services can affect security.",
+   "Operational resilience also appears across domains. FreshBooks took its service offline after detecting a threat, while attacks on Polish energy firms disrupted operations. The reported bridge strike temporarily suspended train services, though Russia's transport ministry said the damage extent was unclear. These accounts underscore the importance of distinguishing confirmed disruption from uncertain impact.",
+   "Strategically, the items describe Slovakia's energy-security interests, Japan's defense planning, and a high-power microwave counter-drone system making its operational debut. These developments connect geography, national priorities and technology. Analysts should watch how stated interests and deployments develop, while avoiding conclusions beyond the limited reporting in the snippets."
   ],
   "takeaways": [
-   "Review cloud identity activity alongside endpoint exposure.",
-   "GPS availability may matter to front-line drone operations.",
-   "Treat reported infrastructure damage cautiously where its extent is unclear."
+   "Prioritize vulnerability review, data protection and service continuity.",
+   "Separate reported operational effects from unclear damage or compromise.",
+   "Track how energy interests and defense technologies intersect with strategy."
   ]
  },
  "health": [
@@ -778,7 +778,7 @@
    "name": "CISA Advisories",
    "section": "cyber",
    "ok": true,
-   "n": 12
+   "n": 13
   },
   {
    "name": "Krebs on Security",
@@ -796,7 +796,7 @@
    "name": "The Hacker News",
    "section": "cyber",
    "ok": true,
-   "n": 25
+   "n": 21
   },
   {
    "name": "The Record",
@@ -820,7 +820,7 @@
    "name": "Dark Reading",
    "section": "cyber",
    "ok": true,
-   "n": 6
+   "n": 7
   },
   {
    "name": "Unit 42",
@@ -844,25 +844,25 @@
    "name": "Schneier on Security",
    "section": "cyber",
    "ok": true,
-   "n": 2
+   "n": 3
   },
   {
    "name": "War on the Rocks",
    "section": "warfare",
    "ok": true,
-   "n": 4
+   "n": 3
   },
   {
    "name": "The War Zone",
    "section": "warfare",
    "ok": true,
-   "n": 7
+   "n": 8
   },
   {
    "name": "Breaking Defense",
    "section": "warfare",
    "ok": true,
-   "n": 12
+   "n": 11
   },
   {
    "name": "Defense One",
@@ -874,7 +874,7 @@
    "name": "Defense News",
    "section": "warfare",
    "ok": true,
-   "n": 6
+   "n": 5
   },
   {
    "name": "Naval News",
@@ -916,13 +916,13 @@
    "name": "Atlantic Council",
    "section": "geo",
    "ok": true,
-   "n": 3
+   "n": 4
   },
   {
    "name": "Foreign Policy",
    "section": "geo",
    "ok": true,
-   "n": 5
+   "n": 7
   },
   {
    "name": "SpaceNews",
@@ -946,19 +946,19 @@
    "name": "SatNews",
    "section": "geo",
    "ok": true,
-   "n": 5
+   "n": 6
   },
   {
    "name": "BBC World",
    "section": "geo",
    "ok": true,
-   "n": 3
+   "n": 2
   },
   {
    "name": "Al Jazeera",
    "section": "geo",
    "ok": true,
-   "n": 13
+   "n": 11
   },
   {
    "name": "DW",
