@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T15:01:27.229Z",
+ "updated": "2026-12-18T19:38:53.295Z",
  "health": [
   {
-   "name": "The Record",
+   "name": "CISA Advisories",
    "ok": true,
-   "n": 4
+   "n": 0
   },
   {
    "name": "X cyber",
@@ -14,12 +14,7 @@
   {
    "name": "BleepingComputer",
    "ok": true,
-   "n": 3
-  },
-  {
-   "name": "CISA Advisories",
-   "ok": true,
-   "n": 0
+   "n": 1
   },
   {
    "name": "Krebs on Security",
@@ -27,19 +22,24 @@
    "n": 0
   },
   {
-   "name": "MarketWatch",
+   "name": "The DFIR Report",
    "ok": true,
-   "n": 10
+   "n": 0
   },
   {
-   "name": "The Hacker News",
+   "name": "The Record",
    "ok": true,
    "n": 4
   },
   {
-   "name": "Al Jazeera",
+   "name": "The Hacker News",
    "ok": true,
-   "n": 9
+   "n": 2
+  },
+  {
+   "name": "MarketWatch",
+   "ok": true,
+   "n": 10
   },
   {
    "name": "BBC World",
@@ -47,24 +47,19 @@
    "n": 1
   },
   {
-   "name": "The DFIR Report",
+   "name": "Al Jazeera",
    "ok": true,
-   "n": 0
+   "n": 7
   },
   {
-   "name": "SecurityWeek",
-   "ok": true,
-   "n": 8
-  },
-  {
-   "name": "Dark Reading",
+   "name": "Hackread",
    "ok": true,
    "n": 2
   },
   {
-   "name": "DarkForums",
-   "ok": false,
-   "error": "fetch failed"
+   "name": "SecurityWeek",
+   "ok": true,
+   "n": 2
   },
   {
    "name": "Daily Dark Web",
@@ -74,11 +69,6 @@
   {
    "name": "Security Affairs",
    "ok": true,
-   "n": 3
-  },
-  {
-   "name": "Hackread",
-   "ok": true,
    "n": 0
   },
   {
@@ -87,9 +77,19 @@
    "n": 0
   },
   {
+   "name": "DarkForums",
+   "ok": true,
+   "n": 7
+  },
+  {
+   "name": "Dark Reading",
+   "ok": true,
+   "n": 3
+  },
+  {
    "name": "SOCRadar blog",
    "ok": true,
-   "n": 2
+   "n": 0
   },
   {
    "name": "X redteam",
@@ -118,6 +118,215 @@
   }
  ],
  "items": [
+  {
+   "id": "neb137fd8d0",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Protesters rally outside Israeli Embassy in Kathmandu",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
+   "published": "2026-12-18T18:46:43.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n60eaf6ccf8",
+   "kind": "news",
+   "group": "cyber",
+   "source": "Dark Reading",
+   "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+   "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+   "published": "2026-12-18T18:38:26.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n842f889b3c",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Record",
+   "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
+   "url": "https://therecord.media/italy-social-media-ban-children",
+   "published": "2026-12-18T18:32:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n33da376b4b",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
+   "url": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
+   "published": "2026-12-18T18:25:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n95e3e9b94f",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
+   "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
+   "published": "2026-12-18T18:23:18.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n83b8b2ac7c",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Why the classic 60/40 portfolio is still doing its job, even when the market gets messy",
+   "url": "https://www.marketwatch.com/story/why-the-classic-60-40-portfolio-is-still-doing-its-job-even-when-the-market-gets-messy-56fd1517?mod=mw_rss_topstories",
+   "published": "2026-12-18T17:51:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n3f7cfb7c7d",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+   "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+   "published": "2026-12-18T17:45:31.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n76687b0fff",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+   "published": "2026-12-18T17:44:35.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n12af098c26",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Here’s the setup for tech stocks to rally through the end of the year",
+   "url": "https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories",
+   "published": "2026-12-18T17:44:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ndcd71c5ab5",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
+   "published": "2026-12-18T17:38:45.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nfe65a8be8d",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Hackread",
+   "title": "Hackers Pose as IT Support on Microsoft Teams to Steal SharePoint Files",
+   "url": "https://hackread.com/hackers-it-support-microsoft-teams-sharepoint-files/",
+   "published": "2026-12-18T17:31:56.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n00fb800999",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Israel returns Palestinian teenagers’ bodies after months of withholding",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
+   "published": "2026-12-18T16:35:11.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n9842163666",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "UK mosques warned to stay vigilant after bomb threats: What we know",
+   "url": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
+   "published": "2026-12-18T16:34:30.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n3d1d4f0f46",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Russian strike sets wooden Ukrainian church ablaze",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
+   "published": "2026-12-18T16:17:39.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n5026cde380",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
+   "url": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
+   "published": "2026-12-18T15:33:47.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n92642746f4",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Record",
+   "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+   "published": "2026-12-18T15:22:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ncd999295a3",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Record",
+   "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+   "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+   "published": "2026-12-18T15:21:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n4aaf5f1efc",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Hackread",
+   "title": "DOJ Confirms Cyberattack on Legacy System; Researchers Link It to NemesIIS",
+   "url": "https://hackread.com/doj-cyberattack-legacy-system-nemesiis/",
+   "published": "2026-12-18T15:05:41.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n21ab7510fa",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+   "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+   "published": "2026-12-18T15:00:10.000Z",
+   "severity": "normal",
+   "verified": true
+  },
   {
    "id": "n425dcdc67d",
    "kind": "news",
@@ -3122,17 +3331,6 @@
    "verified": true
   },
   {
-   "id": "n18d5e13673",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Rand Paul’s new proposal: No Social Security for the children of rich people",
-   "url": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
-   "published": "2026-12-15T21:44:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
    "id": "n3870b6175a",
    "kind": "news",
    "group": "crisis",
@@ -3140,17 +3338,6 @@
    "title": "Russia and Ukraine begin largest prisoner exchange of the war",
    "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&amp;at_campaign=rss",
    "published": "2026-12-15T21:32:38.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nbd0975990b",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Trump talks up fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
-   "url": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
-   "published": "2026-12-15T21:24:00.000Z",
    "severity": "normal",
    "verified": true
   }
