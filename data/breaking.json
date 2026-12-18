@@ -1,35 +1,15 @@
 {
- "updated": "2026-12-17T23:08:54.439Z",
+ "updated": "2026-12-18T02:13:01.320Z",
  "health": [
-  {
-   "name": "X cyber",
-   "ok": false,
-   "error": "HTTP 402"
-  },
-  {
-   "name": "BleepingComputer",
-   "ok": true,
-   "n": 3
-  },
   {
    "name": "CISA Advisories",
    "ok": true,
    "n": 0
   },
   {
-   "name": "The Record",
+   "name": "BleepingComputer",
    "ok": true,
-   "n": 2
-  },
-  {
-   "name": "The Hacker News",
-   "ok": true,
-   "n": 2
-  },
-  {
-   "name": "The DFIR Report",
-   "ok": true,
-   "n": 0
+   "n": 1
   },
   {
    "name": "Krebs on Security",
@@ -42,29 +22,34 @@
    "n": 10
   },
   {
-   "name": "Al Jazeera",
+   "name": "The Hacker News",
    "ok": true,
-   "n": 4
+   "n": 0
+  },
+  {
+   "name": "The DFIR Report",
+   "ok": true,
+   "n": 0
   },
   {
    "name": "BBC World",
    "ok": true,
-   "n": 2
+   "n": 4
   },
   {
-   "name": "Dark Reading",
+   "name": "Al Jazeera",
    "ok": true,
-   "n": 2
+   "n": 5
   },
   {
-   "name": "SecurityWeek",
-   "ok": true,
-   "n": 1
-  },
-  {
-   "name": "Daily Dark Web",
+   "name": "The Record",
    "ok": true,
    "n": 0
+  },
+  {
+   "name": "X cyber",
+   "ok": false,
+   "error": "HTTP 402"
   },
   {
    "name": "Hackread",
@@ -72,9 +57,24 @@
    "n": 2
   },
   {
+   "name": "SecurityWeek",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "Daily Dark Web",
+   "ok": true,
+   "n": 0
+  },
+  {
    "name": "Security Affairs",
    "ok": true,
-   "n": 1
+   "n": 2
+  },
+  {
+   "name": "BreachForums",
+   "ok": true,
+   "n": 0
   },
   {
    "name": "DarkForums",
@@ -87,9 +87,9 @@
    "n": 0
   },
   {
-   "name": "BreachForums",
+   "name": "Dark Reading",
    "ok": true,
-   "n": 0
+   "n": 2
   },
   {
    "name": "X redteam",
@@ -118,6 +118,127 @@
   }
  ],
  "items": [
+  {
+   "id": "n465069b8eb",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+   "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-18T02:02:10.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n18a695fb61",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Canada suggests Iran link to Toronto shootings, offers few details",
+   "url": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
+   "published": "2026-12-18T01:28:51.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n292c04c963",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+   "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+   "published": "2026-12-18T01:07:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n4cbecd2fbd",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-18T00:32:48.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n1635c2b72a",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Hackread",
+   "title": "“No Algorithm is Permanent”: Coinspaid Dev’s Engineering Approach to Post-Quantum Security",
+   "url": "https://hackread.com/algorithm-coinspaid-devs-engineering-quantum-security/",
+   "published": "2026-12-18T00:12:22.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n2766e05234",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+   "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+   "published": "2026-12-18T00:07:56.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n3b7adc77c9",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+   "published": "2026-12-18T00:00:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ne00e68b1e4",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Hackread",
+   "title": "Booking.com Warns Passport and ID Data Is at Risk After Vendor Breach",
+   "url": "https://hackread.com/booking-com-passport-id-data-risk-after-vendor-breach/",
+   "published": "2026-12-17T23:43:17.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n70685b3754",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Security Affairs",
+   "title": "U.S. CISA adds Barracuda, Drupal and Ping Identity PingAM flaws to its Known Exploited Vulnerabilities catalog",
+   "url": "https://securityaffairs.com/205827/hacking/u-s-cisa-adds-barracuda-drupal-and-ping-identity-pingam-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+   "published": "2026-12-17T23:40:52.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n2ff1955144",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+   "url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+   "published": "2026-12-17T23:28:08.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n0e01969ae0",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
+   "url": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
+   "published": "2026-12-17T23:11:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
   {
    "id": "ne2205f9acb",
    "kind": "news",
