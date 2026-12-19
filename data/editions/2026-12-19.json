@@ -1,9 +1,53 @@
 {
  "date": "2026-12-19",
  "edition": 278,
- "compiled": "2026-12-19T13:27:37.153Z",
+ "compiled": "2026-12-19T17:46:29.676Z",
  "model": "gpt-6-luna",
  "items": [
+  {
+   "id": "f595eb2636",
+   "section": "cyber",
+   "source": "BleepingComputer",
+   "weight": 0.6,
+   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+   "snippet": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+   "published": "2026-12-19T15:26:32.000Z",
+   "also": [],
+   "score": 1.55,
+   "image": "/img/news/f595eb2636.webp",
+   "t": "2026-12-19",
+   "summary": "Threat actors are posting tailored fake fixes on GitHub issues for OpenAI Codex and Claude Code, tricking users into running PowerShell commands that install malware.",
+   "why": "Verify commands from issue comments before running them, and review endpoint activity for suspicious PowerShell execution.",
+   "tags": [
+    "GitHub",
+    "PowerShell",
+    "malware"
+   ],
+   "ai": true
+  },
+  {
+   "id": "dd53c142f6",
+   "section": "cyber",
+   "source": "BleepingComputer",
+   "weight": 0.6,
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "snippet": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+   "published": "2026-12-19T15:17:34.000Z",
+   "also": [],
+   "score": 1.55,
+   "image": "/img/news/dd53c142f6.webp",
+   "t": "2026-12-19",
+   "summary": "Konami disclosed that hackers accessed systems storing account data for its Konami Style online store; the title says up to 2.24 million accounts were affected.",
+   "why": "Check whether Konami Style account data is held or reused in your environment, and review relevant account protections.",
+   "tags": [
+    "Konami",
+    "account data",
+    "breach"
+   ],
+   "ai": true
+  },
   {
    "id": "bfbb9f36e5",
    "section": "cyber",
@@ -14,7 +58,7 @@
    "snippet": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .",
    "published": "2026-12-19T12:58:06.000Z",
    "also": [],
-   "score": 1.49,
+   "score": 1.4,
    "t": "2026-12-19",
    "summary": "Acronis warns that two high-severity local privilege escalation flaws in its cPanel Backup Plugin were exploited in limited, targeted attacks.",
    "why": "Check whether the plugin is present and review systems for signs of exploitation.",
@@ -35,7 +79,7 @@
    "snippet": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek .",
    "published": "2026-12-19T12:24:27.000Z",
    "also": [],
-   "score": 1.48,
+   "score": 1.39,
    "image": "/img/news/c4a250f127.webp",
    "t": "2026-12-19",
    "summary": "The report says Artem Revenskii worked with Sector16 on hacking operations targeting ICS and SCADA systems.",
@@ -57,7 +101,7 @@
    "snippet": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\"> <p>CISA has added 10 new vulnerabilities to its <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p> <ul> <li><a href=\"https://www.cve.org/CVERecord",
    "published": "2026-12-18T12:00:00.000Z",
    "also": [],
-   "score": 1.37,
+   "score": 1.28,
    "t": "2026-12-18",
    "summary": "CISA added 10 vulnerabilities to its Known Exploited Vulnerabilities Catalog.",
    "why": "Check systems for the listed vulnerabilities and prioritize appropriate remediation.",
@@ -78,7 +122,7 @@
    "snippet": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been availa",
    "published": "2026-12-19T07:23:54.000Z",
    "also": [],
-   "score": 1.37,
+   "score": 1.28,
    "image": "/img/news/a325a7c33d.webp",
    "t": "2026-12-19",
    "summary": "Google Project Zero researcher Jann Horn demonstrated in a lab that a critical Linux kernel TCP flaw could be triggered over one ordinary TCP connection.",
@@ -100,7 +144,7 @@
    "snippet": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads and shopping recommend",
    "published": "2026-12-19T06:57:04.000Z",
    "also": [],
-   "score": 1.36,
+   "score": 1.27,
    "image": "/img/news/2bccd79387.webp",
    "t": "2026-12-19",
    "summary": "The title says five fake Meta Muse apps on Apple’s App Store hijack Facebook accounts despite two-factor authentication. The snippet describes a separate optional Interests feature.",
@@ -122,7 +166,7 @@
    "snippet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of vulnera",
    "published": "2026-12-19T06:49:06.000Z",
    "also": [],
-   "score": 1.36,
+   "score": 1.27,
    "image": "/img/news/fb7a1aeafc.webp",
    "t": "2026-12-19",
    "summary": "The title says hackers exploit two Acronis Backup plugin flaws affecting Linux hosting servers. The snippet says CISA added two high-severity vulnerabilities to its KEV catalog.",
@@ -149,7 +193,7 @@
      "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"
     }
    ],
-   "score": 1.34,
+   "score": 1.25,
    "image": "/img/news/d188e5713e.webp",
    "t": "2026-12-18",
    "summary": "1Password says attackers behind its November breach first infected a developer's personal computer with malware through a fake job interview.",
@@ -171,7 +215,7 @@
    "snippet": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
    "published": "2026-12-18T22:41:27.000Z",
    "also": [],
-   "score": 1.29,
+   "score": 1.2,
    "image": "/img/news/f2bf7c7ca8.webp",
    "t": "2026-12-18",
    "summary": "Quest Diagnostics confirmed a breach exposed personal and medical information of approximately 2.45 million people.",
@@ -179,50 +223,6 @@
    "tags": [
     "data breach",
     "health data"
-   ],
-   "ai": true
-  },
-  {
-   "id": "96d4e41f6a",
-   "section": "cyber",
-   "source": "BleepingComputer",
-   "weight": 0.6,
-   "title": "FreshBooks takes accounting platform offline after security threat",
-   "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-   "snippet": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
-   "published": "2026-12-18T21:11:31.000Z",
-   "also": [],
-   "score": 1.26,
-   "image": "/img/news/96d4e41f6a.webp",
-   "t": "2026-12-18",
-   "summary": "FreshBooks took its accounting platform offline after detecting a security threat; customers could not access accounts for more than 24 hours.",
-   "why": "Check continuity plans for services that may be taken offline during a security response.",
-   "tags": [
-    "FreshBooks",
-    "outage",
-    "security threat"
-   ],
-   "ai": true
-  },
-  {
-   "id": "8e65929329",
-   "section": "cyber",
-   "source": "BleepingComputer",
-   "weight": 0.6,
-   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-   "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-   "snippet": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
-   "published": "2026-12-18T20:12:09.000Z",
-   "also": [],
-   "score": 1.24,
-   "image": "/img/news/8e65929329.webp",
-   "t": "2026-12-18",
-   "summary": "Cyberattacks disrupted operations at two Polish energy firms and may have compromised data.",
-   "why": "Review operational resilience and data protection for energy services.",
-   "tags": [
-    "cyberattacks",
-    "energy",
-    "operations"
    ],
    "ai": true
   },
@@ -236,7 +236,7 @@
    "snippet": "An aerial photo shows the eight-cell Hua Yang VLS aboard Taiwan's upgraded Kang Ding-class frigate ROCS Cheng De (PFG-1208), holding up to 32 TC-2N SAMs. The post Taiwan’s Kang Ding-class Frigate Seen With New Hua Yang VLS appeared first on Naval News .",
    "published": "2026-12-19T09:43:43.000Z",
    "also": [],
-   "score": 1.42,
+   "score": 1.33,
    "image": "/img/news/74c74321ac.webp",
    "t": "2026-12-19",
    "summary": "An aerial photo shows an eight-cell Hua Yang VLS aboard Taiwan's upgraded Kang Ding-class frigate, holding up to 32 TC-2N SAMs.",
@@ -258,7 +258,7 @@
    "snippet": "A surge of Russian cargo flights to Kaliningrad and coordinated ominous messaging from Moscow are raising concerns. The post Are Russian Logistical Movements Into Its Kaliningrad Exclave A Threat? appeared first on TWZ .",
    "published": "2026-12-19T02:00:03.000Z",
    "also": [],
-   "score": 1.36,
+   "score": 1.27,
    "image": "/img/news/1153ddd50b.webp",
    "t": "2026-12-19",
    "summary": "The article describes a surge in Russian cargo flights to Kaliningrad and coordinated messaging from Moscow as raising concerns about logistical movements.",
@@ -280,7 +280,7 @@
    "snippet": "As the AI model how we defend ourselves from the AI model. The post Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week appeared first on TWZ .",
    "published": "2026-12-18T23:20:00.000Z",
    "also": [],
-   "score": 1.31,
+   "score": 1.22,
    "image": "/img/news/3f029541e3.webp",
    "t": "2026-12-19",
    "summary": "The post raises the question of how to defend against AI models, but offers little further detail in the snippet.",
@@ -301,7 +301,7 @@
    "snippet": "Epirus' Leonidas high-power microwave counter-drone system is finally making its operational stateside debut. The post Swarm-Zapping High-Power Microwave Weapon To Make First U.S. Base Deployment appeared first on TWZ .",
    "published": "2026-12-18T21:39:15.000Z",
    "also": [],
-   "score": 1.27,
+   "score": 1.18,
    "image": "/img/news/a069867468.webp",
    "t": "2026-12-18",
    "summary": "Epirus' Leonidas high-power microwave counter-drone system is making its operational stateside debut.",
@@ -322,7 +322,7 @@
    "snippet": "A $1 billion expansion of the L3Harris solid rocket motor campus in Virginia will triple munitions manufacturing to meet the military's growing needs, the company said.",
    "published": "2026-12-19T02:14:00.000Z",
    "also": [],
-   "score": 1.27,
+   "score": 1.18,
    "image": "/img/news/da47f70a4c.webp",
    "t": "2026-12-19",
    "summary": "L3Harris says its $1 billion Virginia campus expansion will triple solid rocket motor manufacturing to meet the military’s growing needs.",
@@ -344,7 +344,7 @@
    "snippet": "Welcome to The Adversarial. Every other week, we’ll provide you with expert analysis on America’s greatest challengers: China, Russia, Iran, North Korea, and jihadists. Read more below.***IranIran and the United States continue to trade low-level attacks in and around the Strait of Hormuz, including an attempted Irania",
    "published": "2026-12-18T20:15:51.000Z",
    "also": [],
-   "score": 1.24,
+   "score": 1.15,
    "image": "/img/news/88fb963264.webp",
    "t": "2026-12-18",
    "summary": "The article previews analysis of challenges including China, Russia, Iran, North Korea, and jihadists; it says Iran and the United States continue low-level attacks.",
@@ -366,7 +366,7 @@
    "snippet": "The Army had an eventful 2026, marked by leadership shakeups, efforts to modernize Arctic warfare and develop lower-cost munitions, and a strategic shift toward more centralized guidance under acting Chief of Staff Gen. Christopher LaNeve.",
    "published": "2026-12-18T20:00:00.000Z",
    "also": [],
-   "score": 1.24,
+   "score": 1.15,
    "image": "/img/news/d82a60de75.webp",
    "t": "2026-12-18",
    "summary": "The Army's 2026 included leadership changes, Arctic warfare modernization, lower-cost munitions efforts, and a shift toward more centralized guidance.",
@@ -388,7 +388,7 @@
    "snippet": "The German-designed GMF140 would be more heavily armed than the canceled Constellation class and far more so than the new FF(X). The post German Bid To Sell The U.S. Navy New Frigates Expands With Tampa Shipyard Plan appeared first on TWZ .",
    "published": "2026-12-18T18:59:12.000Z",
    "also": [],
-   "score": 1.22,
+   "score": 1.13,
    "image": "/img/news/9d7b8ce49e.webp",
    "t": "2026-12-18",
    "summary": "The War Zone reports that a German-designed GMF140 frigate proposal would be more heavily armed than the canceled Constellation class and new FF(X).",
@@ -401,178 +401,178 @@
    "ai": true
   },
   {
-   "id": "0a1d7c21ad",
-   "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US",
-   "url": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss",
-   "snippet": "Prime Minister al-Zaidi criticised for targeting Iran-backed groups as part of disarmament campaign amid US pressure.",
-   "published": "2026-12-19T12:35:33.000Z",
-   "also": [],
-   "score": 1.48,
-   "image": "/img/news/0a1d7c21ad.webp",
-   "t": "2026-12-19",
-   "summary": "An Iranian scholar criticises Prime Minister al-Zaidi for targeting Iran-backed groups in a disarmament campaign amid US pressure.",
-   "why": "The criticism highlights political tensions around Iraq's disarmament campaign and US pressure.",
-   "tags": [
-    "Iraq",
-    "disarmament",
-    "US pressure"
-   ],
-   "ai": true
-  },
-  {
-   "id": "4b2a872614",
-   "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Displaced Iraqis return home as Kataib Hezbollah withdraws",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
-   "snippet": "Fighters from Iran-backed Kataib Hezbollah have withdrawn from their stronghold of Jurf al-Nasr in central Iraq.",
-   "published": "2026-12-19T12:10:09.000Z",
-   "also": [],
-   "score": 1.47,
-   "image": "/img/news/4b2a872614.webp",
-   "t": "2026-12-19",
-   "summary": "Al Jazeera reports that fighters from Iran-backed Kataib Hezbollah withdrew from their stronghold of Jurf al-Nasr in central Iraq.",
-   "why": "The withdrawal is relevant to control of territory and the group's position in central Iraq.",
-   "tags": [
-    "Kataib Hezbollah",
-    "Jurf al-Nasr",
-    "Iraq"
-   ],
-   "ai": true
-  },
-  {
-   "id": "0a04a12aec",
-   "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
-   "snippet": "Prime Minister Ali al-Zaidi has dissolved three PMF brigades tied to the Iran-aligned group: Why now?",
-   "published": "2026-12-19T11:17:13.000Z",
-   "also": [],
-   "score": 1.45,
-   "image": "/img/news/0a04a12aec.webp",
-   "t": "2026-12-19",
-   "summary": "Al Jazeera reports that Prime Minister Ali al-Zaidi dissolved three PMF brigades tied to the Iran-aligned group as part of a push to disarm groups.",
-   "why": "The move bears on the organisation of armed groups and the Iraqi government's disarmament effort.",
-   "tags": [
-    "PMF brigades",
-    "Kataib Hezbollah",
-    "disarmament"
-   ],
-   "ai": true
-  },
-  {
-   "id": "ef9c316ab4",
-   "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "What is the scale of Israel’s ‘operation’ in the occupied West Bank?",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss",
-   "snippet": "Israel has launched a major military operation across the occupied West Bank, citing alleged ‘security threats'.",
-   "published": "2026-12-19T11:08:04.000Z",
-   "also": [],
-   "score": 1.45,
-   "image": "/img/news/ef9c316ab4.webp",
-   "t": "2026-12-19",
-   "summary": "Israel has launched a major military operation across the occupied West Bank, citing alleged security threats.",
-   "why": "The operation's geographic scope is central to assessing its impact across the occupied West Bank.",
-   "tags": [
-    "Israel",
-    "West Bank",
-    "military operation"
-   ],
-   "ai": true
-  },
-  {
-   "id": "6941716178",
-   "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Proposed $7bn US weapons deal for Israel: What we know",
-   "url": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss",
-   "snippet": "Washington is pushing ahead with the sales days before Trump is due to host Israel's new prime minister.",
-   "published": "2026-12-19T11:03:33.000Z",
-   "also": [],
-   "score": 1.45,
-   "image": "/img/news/6941716178.webp",
-   "t": "2026-12-19",
-   "summary": "Al Jazeera reports that Washington is pushing ahead with proposed $7bn weapons sales to Israel ahead of a meeting with Israel's new prime minister.",
-   "why": "The proposed sale is relevant to US-Israel ties and regional military support.",
-   "tags": [
-    "US",
-    "weapons deal",
-    "Israel"
-   ],
-   "ai": true
-  },
-  {
-   "id": "b9ede1a994",
-   "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
-   "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
-   "snippet": "People in Gaza struggle amid Israeli curbs and winter cold, with rising child fatalities and limited aid entering.",
-   "published": "2026-12-19T10:35:14.000Z",
-   "also": [],
-   "score": 1.44,
-   "image": "/img/news/b9ede1a994.webp",
-   "t": "2026-12-19",
-   "summary": "Al Jazeera reports that people in Gaza face Israeli curbs and winter cold, with rising child fatalities and limited aid entering.",
-   "why": "Aid access and civilian conditions are key to understanding the situation in Gaza.",
-   "tags": [
-    "Gaza",
-    "aid",
-    "winter cold"
-   ],
-   "ai": true
-  },
-  {
-   "id": "1094eafacd",
+   "id": "d32c72496e",
    "section": "geo",
    "source": "BBC World",
    "weight": 0.6,
-   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss",
-   "snippet": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-   "published": "2026-12-19T05:13:33.000Z",
+   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&amp;at_campaign=rss",
+   "snippet": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+   "published": "2026-12-19T17:22:40.000Z",
    "also": [],
-   "score": 1.43,
-   "image": "/img/news/1094eafacd.webp",
-   "t": "2026-12-18",
-   "summary": "A Moscow-installed official said Ukraine struck a Russian bridge to Crimea; train services were temporarily suspended, and damage was unclear.",
-   "why": "The reported service suspension makes the bridge relevant to transport connectivity.",
+   "score": 1.59,
+   "image": "/img/news/d32c72496e.webp",
+   "t": "2026-12-19",
+   "summary": "Romania accuses Russia of attacking three cargo ships in Nato country's waters. The report notes growing concern in Europe over Russian moves against countries backing Ukraine.",
+   "why": "The accusation highlights the strategic relevance of cargo routes and maritime activity in Nato waters.",
    "tags": [
-    "bridge",
-    "Crimea",
-    "train services"
+    "Romania",
+    "cargo ships",
+    "Nato waters"
    ],
    "ai": true
   },
   {
-   "id": "8b8480485e",
+   "id": "3607d7fa2d",
+   "section": "geo",
+   "source": "BBC World",
+   "weight": 0.6,
+   "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+   "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&amp;at_campaign=rss",
+   "snippet": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+   "published": "2026-12-19T15:59:59.000Z",
+   "also": [],
+   "score": 1.56,
+   "image": "/img/news/3607d7fa2d.webp",
+   "t": "2026-12-19",
+   "summary": "Ukraine says it has identified a suspect in the Kyiv car bomb that killed a senior general. Officials have not released the name of the man they want to charge in absentia.",
+   "why": "The reported suspect identification is relevant to tracking official claims and investigative developments.",
+   "tags": [
+    "Ukraine",
+    "Kyiv",
+    "car bomb"
+   ],
+   "ai": true
+  },
+  {
+   "id": "a37bd512ee",
    "section": "geo",
    "source": "Al Jazeera",
    "weight": 0.5,
-   "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-   "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
-   "snippet": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
-   "published": "2026-12-19T08:55:02.000Z",
+   "title": "Gaza family mourns mother and daughter killed in Israeli strike",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
+   "snippet": "A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.",
+   "published": "2026-12-19T17:20:20.000Z",
    "also": [],
-   "score": 1.41,
-   "image": "/img/news/8b8480485e.webp",
+   "score": 1.49,
+   "image": "/img/news/a37bd512ee.webp",
    "t": "2026-12-19",
-   "summary": "The US president says he will withdraw troops from South Korea unless the two countries reach a deal on trade and military costs.",
-   "why": "The statement links the US military presence in South Korea to trade and military-cost negotiations.",
+   "summary": "Al Jazeera reports that a 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.",
+   "why": "The report documents civilian deaths in Gaza amid ongoing conflict.",
    "tags": [
-    "South Korea",
-    "US troops",
-    "military costs"
+    "Gaza",
+    "Israeli strike",
+    "civilian deaths"
+   ],
+   "ai": true
+  },
+  {
+   "id": "82eec8b8e6",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+   "snippet": "Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media.",
+   "published": "2026-12-19T17:19:35.000Z",
+   "also": [],
+   "score": 1.49,
+   "image": "/img/news/82eec8b8e6.webp",
+   "t": "2026-12-19",
+   "summary": "Houthi media says Saudi-led airstrikes hit sites in Sanaa, including gas facilities, as Houthis target Saudi power stations.",
+   "why": "The reports point to attacks involving energy infrastructure on both sides.",
+   "tags": [
+    "Sanaa",
+    "gas facilities",
+    "power stations"
+   ],
+   "ai": true
+  },
+  {
+   "id": "2e60650162",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
+   "snippet": "Protesters gathered at Israel’s London embassy to protest Israel's amended death penalty law.",
+   "published": "2026-12-19T16:46:55.000Z",
+   "also": [],
+   "score": 1.48,
+   "image": "/img/news/2e60650162.webp",
+   "t": "2026-12-19",
+   "summary": "Protesters gathered at Israel’s London embassy to oppose Israel's amended death penalty law.",
+   "why": "The protest reflects opposition to the law outside Israel.",
+   "tags": [
+    "protesters",
+    "London embassy",
+    "death penalty law"
+   ],
+   "ai": true
+  },
+  {
+   "id": "2216d25cb2",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+   "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+   "snippet": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.",
+   "published": "2026-12-19T15:45:05.000Z",
+   "also": [],
+   "score": 1.46,
+   "image": "/img/news/2216d25cb2.webp",
+   "t": "2026-12-19",
+   "summary": "Al Jazeera reports that an Israeli strike killed two people in southern Lebanon as UN peacekeepers prepare to leave; Israel continues to occupy territory there.",
+   "why": "The reported strike and peacekeeper departure are relevant to the security situation in southern Lebanon.",
+   "tags": [
+    "southern Lebanon",
+    "UN peacekeepers",
+    "Israeli strike"
+   ],
+   "ai": true
+  },
+  {
+   "id": "f2246d18e9",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+   "snippet": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
+   "published": "2026-12-19T15:11:58.000Z",
+   "also": [],
+   "score": 1.45,
+   "image": "/img/news/f2246d18e9.webp",
+   "t": "2026-12-19",
+   "summary": "Al Jazeera reports that Israeli forces launched a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
+   "why": "The operation highlights changing security conditions across the occupied West Bank.",
+   "tags": [
+    "West Bank",
+    "operation",
+    "raids"
+   ],
+   "ai": true
+  },
+  {
+   "id": "2f0fd40845",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
+   "snippet": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+   "published": "2026-12-19T14:07:34.000Z",
+   "also": [],
+   "score": 1.42,
+   "image": "/img/news/2f0fd40845.webp",
+   "t": "2026-12-19",
+   "summary": "The report says a Russian strike killed a child in Ukraine’s Zaporizhzhia.",
+   "why": "The report documents civilian harm from a strike in Ukraine.",
+   "tags": [
+    "Russian strike",
+    "Ukraine",
+    "Zaporizhzhia"
    ],
    "ai": true
   }
@@ -724,47 +724,47 @@
   }
  ],
  "run_today": [
-  "Check for Acronis cPanel Backup Plugin deployments and investigate systems for signs of exploitation.",
-  "Review access controls and monitoring for ICS and SCADA systems.",
-  "Check Linux kernel exposure to the TCP flaw and monitor relevant systems."
+  "Warn developers not to run commands from GitHub issue comments without validating their source and contents.",
+  "Review endpoint telemetry for unexpected PowerShell execution associated with developer workflows.",
+  "Check whether Konami Style account credentials are reused in your environment and apply relevant account protections."
  ],
  "learn": [
   {
    "domain": "cyber",
-   "term": "local privilege escalation",
-   "explainer": "A flaw that can let a user or process on a system gain higher privileges. Acronis warns that two such flaws in its cPanel Backup Plugin were exploited in limited, targeted attacks.",
-   "from_id": "bfbb9f36e5",
-   "from": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
-   "fromSource": "SecurityWeek"
+   "term": "PowerShell",
+   "explainer": "PowerShell is a command environment. In this report, fake GitHub fixes trick users into running a PowerShell command that installs malware.",
+   "from_id": "f595eb2636",
+   "from": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+   "fromSource": "BleepingComputer"
   },
   {
    "domain": "warfare",
-   "term": "VLS",
-   "explainer": "A vertical launch system is a shipboard arrangement for launching missiles. The report describes an eight-cell Hua Yang VLS aboard a Taiwan frigate, holding up to 32 TC-2N SAMs.",
-   "from_id": "74c74321ac",
-   "from": "https://www.navalnews.com/naval-news/2026/12/taiwan-kang-ding-class-frigate-hua-yang-vls/",
-   "fromSource": "Naval News"
+   "term": "airstrikes",
+   "explainer": "Airstrikes are attacks carried out from the air. The report says Saudi-led airstrikes hit sites in Sanaa, including gas facilities, according to Houthi media.",
+   "from_id": "82eec8b8e6",
+   "from": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+   "fromSource": "Al Jazeera"
   },
   {
    "domain": "geo",
-   "term": "PMF brigades",
-   "explainer": "Brigades are military formations. In this report, three PMF brigades tied to an Iran-aligned group were dissolved by Iraq's prime minister as part of a push to disarm groups.",
-   "from_id": "0a04a12aec",
-   "from": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
-   "fromSource": "Al Jazeera"
+   "term": "Nato country's waters",
+   "explainer": "A country's waters are maritime areas associated with its territory. The report's accusation concerns cargo ships in the waters of a Nato country.",
+   "from_id": "d32c72496e",
+   "from": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&amp;at_campaign=rss",
+   "fromSource": "BBC World"
   }
  ],
  "analysis": {
-  "headline": "Cyber Exposure and Regional Pressure",
+  "headline": "Conflict risks and digital trust under scrutiny",
   "paragraphs": [
-   "The cyber reports point to reachable weaknesses in systems defenders may need to protect: Acronis warns of exploitation of local privilege escalation flaws, while a lab test demonstrated that a Linux kernel TCP flaw could be triggered over one ordinary connection. The ICS and SCADA case also keeps industrial systems in view.",
-   "Across the Iraq stories, a disarmament campaign, the dissolution of PMF brigades and Kataib Hezbollah's withdrawal sit alongside criticism of Prime Minister al-Zaidi and mention of US pressure. Together, they suggest that changes in armed-group presence and government policy are politically contested.",
-   "The West Bank operation, proposed US weapons sales to Israel and reported conditions in Gaza describe different aspects of regional security and its civilian consequences. For analysts, the key is to distinguish reported actions and stated claims, while watching how cyber exposure and political or military developments evolve."
+   "The top stories span maritime security, a reported car-bomb investigation, civilian deaths and cyber incidents. They differ in setting, but each depends on interpreting claims carefully: Romania accuses Russia, Ukraine says it identified a suspect, and Konami disclosed system access.",
+   "For defenders, the GitHub issue campaign shows how familiar developer channels can carry malicious instructions. The reported Konami breach also makes account-data exposure relevant to review. Analysts should distinguish what reports attribute to officials or other sources from what the snippets establish directly.",
+   "The regional stories describe concern over Russian moves, an attack in Kyiv and civilian harm in Gaza. Together they suggest a broad, changing security picture, but the snippets do not establish a single connection between events. Watch for further attributed reporting and details about the affected systems and investigations."
   ],
   "takeaways": [
-   "Check exposed Acronis plugins and Linux systems, and review industrial-system safeguards.",
-   "In Iraq, disarmament measures and withdrawals are accompanied by political criticism.",
-   "Track the West Bank operation, proposed weapons sales and reported conditions in Gaza."
+   "Treat commands posted in issue comments as untrusted until verified.",
+   "Keep breach claims and official accusations clearly attributed.",
+   "Track follow-up reporting without assuming the events are linked."
   ]
  },
  "health": [
@@ -784,13 +784,13 @@
    "name": "BleepingComputer",
    "section": "cyber",
    "ok": true,
-   "n": 9
+   "n": 11
   },
   {
    "name": "The Hacker News",
    "section": "cyber",
    "ok": true,
-   "n": 15
+   "n": 12
   },
   {
    "name": "The Record",
@@ -940,25 +940,25 @@
    "name": "SatNews",
    "section": "geo",
    "ok": true,
-   "n": 1
+   "n": 2
   },
   {
    "name": "BBC World",
    "section": "geo",
    "ok": true,
-   "n": 2
+   "n": 4
   },
   {
    "name": "Al Jazeera",
    "section": "geo",
    "ok": true,
-   "n": 11
+   "n": 15
   },
   {
    "name": "DW",
    "section": "geo",
    "ok": true,
-   "n": 5
+   "n": 6
   }
  ]
 }
