@@ -1,13 +1,8 @@
 {
- "updated": "2026-12-19T20:36:11.517Z",
+ "updated": "2026-12-19T23:27:42.192Z",
  "health": [
   {
    "name": "BleepingComputer",
-   "ok": true,
-   "n": 2
-  },
-  {
-   "name": "Krebs on Security",
    "ok": true,
    "n": 0
   },
@@ -22,6 +17,11 @@
    "n": 0
   },
   {
+   "name": "The Record",
+   "ok": true,
+   "n": 0
+  },
+  {
    "name": "The Hacker News",
    "ok": true,
    "n": 0
@@ -29,7 +29,12 @@
   {
    "name": "MarketWatch",
    "ok": true,
-   "n": 8
+   "n": 7
+  },
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "n": 7
   },
   {
    "name": "The DFIR Report",
@@ -37,19 +42,9 @@
    "n": 0
   },
   {
-   "name": "The Record",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "Al Jazeera",
-   "ok": true,
-   "n": 9
-  },
-  {
    "name": "BBC World",
    "ok": true,
-   "n": 3
+   "n": 1
   },
   {
    "name": "Hackread",
@@ -57,27 +52,12 @@
    "n": 0
   },
   {
-   "name": "SecurityWeek",
+   "name": "Krebs on Security",
    "ok": true,
    "n": 0
-  },
-  {
-   "name": "DarkForums",
-   "ok": false,
-   "error": "fetch failed"
   },
   {
    "name": "Daily Dark Web",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "Security Affairs",
-   "ok": true,
-   "n": 1
-  },
-  {
-   "name": "SOCRadar blog",
    "ok": true,
    "n": 0
   },
@@ -87,7 +67,27 @@
    "n": 0
   },
   {
+   "name": "SecurityWeek",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "Security Affairs",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "DarkForums",
+   "ok": true,
+   "n": 7
+  },
+  {
    "name": "BreachForums",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "SOCRadar blog",
    "ok": true,
    "n": 0
   },
@@ -118,6 +118,61 @@
   }
  ],
  "items": [
+  {
+   "id": "n1f3a8ef67e",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+   "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+   "published": "2026-12-19T23:00:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nb5963100d9",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Three survivors rescued after US boat strike in Pacific",
+   "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+   "published": "2026-12-19T21:10:29.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n1dc4d45772",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+   "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
+   "published": "2026-12-19T20:56:48.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nf3cd52df59",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Israel imposes sweeping movement restrictions across West Bank",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
+   "published": "2026-12-19T20:52:16.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n3df8437188",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
+   "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
+   "published": "2026-12-19T20:24:59.000Z",
+   "severity": "normal",
+   "verified": true
+  },
   {
    "id": "n3946919c35",
    "kind": "news",
@@ -2921,314 +2976,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
    "published": "2026-12-16T23:52:44.000Z",
    "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n37fab75485",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
-   "url": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
-   "published": "2026-12-16T23:27:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nc5af6ba6d6",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
-   "url": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
-   "published": "2026-12-16T22:48:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n4b5bd53c9e",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
-   "url": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
-   "published": "2026-12-16T22:46:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nfe64bcefc2",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-   "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-   "published": "2026-12-16T22:32:21.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n62d4b83197",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
-   "published": "2026-12-16T22:32:00.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n0254b07894",
-   "kind": "news",
-   "group": "cyber",
-   "source": "Dark Reading",
-   "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
-   "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
-   "published": "2026-12-16T22:23:17.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n2dd78cb1d7",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "Latvian security guard jailed for spying for Russia",
-   "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-16T22:15:30.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "fcbed596190",
-   "kind": "forum",
-   "group": "darkweb",
-   "source": "DarkForums",
-   "title": "Access to DarkForums Private Archive Telegram Channel",
-   "url": "https://darkforums.team/Thread-News-DarkForums-Archive-Telegram-Channel",
-   "published": "2026-12-16T22:12:51.344Z",
-   "severity": "normal",
-   "verified": false
-  },
-  {
-   "id": "fa678a403e4",
-   "kind": "forum",
-   "group": "darkweb",
-   "source": "DarkForums",
-   "title": "GTA 5 SOURCE CODE",
-   "url": "https://darkforums.team/Thread-Source-Code-GTA-5-SOURCE-CODE",
-   "published": "2026-12-16T22:12:51.344Z",
-   "severity": "normal",
-   "verified": false
-  },
-  {
-   "id": "f19f091a40e",
-   "kind": "forum",
-   "group": "darkweb",
-   "source": "DarkForums",
-   "title": "Discord CEO Dox Leak",
-   "url": "https://darkforums.team/Thread-Discord-CEO-Dox-Leak",
-   "published": "2026-12-16T22:12:51.344Z",
-   "severity": "high",
-   "verified": false
-  },
-  {
-   "id": "f72e0664177",
-   "kind": "forum",
-   "group": "darkweb",
-   "source": "DarkForums",
-   "title": "вњ…пёЏ SimpleSwap API Exploit...",
-   "url": "https://darkforums.team/Thread-%E2%9C%85%EF%B8%8F-SimpleSwap-API-Exploit-%E2%AD%90-I-made-12-000-in-a-2-days--90974",
-   "published": "2026-12-16T22:12:51.344Z",
-   "severity": "normal",
-   "verified": false
-  },
-  {
-   "id": "f21c3d90f7e",
-   "kind": "forum",
-   "group": "darkweb",
-   "source": "DarkForums",
-   "title": "golfcanada.ca data breach",
-   "url": "https://darkforums.team/Thread-golfcanada-ca-data-breach",
-   "published": "2026-12-16T22:12:51.344Z",
-   "severity": "high",
-   "verified": false
-  },
-  {
-   "id": "n5dc6fe3886",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Security Affairs",
-   "title": "AI-powered attack reportedly breached US Justice Department exploiting NemesIIS flaw",
-   "url": "https://securityaffairs.com/205755/hacking/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html",
-   "published": "2026-12-16T22:01:39.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n86815d8946",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
-   "url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
-   "published": "2026-12-16T21:54:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nf2d0fa691a",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
-   "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
-   "published": "2026-12-16T21:41:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n0e570f4b2e",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Hostelworld data breach exposes guest bookings, contact details",
-   "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-   "published": "2026-12-16T21:37:40.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n2031527f4f",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "published": "2026-12-16T21:15:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n36891419f2",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
-   "url": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
-   "published": "2026-12-16T21:13:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nbd28801264",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Hackread",
-   "title": "The Blind Spot in Rapid Releases That Leaves Apps Exposed",
-   "url": "https://hackread.com/blind-spot-rapid-releases-leaves-apps-exposed/",
-   "published": "2026-12-16T21:10:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n12a18afebf",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Pentagon approves first conscientious objector discharge of the Iran war",
-   "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
-   "published": "2026-12-16T21:04:10.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n404e8f36ce",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "Warner plans AI focus as Senate Intel Committee chair",
-   "url": "https://therecord.media/warner-senate-intelligence-ai",
-   "published": "2026-12-16T21:00:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nab60c85c03",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
-   "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
-   "published": "2026-12-16T20:52:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n2c6b93fc48",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
-   "url": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss",
-   "published": "2026-12-16T20:50:26.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n8e92771ec2",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-16T20:46:34.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n15568c30b1",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Resy dining reservation service taken offline after security incident",
-   "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-   "published": "2026-12-16T20:46:03.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n341b9d0a6d",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
-   "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
-   "published": "2026-12-16T20:43:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n05223b703a",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-   "published": "2026-12-16T20:42:34.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n548c8e1007",
-   "kind": "news",
-   "group": "cyber",
-   "source": "Dark Reading",
-   "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
-   "published": "2026-12-16T20:38:20.000Z",
-   "severity": "high",
    "verified": true
   }
  ]
