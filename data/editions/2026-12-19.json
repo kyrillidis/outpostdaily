@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "edition": 278,
- "compiled": "2026-12-19T01:53:02.566Z",
+ "compiled": "2026-12-19T07:16:27.633Z",
  "model": "gpt-6-luna",
  "items": [
   {
@@ -14,7 +14,7 @@
    "snippet": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\"> <p>CISA has added 10 new vulnerabilities to its <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p> <ul> <li><a href=\"https://www.cve.org/CVERecord",
    "published": "2026-12-18T12:00:00.000Z",
    "also": [],
-   "score": 1.61,
+   "score": 1.5,
    "t": "2026-12-18",
    "summary": "CISA added 10 vulnerabilities to its Known Exploited Vulnerabilities Catalog.",
    "why": "Check systems for the listed vulnerabilities and prioritize appropriate remediation.",
@@ -22,6 +22,50 @@
     "CISA",
     "vulnerabilities",
     "catalog"
+   ],
+   "ai": true
+  },
+  {
+   "id": "2bccd79387",
+   "section": "cyber",
+   "source": "The Hacker News",
+   "weight": 0.5,
+   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+   "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+   "snippet": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads and shopping recommend",
+   "published": "2026-12-19T06:57:04.000Z",
+   "also": [],
+   "score": 1.49,
+   "image": "/img/news/2bccd79387.webp",
+   "t": "2026-12-19",
+   "summary": "The title says five fake Meta Muse apps on Apple’s App Store hijack Facebook accounts despite two-factor authentication. The snippet describes a separate optional Interests feature.",
+   "why": "Review Facebook account activity and remove untrusted apps; two-factor authentication may not prevent every account hijack.",
+   "tags": [
+    "Meta Muse",
+    "Facebook",
+    "2FA"
+   ],
+   "ai": true
+  },
+  {
+   "id": "fb7a1aeafc",
+   "section": "cyber",
+   "source": "The Hacker News",
+   "weight": 0.5,
+   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+   "snippet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of vulnera",
+   "published": "2026-12-19T06:49:06.000Z",
+   "also": [],
+   "score": 1.49,
+   "image": "/img/news/fb7a1aeafc.webp",
+   "t": "2026-12-19",
+   "summary": "The title says hackers exploit two Acronis Backup plugin flaws affecting Linux hosting servers. The snippet says CISA added two high-severity vulnerabilities to its KEV catalog.",
+   "why": "Check whether cPanel or WHM uses the affected plugin and prioritize remediation of vulnerabilities listed in CISA’s KEV catalog.",
+   "tags": [
+    "Acronis",
+    "Linux",
+    "KEV"
    ],
    "ai": true
   },
@@ -40,7 +84,7 @@
      "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"
     }
    ],
-   "score": 1.58,
+   "score": 1.47,
    "image": "/img/news/d188e5713e.webp",
    "t": "2026-12-18",
    "summary": "1Password says attackers behind its November breach first infected a developer's personal computer with malware through a fake job interview.",
@@ -62,7 +106,7 @@
    "snippet": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
    "published": "2026-12-18T22:41:27.000Z",
    "also": [],
-   "score": 1.53,
+   "score": 1.42,
    "image": "/img/news/f2bf7c7ca8.webp",
    "t": "2026-12-18",
    "summary": "Quest Diagnostics confirmed a breach exposed personal and medical information of approximately 2.45 million people.",
@@ -83,7 +127,7 @@
    "snippet": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
    "published": "2026-12-18T21:11:31.000Z",
    "also": [],
-   "score": 1.5,
+   "score": 1.39,
    "image": "/img/news/96d4e41f6a.webp",
    "t": "2026-12-18",
    "summary": "FreshBooks took its accounting platform offline after detecting a security threat; customers could not access accounts for more than 24 hours.",
@@ -105,7 +149,7 @@
    "snippet": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
    "published": "2026-12-18T20:12:09.000Z",
    "also": [],
-   "score": 1.48,
+   "score": 1.37,
    "image": "/img/news/8e65929329.webp",
    "t": "2026-12-18",
    "summary": "Cyberattacks disrupted operations at two Polish energy firms and may have compromised data.",
@@ -114,28 +158,6 @@
     "cyberattacks",
     "energy",
     "operations"
-   ],
-   "ai": true
-  },
-  {
-   "id": "80944e86e4",
-   "section": "cyber",
-   "source": "BleepingComputer",
-   "weight": 0.6,
-   "title": "Side-channel attack could leak 1Password vault data to any site",
-   "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-   "snippet": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
-   "published": "2026-12-18T19:54:51.000Z",
-   "also": [],
-   "score": 1.48,
-   "image": "/img/news/80944e86e4.webp",
-   "t": "2026-12-18",
-   "summary": "A vulnerability in the 1Password browser extension's default configuration could expose personal and payment data to websites when a vault is unlocked.",
-   "why": "Check extension exposure and avoid browsing untrusted sites while a password vault is unlocked.",
-   "tags": [
-    "1Password",
-    "browser extension",
-    "vault"
    ],
    "ai": true
   },
@@ -149,7 +171,7 @@
    "snippet": "Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them. The post The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement appeared first on Unit 42 .",
    "published": "2026-12-18T15:00:21.000Z",
    "also": [],
-   "score": 1.47,
+   "score": 1.36,
    "image": "/img/news/c5f88e5ab2.webp",
    "t": "2026-12-18",
    "summary": "Unit 42 describes Com-affiliated attackers hijacking enterprise identities for cloud lateral movement and extortion, and discusses how defenders can detect them.",
@@ -158,6 +180,28 @@
     "identity",
     "cloud",
     "extortion"
+   ],
+   "ai": true
+  },
+  {
+   "id": "80944e86e4",
+   "section": "cyber",
+   "source": "BleepingComputer",
+   "weight": 0.6,
+   "title": "Side-channel attack could leak 1Password vault data to any site",
+   "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+   "snippet": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+   "published": "2026-12-18T19:54:51.000Z",
+   "also": [],
+   "score": 1.36,
+   "image": "/img/news/80944e86e4.webp",
+   "t": "2026-12-18",
+   "summary": "A vulnerability in the 1Password browser extension's default configuration could expose personal and payment data to websites when a vault is unlocked.",
+   "why": "Check extension exposure and avoid browsing untrusted sites while a password vault is unlocked.",
+   "tags": [
+    "1Password",
+    "browser extension",
+    "vault"
    ],
    "ai": true
   },
@@ -171,7 +215,7 @@
    "snippet": "Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.",
    "published": "2026-12-18T18:32:00.000Z",
    "also": [],
-   "score": 1.45,
+   "score": 1.33,
    "image": "/img/news/842f889b3c.webp",
    "t": "2026-12-18",
    "summary": "The Record reports that Italy’s proposed law would restrict social media use for children aged 13 or younger, joining countries that have enacted bans.",
@@ -184,45 +228,24 @@
    "ai": true
   },
   {
-   "id": "715f3b40e6",
-   "section": "cyber",
-   "source": "Microsoft Security",
+   "id": "1153ddd50b",
+   "section": "warfare",
+   "source": "The War Zone",
    "weight": 0.6,
-   "title": "Accelerating the transition to stronger cryptography",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
-   "snippet": "The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced. The post Accelerating the transition to stronger cryptography appeared first on Microsoft Security Blog .",
-   "published": "2026-12-18T17:00:00.000Z",
+   "title": "Are Russian Logistical Movements Into Its Kaliningrad Exclave A Threat?",
+   "url": "https://www.twz.com/air/are-russian-logistical-movements-into-its-kaliningrad-exclave-a-threat",
+   "snippet": "A surge of Russian cargo flights to Kaliningrad and coordinated ominous messaging from Moscow are raising concerns. The post Are Russian Logistical Movements Into Its Kaliningrad Exclave A Threat? appeared first on TWZ .",
+   "published": "2026-12-19T02:00:03.000Z",
    "also": [],
-   "score": 1.41,
-   "image": "/img/news/715f3b40e6.webp",
-   "t": "2026-12-18",
-   "summary": "Microsoft Security describes the move to post-quantum cryptography as a consequential security transition.",
-   "why": "Organizations should assess how a transition to stronger cryptography could affect their systems.",
+   "score": 1.49,
+   "image": "/img/news/1153ddd50b.webp",
+   "t": "2026-12-19",
+   "summary": "The article describes a surge in Russian cargo flights to Kaliningrad and coordinated messaging from Moscow as raising concerns about logistical movements.",
+   "why": "The flights and messaging make logistics into the exclave an operational and regional security issue to monitor.",
    "tags": [
-    "post-quantum cryptography",
-    "security"
-   ],
-   "ai": true
-  },
-  {
-   "id": "4794266699",
-   "section": "cyber",
-   "source": "Microsoft Security",
-   "weight": 0.6,
-   "title": "MDASH helps teams strengthen cryptography in source code",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
-   "snippet": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. The post MDASH helps teams strengthen cryptography in source code appeared first on Microsoft Security Blog .",
-   "published": "2026-12-18T17:00:00.000Z",
-   "also": [],
-   "score": 1.41,
-   "image": "/img/news/4794266699.webp",
-   "t": "2026-12-18",
-   "summary": "Microsoft Security says MDASH detects cryptography in source code to help teams assess security impact and plan a post-quantum transition.",
-   "why": "Use code scanning to identify cryptography that may need review during transition planning.",
-   "tags": [
-    "MDASH",
-    "source code",
-    "cryptography"
+    "Kaliningrad",
+    "cargo flights",
+    "logistics"
    ],
    "ai": true
   },
@@ -236,7 +259,7 @@
    "snippet": "As the AI model how we defend ourselves from the AI model. The post Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week appeared first on TWZ .",
    "published": "2026-12-18T23:20:00.000Z",
    "also": [],
-   "score": 1.55,
+   "score": 1.43,
    "image": "/img/news/3f029541e3.webp",
    "t": "2026-12-19",
    "summary": "The post raises the question of how to defend against AI models, but offers little further detail in the snippet.",
@@ -257,7 +280,7 @@
    "snippet": "Epirus' Leonidas high-power microwave counter-drone system is finally making its operational stateside debut. The post Swarm-Zapping High-Power Microwave Weapon To Make First U.S. Base Deployment appeared first on TWZ .",
    "published": "2026-12-18T21:39:15.000Z",
    "also": [],
-   "score": 1.51,
+   "score": 1.4,
    "image": "/img/news/a069867468.webp",
    "t": "2026-12-18",
    "summary": "Epirus' Leonidas high-power microwave counter-drone system is making its operational stateside debut.",
@@ -265,6 +288,28 @@
    "tags": [
     "high-power microwave",
     "counter-drone"
+   ],
+   "ai": true
+  },
+  {
+   "id": "da47f70a4c",
+   "section": "warfare",
+   "source": "Defense News",
+   "weight": 0.5,
+   "title": "L3Harris breaks ground on $1B rocket motor campus as defense bill stalls",
+   "url": "https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/",
+   "snippet": "A $1 billion expansion of the L3Harris solid rocket motor campus in Virginia will triple munitions manufacturing to meet the military's growing needs, the company said.",
+   "published": "2026-12-19T02:14:00.000Z",
+   "also": [],
+   "score": 1.39,
+   "image": "/img/news/da47f70a4c.webp",
+   "t": "2026-12-19",
+   "summary": "L3Harris says its $1 billion Virginia campus expansion will triple solid rocket motor manufacturing to meet the military’s growing needs.",
+   "why": "The planned expansion highlights the role of manufacturing capacity in meeting military munitions needs.",
+   "tags": [
+    "L3Harris",
+    "rocket motor",
+    "manufacturing"
    ],
    "ai": true
   },
@@ -278,7 +323,7 @@
    "snippet": "Welcome to The Adversarial. Every other week, we’ll provide you with expert analysis on America’s greatest challengers: China, Russia, Iran, North Korea, and jihadists. Read more below.***IranIran and the United States continue to trade low-level attacks in and around the Strait of Hormuz, including an attempted Irania",
    "published": "2026-12-18T20:15:51.000Z",
    "also": [],
-   "score": 1.48,
+   "score": 1.37,
    "image": "/img/news/88fb963264.webp",
    "t": "2026-12-18",
    "summary": "The article previews analysis of challenges including China, Russia, Iran, North Korea, and jihadists; it says Iran and the United States continue low-level attacks.",
@@ -300,7 +345,7 @@
    "snippet": "The Army had an eventful 2026, marked by leadership shakeups, efforts to modernize Arctic warfare and develop lower-cost munitions, and a strategic shift toward more centralized guidance under acting Chief of Staff Gen. Christopher LaNeve.",
    "published": "2026-12-18T20:00:00.000Z",
    "also": [],
-   "score": 1.48,
+   "score": 1.37,
    "image": "/img/news/d82a60de75.webp",
    "t": "2026-12-18",
    "summary": "The Army's 2026 included leadership changes, Arctic warfare modernization, lower-cost munitions efforts, and a shift toward more centralized guidance.",
@@ -322,7 +367,7 @@
    "snippet": "The German-designed GMF140 would be more heavily armed than the canceled Constellation class and far more so than the new FF(X). The post German Bid To Sell The U.S. Navy New Frigates Expands With Tampa Shipyard Plan appeared first on TWZ .",
    "published": "2026-12-18T18:59:12.000Z",
    "also": [],
-   "score": 1.46,
+   "score": 1.34,
    "image": "/img/news/9d7b8ce49e.webp",
    "t": "2026-12-18",
    "summary": "The War Zone reports that a German-designed GMF140 frigate proposal would be more heavily armed than the canceled Constellation class and new FF(X).",
@@ -344,7 +389,7 @@
    "snippet": "This was the fourth Ukrainian attack on the bridge in just over a month with just the railway span still standing. The post Ukraine Makes Another Run At Dropping Russia’s Kerch Bridge Rail Span appeared first on TWZ .",
    "published": "2026-12-18T17:29:09.000Z",
    "also": [],
-   "score": 1.43,
+   "score": 1.31,
    "image": "/img/news/688c427583.webp",
    "t": "2026-12-18",
    "summary": "The War Zone reports another Ukrainian attack on the Kerch Bridge rail span, which it says was the fourth in just over a month.",
@@ -357,50 +402,6 @@
    "ai": true
   },
   {
-   "id": "ffe4c94733",
-   "section": "warfare",
-   "source": "Breaking Defense",
-   "weight": 0.6,
-   "title": "GM Defense to make Tomahawk missile parts in new deal with Raytheon",
-   "url": "https://breakingdefense.com/2026/12/gm-defense-to-make-tomahawk-missile-parts-in-new-deal-with-raytheon/",
-   "snippet": "GM Defense will produce “precision-engineered components essential to Tomahawk’s long-range strike capabilities,” Raytheon’s parent company RTX stated in a news release.",
-   "published": "2026-12-18T16:35:00.000Z",
-   "also": [],
-   "score": 1.41,
-   "image": "/img/news/ffe4c94733.webp",
-   "t": "2026-12-18",
-   "summary": "Breaking Defense reports that GM Defense will make components for Tomahawk’s long-range strike capabilities, according to RTX.",
-   "why": "The deal concerns production of components for a long-range strike system.",
-   "tags": [
-    "GM Defense",
-    "Tomahawk",
-    "components"
-   ],
-   "ai": true
-  },
-  {
-   "id": "449fba0711",
-   "section": "warfare",
-   "source": "Breaking Defense",
-   "weight": 0.6,
-   "title": "Finland’s Navy picks Israeli ATMOS artillery to replace fixed coastal guns",
-   "url": "https://breakingdefense.com/2026/12/finlands-navy-picks-israeli-atmos-artillery-to-replace-fixed-coastal-guns/",
-   "snippet": "“The Israeli ATMOS was the only tender that met the military capability requirements for a Finnish Navy coastal artillery system,” Defense Minister Antti Häkkänen said.",
-   "published": "2026-12-18T15:51:34.000Z",
-   "also": [],
-   "score": 1.39,
-   "image": "/img/news/449fba0711.webp",
-   "t": "2026-12-18",
-   "summary": "Breaking Defense reports that Finland’s Navy selected Israeli ATMOS artillery for a coastal artillery system.",
-   "why": "The selection concerns Finland’s coastal artillery capability.",
-   "tags": [
-    "Finland",
-    "ATMOS",
-    "coastal artillery"
-   ],
-   "ai": true
-  },
-  {
    "id": "1094eafacd",
    "section": "geo",
    "source": "BBC World",
@@ -408,14 +409,14 @@
    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
    "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss",
    "snippet": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-   "published": "2026-12-18T21:45:15.000Z",
+   "published": "2026-12-19T05:13:33.000Z",
    "also": [
     {
      "source": "DW",
      "url": "https://www.dw.com/en/ukraine-reportedly-strikes-kerch-bridge-linking-crimea-with-russia/a-80261172?maca=en-rss-en-all-1573-rdf"
     }
    ],
-   "score": 1.86,
+   "score": 1.91,
    "image": "/img/news/1094eafacd.webp",
    "t": "2026-12-18",
    "summary": "A Moscow-installed official said Ukraine struck a Russian bridge to Crimea; train services were temporarily suspended, and damage was unclear.",
@@ -424,6 +425,72 @@
     "bridge",
     "Crimea",
     "train services"
+   ],
+   "ai": true
+  },
+  {
+   "id": "2b09c9ea3e",
+   "section": "geo",
+   "source": "BBC World",
+   "weight": 0.6,
+   "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+   "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&amp;at_campaign=rss",
+   "snippet": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
+   "published": "2026-12-19T03:10:23.000Z",
+   "also": [],
+   "score": 1.51,
+   "image": "/img/news/2b09c9ea3e.webp",
+   "t": "2026-12-19",
+   "summary": "Japan approved a major defence spending boost, citing a strong sense of crisis. Its plan calls China its greatest strategic challenge; Beijing accused Tokyo of threatening regional peace.",
+   "why": "The plan and Beijing’s response signal competing regional security concerns relevant to geopolitical analysis.",
+   "tags": [
+    "Japan",
+    "China",
+    "defence spending"
+   ],
+   "ai": true
+  },
+  {
+   "id": "669a141ade",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "Hegseth casts himself apart from ‘boring’ conservatives",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hegseth-casts-himself-apart-from-boring-conservatives?traffic_source=rss",
+   "snippet": "US Defense Secretary Pete Hegseth delivered a campaign-style speech at Turning Point USA’s AmericaFest.",
+   "published": "2026-12-19T05:20:28.000Z",
+   "also": [],
+   "score": 1.46,
+   "image": "/img/news/669a141ade.webp",
+   "t": "2026-12-19",
+   "summary": "US Defense Secretary Pete Hegseth delivered a campaign-style speech at Turning Point USA’s AmericaFest.",
+   "why": "The speech’s campaign-style format is relevant to tracking political messaging by a senior defence official.",
+   "tags": [
+    "Hegseth",
+    "speech",
+    "AmericaFest"
+   ],
+   "ai": true
+  },
+  {
+   "id": "8c84a8690a",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "Hezbollah supporters launch fireworks toward govt headquarters",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters?traffic_source=rss",
+   "snippet": "Hezbollah supporters launch fireworks toward govt headquarters",
+   "published": "2026-12-19T04:06:15.000Z",
+   "also": [],
+   "score": 1.43,
+   "image": "/img/news/8c84a8690a.webp",
+   "t": "2026-12-19",
+   "summary": "The title says Hezbollah supporters launched fireworks toward government headquarters.",
+   "why": "The reported action places supporters and government headquarters in focus amid a public display.",
+   "tags": [
+    "Hezbollah",
+    "fireworks",
+    "headquarters"
    ],
    "ai": true
   },
@@ -437,7 +504,7 @@
    "snippet": "Despite Bratislava’s overtures to Moscow, Slovakia’s interests in prosperity for its eastern regions and energy security make a compelling case for closer ties with Kyiv. The post Slovakia’s national interests could bring it closer to Ukraine appeared first on Atlantic Council .",
    "published": "2026-12-18T21:59:38.000Z",
    "also": [],
-   "score": 1.52,
+   "score": 1.41,
    "image": "/img/news/68def3120c.webp",
    "t": "2026-12-18",
    "summary": "The article says Slovakia's eastern-region prosperity and energy security could support closer ties with Ukraine, despite overtures to Moscow.",
@@ -459,7 +526,7 @@
    "snippet": "Tokyo approves a national security and defense strategy that aims to prepare the country for prolonged regional war.",
    "published": "2026-12-18T20:57:46.000Z",
    "also": [],
-   "score": 1.5,
+   "score": 1.39,
    "image": "/img/news/ab1ea28e21.webp",
    "t": "2026-12-18",
    "summary": "Tokyo approved a national security and defense strategy intended to prepare Japan for prolonged regional war.",
@@ -481,7 +548,7 @@
    "snippet": "Trump threatens to pull US troops in meeting with South Korean leader",
    "published": "2026-12-19T00:52:41.000Z",
    "also": [],
-   "score": 1.48,
+   "score": 1.37,
    "image": "/img/news/d55555420e.webp",
    "t": "2026-12-19",
    "summary": "Al Jazeera reports that Trump threatened to pull US troops during a meeting with South Korea’s leader.",
@@ -502,7 +569,7 @@
    "snippet": "Test yourself on the week of Dec. 12: Israel launches a commission of inquiry, world leaders attend the G-20 summit, and Taiwan signs an agreement with Japan.",
    "published": "2026-12-18T19:03:28.000Z",
    "also": [],
-   "score": 1.46,
+   "score": 1.35,
    "image": "/img/news/b658350ab0.webp",
    "t": "2026-12-18",
    "summary": "A quiz on the week of Dec. 12 covers an Israel inquiry, the G-20 summit, and an agreement between Taiwan and Japan.",
@@ -511,72 +578,6 @@
     "Israel",
     "G-20",
     "Taiwan"
-   ],
-   "ai": true
-  },
-  {
-   "id": "58c32d1bb8",
-   "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
-   "snippet": "Iran claims the US continues to arm dissidents, saying nearly 500 smuggled weapons have been seized in a month.",
-   "published": "2026-12-19T00:00:00.000Z",
-   "also": [],
-   "score": 1.46,
-   "image": "/img/news/58c32d1bb8.webp",
-   "t": "2026-12-19",
-   "summary": "Iran claims the US continues to arm dissidents and says nearly 500 smuggled weapons were seized in a month.",
-   "why": "The claim highlights contested allegations about weapons and support for dissidents.",
-   "tags": [
-    "Iran",
-    "weapons",
-    "dissidents"
-   ],
-   "ai": true
-  },
-  {
-   "id": "aee4fdf4dc",
-   "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Canada’s commitment to international law stops at Palestine",
-   "url": "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss",
-   "snippet": "A new tribunal report lays bare the extent of Canadian complicity in Israel's crimes, past and present.",
-   "published": "2026-12-18T23:55:31.000Z",
-   "also": [],
-   "score": 1.46,
-   "image": "/img/news/aee4fdf4dc.webp",
-   "t": "2026-12-19",
-   "summary": "Al Jazeera says a new tribunal report describes Canadian complicity in Israel’s crimes, past and present.",
-   "why": "The report raises questions about Canada’s position on international law and Palestine.",
-   "tags": [
-    "international law",
-    "Palestine",
-    "Canada"
-   ],
-   "ai": true
-  },
-  {
-   "id": "40461f6e91",
-   "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Drones hit three ships off Romania, leaving one captain missing",
-   "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
-   "snippet": "Attacks take place in two waves near the Romanian port of Sulina, close to the Ukrainian border.",
-   "published": "2026-12-18T23:24:58.000Z",
-   "also": [],
-   "score": 1.45,
-   "image": "/img/news/40461f6e91.webp",
-   "t": "2026-12-19",
-   "summary": "Drones hit three ships in two waves near Romania’s port of Sulina, close to the Ukrainian border; one captain is missing.",
-   "why": "The attacks put shipping near the Romanian-Ukrainian border in focus.",
-   "tags": [
-    "drones",
-    "ships",
-    "Sulina"
    ],
    "ai": true
   }
@@ -728,47 +729,47 @@
   }
  ],
  "run_today": [
-  "Review CISA’s Known Exploited Vulnerabilities Catalog for newly added vulnerabilities relevant to your systems.",
-  "Remind developers to verify interview requests and avoid running files from untrusted sources on personal devices.",
-  "Check whether any FreshBooks-dependent workflows need an alternative while the platform is offline."
+  "Check CISA’s KEV catalog for vulnerabilities affecting systems you manage.",
+  "Review cPanel and WHM deployments for the Acronis Backup plugin and prioritize applicable fixes.",
+  "Review Facebook account activity and remove untrusted apps, including apps claiming to be Meta Muse."
  ],
  "learn": [
   {
    "domain": "cyber",
-   "term": "Known Exploited Vulnerabilities Catalog",
-   "explainer": "A catalog of vulnerabilities known to be exploited. CISA’s addition of vulnerabilities to it gives defenders a list to review when checking systems for known weaknesses.",
-   "from_id": "a9ddf10af1",
-   "from": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-   "fromSource": "CISA Advisories"
+   "term": "Known Exploited Vulnerabilities (KEV) catalog",
+   "explainer": "A catalog CISA uses to list vulnerabilities it identifies as known exploited. Its entries can help defenders prioritize which issues to investigate and address.",
+   "from_id": "fb7a1aeafc",
+   "from": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+   "fromSource": "The Hacker News"
   },
   {
    "domain": "warfare",
-   "term": "high-power microwave counter-drone system",
-   "explainer": "A system described as using high-power microwave technology to counter drones. The story says the Leonidas system is making its operational stateside debut.",
-   "from_id": "40461f6e91",
-   "from": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
-   "fromSource": "Al Jazeera"
+   "term": "solid rocket motor",
+   "explainer": "A rocket motor that uses solid propellant. In this item, L3Harris says its planned campus expansion will increase manufacturing of these motors.",
+   "from_id": "da47f70a4c",
+   "from": "https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/",
+   "fromSource": "Defense News"
   },
   {
    "domain": "geo",
-   "term": "Sulina",
-   "explainer": "A Romanian port near the Ukrainian border. Its location helps place the reported ship attacks in a specific border-area maritime setting.",
-   "from_id": "40461f6e91",
-   "from": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
-   "fromSource": "Al Jazeera"
+   "term": "strategic challenge",
+   "explainer": "A concern a government identifies as important to its security and planning. Japan’s plan describes China as its greatest strategic challenge.",
+   "from_id": "2b09c9ea3e",
+   "from": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&amp;at_campaign=rss",
+   "fromSource": "BBC World"
   }
  ],
  "analysis": {
-  "headline": "Disruption and contested claims across digital and physical systems",
+  "headline": "Security Signals Span Infrastructure, Defence and Regional Tensions",
   "paragraphs": [
-   "The stories point to different forms of disruption: a reported strike temporarily suspended train services, while a high-power microwave counter-drone system is making its operational debut. The snippets do not establish a connection between these events, but both put infrastructure and operational continuity in view.",
-   "The cyber reports describe vulnerabilities added to CISA’s catalog, a breach linked by 1Password to malware on a developer’s personal computer, exposed Quest Diagnostics health data, and FreshBooks taking systems offline after a security threat. Together, they suggest defenders must track both known weaknesses and pathways through people and service providers.",
-   "For analysts, the accounts vary in certainty and attribution: Russia’s transport ministry reported the service suspension, and 1Password described the alleged entry point. Watch for clearer detail on the bridge damage, the vulnerability entries, and how the reported cyber incidents affect customers and operations."
+   "The stories point to pressure across several kinds of systems: CISA’s vulnerability catalog, a reported bridge strike affecting train services, and Japan’s defence spending plan. These items concern infrastructure and security, but the snippets do not establish a direct connection between them.",
+   "For defenders, the CISA catalog item and the Acronis plugin report make vulnerability tracking and exposure checks relevant. For analysts, Russia’s account of the bridge incident and Japan’s stated concern about China show how official claims and responses shape the available picture. The extent of the bridge damage remains unclear.",
+   "The Kaliningrad report adds logistics and messaging to the day’s security picture, while the Meta Muse headline raises an account-security concern. Watch for further detail on vulnerabilities, the bridge damage, and the reported movements; the supplied snippets leave important questions unresolved."
   ],
   "takeaways": [
-   "Check systems against CISA’s newly added vulnerabilities.",
-   "Treat interview-related files and requests as a potential malware route.",
-   "Separate reported operational effects from unresolved damage or incident details."
+   "Check exposed systems against CISA’s vulnerability catalog.",
+   "Treat the bridge damage assessment as unresolved.",
+   "Track official claims alongside regional security signals."
   ]
  },
  "health": [
@@ -788,13 +789,13 @@
    "name": "BleepingComputer",
    "section": "cyber",
    "ok": true,
-   "n": 15
+   "n": 11
   },
   {
    "name": "The Hacker News",
    "section": "cyber",
    "ok": true,
-   "n": 17
+   "n": 15
   },
   {
    "name": "The Record",
@@ -806,7 +807,7 @@
    "name": "SecurityWeek",
    "section": "cyber",
    "ok": true,
-   "n": 10
+   "n": 8
   },
   {
    "name": "Help Net Security",
@@ -854,13 +855,13 @@
    "name": "The War Zone",
    "section": "warfare",
    "ok": true,
-   "n": 9
+   "n": 7
   },
   {
    "name": "Breaking Defense",
    "section": "warfare",
    "ok": true,
-   "n": 11
+   "n": 10
   },
   {
    "name": "Defense One",
@@ -878,7 +879,7 @@
    "name": "Naval News",
    "section": "warfare",
    "ok": true,
-   "n": 4
+   "n": 3
   },
   {
    "name": "Bellingcat",
@@ -896,7 +897,7 @@
    "name": "UK Ministry of Defence",
    "section": "warfare",
    "ok": true,
-   "n": 4
+   "n": 2
   },
   {
    "name": "International Crisis Group",
@@ -920,7 +921,7 @@
    "name": "Foreign Policy",
    "section": "geo",
    "ok": true,
-   "n": 7
+   "n": 4
   },
   {
    "name": "SpaceNews",
@@ -938,13 +939,13 @@
    "name": "The Diplomat",
    "section": "geo",
    "ok": true,
-   "n": 8
+   "n": 7
   },
   {
    "name": "SatNews",
    "section": "geo",
    "ok": true,
-   "n": 6
+   "n": 2
   },
   {
    "name": "BBC World",
@@ -956,13 +957,13 @@
    "name": "Al Jazeera",
    "section": "geo",
    "ok": true,
-   "n": 10
+   "n": 7
   },
   {
    "name": "DW",
    "section": "geo",
    "ok": true,
-   "n": 8
+   "n": 6
   }
  ]
 }
