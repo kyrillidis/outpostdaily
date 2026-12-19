@@ -1,33 +1,13 @@
 {
- "updated": "2026-12-19T13:31:22.294Z",
+ "updated": "2026-12-19T17:49:25.945Z",
  "health": [
-  {
-   "name": "CISA Advisories",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "Krebs on Security",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "The DFIR Report",
-   "ok": true,
-   "n": 0
-  },
   {
    "name": "BleepingComputer",
    "ok": true,
-   "n": 0
+   "n": 2
   },
   {
-   "name": "Al Jazeera",
-   "ok": true,
-   "n": 9
-  },
-  {
-   "name": "The Record",
+   "name": "CISA Advisories",
    "ok": true,
    "n": 0
   },
@@ -37,14 +17,9 @@
    "error": "HTTP 410"
   },
   {
-   "name": "MarketWatch",
+   "name": "The Record",
    "ok": true,
-   "n": 3
-  },
-  {
-   "name": "BBC World",
-   "ok": true,
-   "n": 1
+   "n": 0
   },
   {
    "name": "The Hacker News",
@@ -52,17 +27,32 @@
    "n": 0
   },
   {
-   "name": "Hackread",
+   "name": "The DFIR Report",
    "ok": true,
    "n": 0
+  },
+  {
+   "name": "MarketWatch",
+   "ok": true,
+   "n": 10
+  },
+  {
+   "name": "Krebs on Security",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "BBC World",
+   "ok": true,
+   "n": 3
+  },
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "n": 11
   },
   {
    "name": "Dark Reading",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "Daily Dark Web",
    "ok": true,
    "n": 0
   },
@@ -72,22 +62,32 @@
    "n": 2
   },
   {
-   "name": "Security Affairs",
+   "name": "Hackread",
    "ok": true,
-   "n": 2
+   "n": 0
   },
   {
    "name": "DarkForums",
-   "ok": true,
-   "n": 7
+   "ok": false,
+   "error": "fetch failed"
   },
   {
-   "name": "SOCRadar blog",
+   "name": "Daily Dark Web",
    "ok": true,
    "n": 0
   },
   {
    "name": "BreachForums",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "Security Affairs",
+   "ok": true,
+   "n": 1
+  },
+  {
+   "name": "SOCRadar blog",
    "ok": true,
    "n": 0
   },
@@ -118,6 +118,226 @@
   }
  ],
  "items": [
+  {
+   "id": "nd32c72496e",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-19T17:22:40.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nb117f0a8e6",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Gas station explosion injures several and destroys cars in Nigeria",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
+   "published": "2026-12-19T17:22:24.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "na37bd512ee",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Gaza family mourns mother and daughter killed in Israeli strike",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
+   "published": "2026-12-19T17:20:20.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n82eec8b8e6",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+   "published": "2026-12-19T17:19:35.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n2e60650162",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
+   "published": "2026-12-19T16:46:55.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ned4606eb55",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Security Affairs",
+   "title": "Russian hacker sentenced to 100 months for attacks on US and European energy infrastructure",
+   "url": "https://securityaffairs.com/205977/cyber-crime/russian-hacker-sentenced-to-100-months-for-attacks-on-us-and-european-energy-infrastructure.html",
+   "published": "2026-12-19T16:39:18.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n3607d7fa2d",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+   "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-19T15:59:59.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n2216d25cb2",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+   "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+   "published": "2026-12-19T15:45:05.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nf595eb2636",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+   "published": "2026-12-19T15:26:32.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ndd53c142f6",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "published": "2026-12-19T15:17:34.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n9c5c3004d2",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
+   "url": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
+   "published": "2026-12-19T15:13:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nf2246d18e9",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+   "published": "2026-12-19T15:11:58.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n3f52678ee1",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+   "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+   "published": "2026-12-19T15:00:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nbc611a35c4",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
+   "url": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+   "published": "2026-12-19T15:00:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n2f0fd40845",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
+   "published": "2026-12-19T14:07:34.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n4b91197efa",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+   "url": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
+   "published": "2026-12-19T14:00:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n8baa9d08fa",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
+   "published": "2026-12-19T13:41:45.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n216b8a7700",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
+   "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
+   "published": "2026-12-19T13:33:31.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nfb09a53da4",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
+   "url": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
+   "published": "2026-12-19T13:31:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n18572cb425",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
+   "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
+   "published": "2026-12-19T13:29:43.000Z",
+   "severity": "normal",
+   "verified": true
+  },
   {
    "id": "na18ac02f4d",
    "kind": "news",
@@ -3140,94 +3360,6 @@
    "title": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
    "url": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss",
    "published": "2026-12-16T17:52:13.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nd98356197d",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "City of Omaha and surrounding county government offices closed after cyberattack",
-   "url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
-   "published": "2026-12-16T17:24:00.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n9aeecdebea",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-   "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-   "published": "2026-12-16T17:00:55.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n6d181fbae6",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-   "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-   "published": "2026-12-16T16:56:17.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "nb11e4ef71b",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-   "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-   "published": "2026-12-16T16:46:07.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "na6336a66b6",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Hackread",
-   "title": "19 Firefox Extensions Pose as Support Tools to Steal Banking Passwords",
-   "url": "https://hackread.com/19-firefox-extensions-support-tools-steal-bank-passwords/",
-   "published": "2026-12-16T16:45:38.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n1f3a8ef67e",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "‘We want to avoid costly mistakes’: My son will receive a $300,000 settlement. How does he protect it from the IRS?",
-   "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-   "published": "2026-12-16T14:00:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n0fc851aed1",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Plunging gas prices give shoppers a boost. Retail sales rose sharply and pointed to a strong economy.",
-   "url": "https://www.marketwatch.com/story/plunging-gas-prices-give-shoppers-a-boost-retail-sales-rose-sharply-in-november-ac52c185?mod=mw_rss_topstories",
-   "published": "2026-12-16T13:46:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n5b013436b7",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Principal Financial and Allstate say its outages were no big deal. The stock market says otherwise.",
-   "url": "https://www.marketwatch.com/story/principal-financial-and-allstate-say-its-outages-were-no-big-deal-the-stock-market-says-otherwise-0bbbc9b4?mod=mw_rss_topstories",
-   "published": "2026-12-16T13:45:00.000Z",
    "severity": "normal",
    "verified": true
   }
