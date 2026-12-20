@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:05:13.983Z",
+ "updated": "2026-12-20T18:15:10.073Z",
  "health": [
   {
    "name": "CISA Advisories",
@@ -7,12 +7,22 @@
    "n": 0
   },
   {
+   "name": "BleepingComputer",
+   "ok": true,
+   "n": 1
+  },
+  {
    "name": "X cyber",
    "ok": false,
    "error": "HTTP 410"
   },
   {
-   "name": "BleepingComputer",
+   "name": "MarketWatch",
+   "ok": true,
+   "n": 6
+  },
+  {
+   "name": "Krebs on Security",
    "ok": true,
    "n": 0
   },
@@ -22,32 +32,32 @@
    "n": 0
   },
   {
-   "name": "MarketWatch",
-   "ok": true,
-   "n": 5
-  },
-  {
-   "name": "Krebs on Security",
-   "ok": true,
-   "n": 0
-  },
-  {
    "name": "Al Jazeera",
    "ok": true,
-   "n": 8
+   "n": 10
   },
   {
    "name": "The Record",
    "ok": true,
-   "n": 0
+   "n": 2
   },
   {
    "name": "BBC World",
    "ok": true,
-   "n": 2
+   "n": 3
   },
   {
    "name": "The Hacker News",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "Dark Reading",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "SecurityWeek",
    "ok": true,
    "n": 0
   },
@@ -62,11 +72,6 @@
    "n": 0
   },
   {
-   "name": "SecurityWeek",
-   "ok": true,
-   "n": 1
-  },
-  {
    "name": "DarkForums",
    "ok": false,
    "error": "fetch failed"
@@ -74,12 +79,7 @@
   {
    "name": "Security Affairs",
    "ok": true,
-   "n": 2
-  },
-  {
-   "name": "Dark Reading",
-   "ok": true,
-   "n": 0
+   "n": 3
   },
   {
    "name": "BreachForums",
@@ -118,6 +118,215 @@
   }
  ],
  "items": [
+  {
+   "id": "nbc318a78ce",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-20T17:57:08.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nedc75d46da",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+   "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
+   "published": "2026-12-20T17:55:17.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n28bf436d8f",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
+   "published": "2026-12-20T17:39:17.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nf9af39432e",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+   "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+   "published": "2026-12-20T16:46:28.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "ne31a255f46",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Record",
+   "title": "Senate approves FISA renewal, sending it to Trump",
+   "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+   "published": "2026-12-20T16:43:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ndfeebc62dd",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Jordan executes nine convicted of ‘terrorist’ crimes",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
+   "published": "2026-12-20T16:39:47.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n2c90111324",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+   "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-20T16:23:27.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n9b26e0db57",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Record",
+   "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+   "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+   "published": "2026-12-20T16:22:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n35e154b11a",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+   "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
+   "published": "2026-12-20T16:17:54.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nd4165d0c70",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Security Affairs",
+   "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 13",
+   "url": "https://securityaffairs.com/206045/ai/security-affairs-ai-cybersecurity-newsletter-round-13.html",
+   "published": "2026-12-20T16:05:02.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nec5eaab00a",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Fourth baby dies from severe cold in Gaza",
+   "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
+   "published": "2026-12-20T16:02:09.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nf1e22db722",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss",
+   "published": "2026-12-20T15:57:23.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nf866bbab4f",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
+   "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
+   "published": "2026-12-20T15:55:49.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n42b187ed40",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-20T15:50:30.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n7b58fe4596",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
+   "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
+   "published": "2026-12-20T15:29:28.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n4c1e91f01a",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+   "published": "2026-12-20T15:26:44.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n7e458e6d85",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
+   "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
+   "published": "2026-12-20T15:16:10.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nc6550a3729",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+   "url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+   "published": "2026-12-20T15:01:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nd5e179ad87",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Security Affairs",
+   "title": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 127",
+   "url": "https://securityaffairs.com/206032/malware/security-affairs-malware-newsletter-round-127.html",
+   "published": "2026-12-20T14:38:23.000Z",
+   "severity": "normal",
+   "verified": true
+  },
   {
    "id": "n1fcec399f2",
    "kind": "news",
@@ -2480,380 +2689,6 @@
    "title": "Qatar grant aims to ease Gaza’s fuel crisis",
    "url": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
    "published": "2026-12-17T18:17:15.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nc9bdc5eadc",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
-   "url": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss",
-   "published": "2026-12-17T18:07:28.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nab4ecc79af",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing",
-   "url": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
-   "published": "2026-12-17T17:47:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n018842a545",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-   "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-   "published": "2026-12-17T17:45:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n1fb003b9e7",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
-   "url": "https://therecord.media/canada-alberta-cyberattack-data",
-   "published": "2026-12-17T17:45:00.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n0107700018",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
-   "published": "2026-12-17T17:37:09.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n099115c886",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Germany sends Android device alerts to Keenadu malware victims",
-   "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-   "published": "2026-12-17T17:32:37.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nc53509786c",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Hackread",
-   "title": "Fake Holiday Party Invites Are Tricking Windows Users Into Installing ScreenConnect",
-   "url": "https://hackread.com/fake-holiday-party-invites-windows-users-screenconnect/",
-   "published": "2026-12-17T17:09:12.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n9299ace97d",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Jerusalem Daily: Floodwaters reach Gaza field hospital",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss",
-   "published": "2026-12-17T16:42:17.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n4c405e0a3b",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-   "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-   "published": "2026-12-17T16:38:25.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n41dcf1aa08",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t",
-   "url": "https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7?mod=mw_rss_topstories",
-   "published": "2026-12-17T16:28:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n19321c75f4",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Why the E.U. just fined TikTok $2 billion for acting like a ‘slot machine’ — and ordered it to kill infinite scroll",
-   "url": "https://www.marketwatch.com/story/why-the-e-u-just-fined-tiktok-2-billion-for-acting-like-a-slot-machine-and-ordered-it-to-kill-infinite-scroll-a0166743?mod=mw_rss_topstories",
-   "published": "2026-12-17T16:11:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n44d7f2abc7",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss",
-   "published": "2026-12-17T15:43:36.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n9620e9e435",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-   "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-   "published": "2026-12-17T15:29:51.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n09806c3bbf",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
-   "url": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
-   "published": "2026-12-17T15:10:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n13ee4340b5",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
-   "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
-   "published": "2026-12-17T15:08:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nf02dea7cfa",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.",
-   "url": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
-   "published": "2026-12-17T15:07:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "naf8748b3e2",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "They landed jobs in one of the worst markets for new grads in years. Here’s how they did it.",
-   "url": "https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d?mod=mw_rss_topstories",
-   "published": "2026-12-17T15:04:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n1ed2567a27",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Security Affairs",
-   "title": "Poland’s Energy Sector Faces Another Cyberattack, One Year After DynoWiper",
-   "url": "https://securityaffairs.com/205799/security/polands-energy-sector-faces-another-cyberattack-one-year-after-dynowiper.html",
-   "published": "2026-12-17T15:01:28.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n0a2deefea7",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-   "published": "2026-12-17T15:01:11.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "neb8595599a",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "House votes to extend powerful surveillance law, but faces obstacles in Senate",
-   "url": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
-   "published": "2026-12-17T14:59:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "na82e564db2",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
-   "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-   "published": "2026-12-17T14:55:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "na8eba6a078",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "SOCRadar blog",
-   "title": "PHP Security Update Fixes 5 Critical Flaws, Including mod_php RCE",
-   "url": "https://socradar.io/blog/php-security-update-critical-flaws/",
-   "published": "2026-12-17T14:54:44.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nd5942b39bf",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-   "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-   "published": "2026-12-17T14:49:19.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n803c706f1c",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "US Air Force officer first to be discharged for opposing Iran war",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss",
-   "published": "2026-12-17T14:47:50.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "naf814f518b",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "ECB hikes, Bank of England pauses. They split on one key question, and Fed officials are divided, too.",
-   "url": "https://www.marketwatch.com/story/ecb-hikes-bank-of-england-pauses-they-split-on-one-key-question-and-fed-officials-are-divided-too-d3ba1b34?mod=mw_rss_topstories",
-   "published": "2026-12-17T14:45:00.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n8b06de2473",
-   "kind": "news",
-   "group": "cyber",
-   "source": "SecurityWeek",
-   "title": "Redis Development Systems Hacked, Customer Data Exposed",
-   "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
-   "published": "2026-12-17T14:41:17.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n47f70c73ae",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Kataib Hezbollah fighters leave central Iraq after order",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/kataib-hezbollah-fighters-leave-central-iraq-after-order?traffic_source=rss",
-   "published": "2026-12-17T14:31:47.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nb386514133",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "Google agrees to $1 billion fine for requiring AI search for children",
-   "url": "https://therecord.media/google-ai-overview-ftc",
-   "published": "2026-12-17T14:30:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n20121af2d2",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "Suspected Chinese hackers use Telegram to target organization in Belarus",
-   "url": "https://therecord.media/belarus-silver-fox-china-malware",
-   "published": "2026-12-17T14:28:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n4c83a0ad4a",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-   "published": "2026-12-17T14:27:54.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nf585c5791c",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-   "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-   "published": "2026-12-17T14:24:20.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n84b206eccc",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Hackread",
-   "title": "OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027",
-   "url": "https://hackread.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/",
-   "published": "2026-12-17T14:15:37.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n83d6fe601a",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
-   "url": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
-   "published": "2026-12-17T14:15:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "na09a04fc5e",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "‘Different faces, same policies’: How Israel approved 3,000 West Bank units",
-   "url": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss",
-   "published": "2026-12-17T14:13:23.000Z",
    "severity": "normal",
    "verified": true
   }
