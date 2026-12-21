@@ -1,20 +1,15 @@
 {
- "updated": "2026-12-21T06:21:34.887Z",
+ "updated": "2026-12-21T15:50:22.958Z",
  "health": [
-  {
-   "name": "CISA Advisories",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "BleepingComputer",
-   "ok": true,
-   "n": 1
-  },
   {
    "name": "X cyber",
    "ok": false,
    "error": "HTTP 410"
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "n": 4
   },
   {
    "name": "Krebs on Security",
@@ -22,9 +17,19 @@
    "n": 0
   },
   {
-   "name": "The Record",
+   "name": "CISA Advisories",
    "ok": true,
    "n": 0
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "n": 5
+  },
+  {
+   "name": "MarketWatch",
+   "ok": true,
+   "n": 10
   },
   {
    "name": "The DFIR Report",
@@ -32,39 +37,24 @@
    "n": 0
   },
   {
-   "name": "MarketWatch",
+   "name": "The Record",
    "ok": true,
-   "n": 3
-  },
-  {
-   "name": "BBC World",
-   "ok": true,
-   "n": 1
+   "n": 2
   },
   {
    "name": "Al Jazeera",
    "ok": true,
-   "n": 5
+   "n": 7
+  },
+  {
+   "name": "BBC World",
+   "ok": true,
+   "n": 3
   },
   {
    "name": "Hackread",
    "ok": true,
-   "n": 0
-  },
-  {
-   "name": "The Hacker News",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "SecurityWeek",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "Dark Reading",
-   "ok": true,
-   "n": 0
+   "n": 4
   },
   {
    "name": "Daily Dark Web",
@@ -72,14 +62,24 @@
    "n": 0
   },
   {
-   "name": "Security Affairs",
+   "name": "SecurityWeek",
    "ok": true,
-   "n": 0
+   "n": 6
+  },
+  {
+   "name": "Dark Reading",
+   "ok": true,
+   "n": 5
   },
   {
    "name": "DarkForums",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "name": "Security Affairs",
    "ok": true,
-   "n": 7
+   "n": 1
   },
   {
    "name": "SOCRadar blog",
@@ -118,6 +118,490 @@
   }
  ],
  "items": [
+  {
+   "id": "n765a17cd03",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Hackread",
+   "title": "Apple Approved Fake Meta Muse Apps That Could Steal Facebook Sessions",
+   "url": "https://hackread.com/apple-fake-meta-muse-apps-steal-facebook-sessions/",
+   "published": "2026-12-21T15:44:10.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nc41d19710a",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Anthropic’s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift",
+   "url": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
+   "published": "2026-12-21T15:33:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n006278598f",
+   "kind": "news",
+   "group": "cyber",
+   "source": "Dark Reading",
+   "title": "How SelectQuote Turned Compliance Into Better Access Control",
+   "url": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
+   "published": "2026-12-21T15:27:39.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n6faff7b8cf",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Is it fair to ask a family member for a loan right before Christmas?",
+   "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+   "published": "2026-12-21T15:27:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ncee293d629",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "Coinbase data breach exposes customer KYC verification information",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+   "published": "2026-12-21T15:26:55.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n2bfa370fef",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+   "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+   "published": "2026-12-21T15:10:41.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nac7d0c43de",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Forget the dot-com bubble. The AI boom looks eerily like 1969 — and a 35% S&P 500 drop could be next.",
+   "url": "https://www.marketwatch.com/story/forget-the-dot-com-bubble-the-ai-boom-looks-eerily-like-1969-and-a-35-s-p-500-drop-could-be-next-6fb100fb?mod=mw_rss_topstories",
+   "published": "2026-12-21T15:05:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nd98fb7b169",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+   "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+   "published": "2026-12-21T15:01:11.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n52d266e151",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Record",
+   "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
+   "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+   "published": "2026-12-21T15:00:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n703fb7fddc",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "The firm behind 2026’s viral AI doomsday report says oral health is a good bet for 2027. Here’s what it’s warning investors about.",
+   "url": "https://www.marketwatch.com/story/the-firm-behind-2026s-viral-ai-doomsday-report-says-oral-health-is-a-good-bet-for-2027-heres-what-its-warning-investors-about-de538a7a?mod=mw_rss_topstories",
+   "published": "2026-12-21T14:59:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n7c7ead7680",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Hackread",
+   "title": "Ivan Montik on how to identify and develop future business leaders",
+   "url": "https://hackread.com/ivan-montik-how-to-develop-future-business-leaders/",
+   "published": "2026-12-21T14:50:51.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n498aa9b21f",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Hackread",
+   "title": "Reflectiz Finds Payment Card Skimmer Hidden in ArrowPOS Code, Exposing 290 Restaurant Ordering Pages",
+   "url": "https://hackread.com/reflectiz-finds-payment-card-skimmer-hidden-in-arrowpos-code-exposing-290-restaurant-ordering-pages/",
+   "published": "2026-12-21T14:40:50.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n0e008d2ddb",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
+   "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
+   "published": "2026-12-21T14:34:22.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ndd026eb215",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "China vows measures against US laws to restrict AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-21T14:30:59.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n7ed4470b81",
+   "kind": "news",
+   "group": "cyber",
+   "source": "Dark Reading",
+   "title": "America's Cybersecurity Wake-Up Call",
+   "url": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
+   "published": "2026-12-21T14:00:24.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n9c1d65794f",
+   "kind": "news",
+   "group": "cyber",
+   "source": "SecurityWeek",
+   "title": "2026: The Year Cybersecurity Changed Speed",
+   "url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
+   "published": "2026-12-21T14:00:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "naeb5948dee",
+   "kind": "news",
+   "group": "cyber",
+   "source": "SecurityWeek",
+   "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+   "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+   "published": "2026-12-21T13:45:35.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n7b5b44ae6a",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Serbia seeks probe into blasts: Why is Russia being blamed?",
+   "url": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss",
+   "published": "2026-12-21T13:24:24.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n4607a28f0d",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Record",
+   "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+   "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
+   "published": "2026-12-21T13:15:00.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n0c4c0ab913",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
+   "url": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida?traffic_source=rss",
+   "published": "2026-12-21T13:13:56.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n30b0043abb",
+   "kind": "news",
+   "group": "cyber",
+   "source": "SecurityWeek",
+   "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
+   "url": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
+   "published": "2026-12-21T13:10:55.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nd1c15c2cf0",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "European investigators to help Serbia establish cause of deadly explosion",
+   "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-21T13:08:30.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nee2503d12a",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize",
+   "url": "https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories",
+   "published": "2026-12-21T13:04:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nfc6d92de1d",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "Nestlé data breach exposed information of 1 million accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+   "published": "2026-12-21T12:56:24.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "ne28c0645ad",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+   "published": "2026-12-21T12:29:54.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n7baa63e339",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Look past the Santa Claus rally. Here’s where two Wall Street strategists see buying opportunities for 2027.",
+   "url": "https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories",
+   "published": "2026-12-21T12:24:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n5cf3c131c8",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Citadel Securities dodged the AI-stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
+   "url": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
+   "published": "2026-12-21T12:24:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n448dec40e6",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+   "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+   "published": "2026-12-21T12:21:36.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n09dc7d4505",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "French FM enters Gaza, calls on Israel to lift blockade",
+   "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
+   "published": "2026-12-21T12:12:28.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nf5fc6c5af7",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "North Korea’s growing nuclear and missile arsenal, visualised",
+   "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
+   "published": "2026-12-21T12:12:28.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nda69fb8342",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
+   "url": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
+   "published": "2026-12-21T11:59:08.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n4d8bc05ae1",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Security Affairs",
+   "title": "IoT and OT Systems: Europe’s Critical Infrastructure Faces Growing Cyber Threats",
+   "url": "https://securityaffairs.com/206106/ics-scada/iot-and-ot-systems-europes-critical-infrastructure-faces-growing-cyber-threats.html",
+   "published": "2026-12-21T11:48:36.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n3d78d88ef8",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Hackread",
+   "title": "Google Search Now Requires Sign-In To View Page 4 On Desktop, Even In Incognito",
+   "url": "https://hackread.com/google-search-sign-in-view-page-4-desktop-incognito/",
+   "published": "2026-12-21T11:46:26.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n3be4202b51",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "European railway operator Eurostar discloses data breach",
+   "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+   "published": "2026-12-21T11:38:02.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n3b559a864c",
+   "kind": "news",
+   "group": "cyber",
+   "source": "Dark Reading",
+   "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
+   "url": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
+   "published": "2026-12-21T11:30:35.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n993e626fc6",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+   "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+   "published": "2026-12-21T11:30:25.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n5d21b2cf1a",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "Your Post-Quantum Migration Needs Five Deadlines",
+   "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+   "published": "2026-12-21T11:30:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n207bd46ddb",
+   "kind": "news",
+   "group": "cyber",
+   "source": "SecurityWeek",
+   "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+   "url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+   "published": "2026-12-21T11:17:50.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n4781ef22d7",
+   "kind": "news",
+   "group": "cyber",
+   "source": "Dark Reading",
+   "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
+   "url": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
+   "published": "2026-12-21T11:14:11.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n6db80059b4",
+   "kind": "news",
+   "group": "cyber",
+   "source": "Dark Reading",
+   "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
+   "url": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
+   "published": "2026-12-21T11:05:15.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n18d8796c81",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
+   "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-21T10:43:28.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nfff176af3e",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+   "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
+   "published": "2026-12-21T10:43:05.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n4ce86ff394",
+   "kind": "news",
+   "group": "cyber",
+   "source": "SecurityWeek",
+   "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+   "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+   "published": "2026-12-21T10:40:10.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n87a8c49ee2",
+   "kind": "news",
+   "group": "cyber",
+   "source": "SecurityWeek",
+   "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+   "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+   "published": "2026-12-21T09:50:31.000Z",
+   "severity": "high",
+   "verified": true
+  },
   {
    "id": "n6c077ec310",
    "kind": "news",
@@ -1809,556 +2293,6 @@
    "title": "Russian strike sets wooden Ukrainian church ablaze",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
    "published": "2026-12-18T16:17:39.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n5026cde380",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
-   "url": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
-   "published": "2026-12-18T15:33:47.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n92642746f4",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
-   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-   "published": "2026-12-18T15:22:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "ncd999295a3",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
-   "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
-   "published": "2026-12-18T15:21:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n4aaf5f1efc",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Hackread",
-   "title": "DOJ Confirms Cyberattack on Legacy System; Researchers Link It to NemesIIS",
-   "url": "https://hackread.com/doj-cyberattack-legacy-system-nemesiis/",
-   "published": "2026-12-18T15:05:41.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n21ab7510fa",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-   "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-   "published": "2026-12-18T15:00:10.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n425dcdc67d",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "If I retire right before Christmas at age 75, do I have to take my RMD immediately?",
-   "url": "https://www.marketwatch.com/story/if-i-retire-right-before-christmas-at-age-75-do-i-have-to-take-my-rmd-immediately-6cc70d07?mod=mw_rss_topstories",
-   "published": "2026-12-18T15:00:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n6538180a1b",
-   "kind": "news",
-   "group": "cyber",
-   "source": "Dark Reading",
-   "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
-   "url": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
-   "published": "2026-12-18T15:00:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nb59af561ba",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Al Jazeera tracks growth of Israeli weapons factories overseas",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/al-jazeera-tracks-growth-of-israeli-weapons-factories-overseas?traffic_source=rss",
-   "published": "2026-12-18T14:46:22.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n1094eafacd",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-18T14:44:23.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n890f0950b3",
-   "kind": "news",
-   "group": "cyber",
-   "source": "SecurityWeek",
-   "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
-   "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
-   "published": "2026-12-18T14:36:17.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n4c319c4a75",
-   "kind": "news",
-   "group": "cyber",
-   "source": "SecurityWeek",
-   "title": "Fake Job Interview Led to 1Password Data Breach",
-   "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-   "published": "2026-12-18T14:31:09.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n1bb6cba266",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Garbage piles up in Beirut amid Hezbollah protests",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss",
-   "published": "2026-12-18T14:22:23.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nf0c924e34c",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
-   "url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
-   "published": "2026-12-18T14:20:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nb5613691af",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "published": "2026-12-18T14:04:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n24098f0ad5",
-   "kind": "news",
-   "group": "cyber",
-   "source": "Dark Reading",
-   "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
-   "url": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
-   "published": "2026-12-18T14:00:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n889ef6d1b9",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Baby’s death in Gaza highlights Israel’s restrictions on essential supplies",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
-   "published": "2026-12-18T13:54:52.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n03ef7c31ae",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
-   "url": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
-   "published": "2026-12-18T13:45:57.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n8760d7e9a1",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
-   "url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
-   "published": "2026-12-18T13:38:16.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "na8237bf76d",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Israeli forces fire stun grenades at Al Jazeera crew",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israeli-forces-fire-stun-grenades-at-al-jazeera-crew?traffic_source=rss",
-   "published": "2026-12-18T13:27:16.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n3c8c148b53",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "SOCRadar blog",
-   "title": "ServiceNow AI Platform Sandbox Escape Exploited for Code Execution",
-   "url": "https://socradar.io/blog/servicenow-ai-platform-sandbox-escape-cve-2026-138442/",
-   "published": "2026-12-18T13:20:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nf055506286",
-   "kind": "news",
-   "group": "cyber",
-   "source": "SecurityWeek",
-   "title": "Microsoft Security Scan Triggered Major Azure Outage",
-   "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
-   "published": "2026-12-18T12:53:57.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n8b0755fd9d",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "SOCRadar blog",
-   "title": "CVE-2026-143945: Node.js 26 JSON.parse() Flaw Can Lead to RCE",
-   "url": "https://socradar.io/blog/cve-2026-143945-nodejs-json-parse-rce/",
-   "published": "2026-12-18T12:52:02.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "na97e6ab976",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Security Affairs",
-   "title": "Commercial spyware vendor Candiru Used Zero-Click Exploit to Target WeChat Android Users",
-   "url": "https://securityaffairs.com/205878/uncategorized/commercial-spyware-vendor-candiru-used-zero-click-exploit-to-target-wechat-android-users.html",
-   "published": "2026-12-18T12:47:39.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nd6bd0d5733",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
-   "url": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss",
-   "published": "2026-12-18T12:30:46.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n9616900b4a",
-   "kind": "news",
-   "group": "cyber",
-   "source": "SecurityWeek",
-   "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
-   "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
-   "published": "2026-12-18T12:20:42.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "na0376d6008",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
-   "url": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss",
-   "published": "2026-12-18T12:17:57.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "neee88a98d0",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Freed captive leaves Israel, citing ‘civil war’ and ‘hatred’",
-   "url": "https://www.aljazeera.com/news/2026/12/18/freed-captive-leaves-israel-citing-civil-war-and?traffic_source=rss",
-   "published": "2026-12-18T12:06:21.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n3ae866dfdd",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-   "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-   "published": "2026-12-18T12:02:23.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n52eb28b41e",
-   "kind": "news",
-   "group": "cyber",
-   "source": "SecurityWeek",
-   "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
-   "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
-   "published": "2026-12-18T11:41:57.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n12db1dfe53",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-   "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-   "published": "2026-12-18T11:37:38.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nda5dc26b98",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
-   "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
-   "published": "2026-12-18T11:26:00.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n8a086d7abc",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-   "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-   "published": "2026-12-18T11:25:19.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n6536eaddc3",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-   "published": "2026-12-18T11:24:48.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "ne1dc9bae81",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-   "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-   "published": "2026-12-18T11:13:35.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nc738d75e21",
-   "kind": "news",
-   "group": "cyber",
-   "source": "SecurityWeek",
-   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-   "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
-   "published": "2026-12-18T11:04:15.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n71917b9bea",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Security Affairs",
-   "title": "PHP Fixes 15 Security Flaws, Including Bugs Dating Back More Than 20 Years",
-   "url": "https://securityaffairs.com/205863/security/php-fixes-15-security-flaws-including-bugs-dating-back-more-than-20-years.html",
-   "published": "2026-12-18T10:43:50.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nf23de44869",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-   "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-   "published": "2026-12-18T10:20:40.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n8f64ba1416",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
-   "url": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
-   "published": "2026-12-18T09:17:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n3a41d3cb0e",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-   "published": "2026-12-18T09:16:32.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n3cc7a9e5a4",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Security Affairs",
-   "title": "Google Faces Record $1 Billion Penalty Over Gemini and Children’s Privacy",
-   "url": "https://securityaffairs.com/205849/laws-and-regulations/google-faces-record-1-billion-penalty-over-gemini-and-childrens-privacy.html",
-   "published": "2026-12-18T09:14:20.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nad4e33f9e9",
-   "kind": "news",
-   "group": "cyber",
-   "source": "SecurityWeek",
-   "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
-   "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
-   "published": "2026-12-18T09:12:30.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nbfad511bba",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
-   "url": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
-   "published": "2026-12-18T09:10:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n8dd5a2defa",
-   "kind": "news",
-   "group": "cyber",
-   "source": "SecurityWeek",
-   "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
-   "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
-   "published": "2026-12-18T09:06:31.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nd188e5713e",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "1password links November security breach to fake job interview",
-   "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-   "published": "2026-12-18T08:13:51.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n3cc25eb2ff",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Qatar continuing mediation efforts between US and Iran, prime minister says",
-   "url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says?traffic_source=rss",
-   "published": "2026-12-18T07:57:35.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n956f94d92a",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "UN envoys demand accountability over Israeli killing of peacekeepers",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
-   "published": "2026-12-18T07:49:13.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "na39a6a71f2",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Real Madrid advance to Copa del Rey last-16 as Vinicius Jr strikes",
-   "url": "https://www.aljazeera.com/sports/2026/12/18/real-madrid-copa-del-rey-avila-vinicius-dumfries-espi-football?traffic_source=rss",
-   "published": "2026-12-18T07:31:21.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n9ad70d0ba1",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Israel’s Defence Minister Lieberman to meet Board of Peace: How will it go?",
-   "url": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go?traffic_source=rss",
-   "published": "2026-12-18T07:30:34.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nebe84aae75",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "US military strike on boat in the Caribbean kills three people",
-   "url": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss",
-   "published": "2026-12-18T07:23:53.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n131a5e9c10",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Death toll from India coal mine explosion rises to 42",
-   "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss",
-   "published": "2026-12-18T06:40:21.000Z",
    "severity": "high",
    "verified": true
   }
