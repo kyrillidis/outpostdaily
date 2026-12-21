@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-21T15:50:22.958Z",
+ "updated": "2026-12-21T22:45:27.972Z",
  "health": [
-  {
-   "name": "X cyber",
-   "ok": false,
-   "error": "HTTP 410"
-  },
-  {
-   "name": "BleepingComputer",
-   "ok": true,
-   "n": 4
-  },
   {
    "name": "Krebs on Security",
    "ok": true,
@@ -22,14 +12,34 @@
    "n": 0
   },
   {
+   "name": "X cyber",
+   "ok": false,
+   "error": "HTTP 410"
+  },
+  {
    "name": "The Hacker News",
    "ok": true,
-   "n": 5
+   "n": 4
   },
   {
    "name": "MarketWatch",
    "ok": true,
    "n": 10
+  },
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "n": 5
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "n": 2
+  },
+  {
+   "name": "BBC World",
+   "ok": true,
+   "n": 3
   },
   {
    "name": "The DFIR Report",
@@ -39,17 +49,12 @@
   {
    "name": "The Record",
    "ok": true,
+   "n": 1
+  },
+  {
+   "name": "Dark Reading",
+   "ok": true,
    "n": 2
-  },
-  {
-   "name": "Al Jazeera",
-   "ok": true,
-   "n": 7
-  },
-  {
-   "name": "BBC World",
-   "ok": true,
-   "n": 3
   },
   {
    "name": "Hackread",
@@ -64,17 +69,7 @@
   {
    "name": "SecurityWeek",
    "ok": true,
-   "n": 6
-  },
-  {
-   "name": "Dark Reading",
-   "ok": true,
-   "n": 5
-  },
-  {
-   "name": "DarkForums",
-   "ok": false,
-   "error": "fetch failed"
+   "n": 1
   },
   {
    "name": "Security Affairs",
@@ -82,12 +77,17 @@
    "n": 1
   },
   {
-   "name": "SOCRadar blog",
+   "name": "DarkForums",
+   "ok": true,
+   "n": 7
+  },
+  {
+   "name": "BreachForums",
    "ok": true,
    "n": 0
   },
   {
-   "name": "BreachForums",
+   "name": "SOCRadar blog",
    "ok": true,
    "n": 0
   },
@@ -118,6 +118,347 @@
   }
  ],
  "items": [
+  {
+   "id": "ne2975b480a",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-21T22:44:35.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n0512dad227",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Hackread",
+   "title": "Guitar Center Data Breach Exposes Financial Information of 4.4 Million People",
+   "url": "https://hackread.com/guitar-center-data-breach-exposes-info-4m-people/",
+   "published": "2026-12-21T22:30:37.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nd34bd12336",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+   "url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+   "published": "2026-12-21T22:07:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n98e16030e8",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+   "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+   "published": "2026-12-21T21:55:59.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n0453a29bef",
+   "kind": "news",
+   "group": "cyber",
+   "source": "Dark Reading",
+   "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+   "published": "2026-12-21T21:48:37.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "ne1ed401dfd",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
+   "url": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+   "published": "2026-12-21T21:32:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n050256b2c8",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
+   "url": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+   "published": "2026-12-21T21:30:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nde80848a75",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Security Affairs",
+   "title": "Apache patches max-severity Traffic Server bugs that could expose protected resources",
+   "url": "https://securityaffairs.com/206122/security/apache-patches-max-severity-traffic-server-bugs-that-could-expose-protected-resources.html",
+   "published": "2026-12-21T21:23:47.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n23cb070986",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
+   "url": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
+   "published": "2026-12-21T21:21:22.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n4dd8e20cb6",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Record",
+   "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
+   "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
+   "published": "2026-12-21T21:20:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nd2902cb2ff",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Four people killed in drone attack on Iraq highway",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
+   "published": "2026-12-21T21:05:29.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n4280acacd8",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+   "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+   "published": "2026-12-21T21:02:55.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n32797334ac",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Hackread",
+   "title": "How to Buy Crypto Safely Online: A Security Checklist for First-Time Buyers",
+   "url": "https://hackread.com/how-to-buy-crypto-security-checklist-first-time-buyers/",
+   "published": "2026-12-21T20:27:35.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ne6d153ebbd",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
+   "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
+   "published": "2026-12-21T20:27:31.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n437d1477ae",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+   "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+   "published": "2026-12-21T20:15:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nc1d3fe73ab",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+   "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+   "published": "2026-12-21T20:00:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nb5613691af",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "published": "2026-12-21T20:00:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n8aac241eac",
+   "kind": "news",
+   "group": "cyber",
+   "source": "Dark Reading",
+   "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+   "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+   "published": "2026-12-21T19:31:58.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n08a02b8bd9",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+   "url": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+   "published": "2026-12-21T19:08:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n58779bbaf7",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+   "published": "2026-12-21T19:02:59.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nf6b9529a69",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Two polar bears killed in Iceland after rare sighting in country",
+   "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-21T18:58:37.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ndfc95b7439",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+   "published": "2026-12-21T18:53:31.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n59864026f9",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Hackread",
+   "title": "Ardian Confirms CRM Breach as WhiteArmor Hackers Claim 500GB Data Theft",
+   "url": "https://hackread.com/ardian-crm-breach-whitearmor-hackers-data-theft/",
+   "published": "2026-12-21T18:39:31.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "na93758392a",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+   "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-21T18:35:49.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n9adcd35687",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+   "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+   "published": "2026-12-21T18:33:29.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nd03fdc5c99",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+   "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+   "published": "2026-12-21T18:32:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n0231cf20f0",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+   "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
+   "published": "2026-12-21T18:26:21.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n9559a4de8e",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+   "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+   "published": "2026-12-21T18:09:44.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n31472bf1e9",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+   "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+   "published": "2026-12-21T17:56:57.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n50600d7bb9",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Hackread",
+   "title": "Best Static Analysis Tools for C# and .NET Enterprise Applications (2026)",
+   "url": "https://hackread.com/best-static-analysis-tools-c-net-enterprise-applications/",
+   "published": "2026-12-21T17:10:09.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "na9305b2133",
+   "kind": "news",
+   "group": "cyber",
+   "source": "SecurityWeek",
+   "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+   "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+   "published": "2026-12-21T16:59:49.000Z",
+   "severity": "normal",
+   "verified": true
+  },
   {
    "id": "n765a17cd03",
    "kind": "news",
@@ -1942,358 +2283,6 @@
    "url": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
    "published": "2026-12-18T23:12:00.000Z",
    "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n06e7d3c2ef",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
-   "published": "2026-12-18T22:43:57.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "nf2bf7c7ca8",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-   "published": "2026-12-18T22:41:27.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n47451513f4",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "China launches new remote sensing satellite",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss",
-   "published": "2026-12-18T22:02:14.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n50acc10840",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-   "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-   "published": "2026-12-18T22:01:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n95d6ed5f79",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
-   "url": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
-   "published": "2026-12-18T21:47:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n273d7f54ed",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
-   "url": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
-   "published": "2026-12-18T21:37:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n7174ad189a",
-   "kind": "news",
-   "group": "cyber",
-   "source": "Dark Reading",
-   "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
-   "published": "2026-12-18T21:36:22.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n1c547e12fc",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Security Affairs",
-   "title": "Christmas Smart Lights Could Have Exposed 14.7 Million Govee Users to Hackers",
-   "url": "https://securityaffairs.com/205905/hacking/christmas-smart-lights-could-have-exposed-14-7-million-govee-users-to-hackers.html",
-   "published": "2026-12-18T21:17:31.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n96d4e41f6a",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "FreshBooks takes accounting platform offline after security threat",
-   "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-   "published": "2026-12-18T21:11:31.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n3335c0ca92",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Drones, arms exports: What’s in Japan’s new national security strategy?",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
-   "published": "2026-12-18T20:47:45.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n4dbfa0b17e",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
-   "url": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
-   "published": "2026-12-18T20:47:38.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nb2c71e1346",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
-   "url": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
-   "published": "2026-12-18T20:47:00.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n8e65929329",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-   "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-   "published": "2026-12-18T20:12:09.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nd7f7008ab8",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
-   "published": "2026-12-18T20:06:49.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n597e12cd47",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-   "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-18T19:55:02.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n80944e86e4",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Side-channel attack could leak 1Password vault data to any site",
-   "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-   "published": "2026-12-18T19:54:51.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "nb60cb5401a",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Hackread",
-   "title": "1Password Says Fake Job Interview Led to November Data Breach",
-   "url": "https://hackread.com/1password-fake-job-interview-november-data-breach/",
-   "published": "2026-12-18T19:51:54.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "ndf6d998ff9",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Serbia raises death toll from arms factory explosions to 16 people",
-   "url": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
-   "published": "2026-12-18T19:47:42.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "neb137fd8d0",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Protesters rally outside Israeli Embassy in Kathmandu",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
-   "published": "2026-12-18T18:46:43.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n60eaf6ccf8",
-   "kind": "news",
-   "group": "cyber",
-   "source": "Dark Reading",
-   "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
-   "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
-   "published": "2026-12-18T18:38:26.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n842f889b3c",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
-   "url": "https://therecord.media/italy-social-media-ban-children",
-   "published": "2026-12-18T18:32:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n33da376b4b",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
-   "url": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
-   "published": "2026-12-18T18:25:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n95e3e9b94f",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
-   "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
-   "published": "2026-12-18T18:23:18.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n83b8b2ac7c",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Why the classic 60/40 portfolio is still doing its job, even when the market gets messy",
-   "url": "https://www.marketwatch.com/story/why-the-classic-60-40-portfolio-is-still-doing-its-job-even-when-the-market-gets-messy-56fd1517?mod=mw_rss_topstories",
-   "published": "2026-12-18T17:51:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n3f7cfb7c7d",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-   "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-   "published": "2026-12-18T17:45:31.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n76687b0fff",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-   "published": "2026-12-18T17:44:35.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n12af098c26",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Here’s the setup for tech stocks to rally through the end of the year",
-   "url": "https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories",
-   "published": "2026-12-18T17:44:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "ndcd71c5ab5",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
-   "published": "2026-12-18T17:38:45.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nfe65a8be8d",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Hackread",
-   "title": "Hackers Pose as IT Support on Microsoft Teams to Steal SharePoint Files",
-   "url": "https://hackread.com/hackers-it-support-microsoft-teams-sharepoint-files/",
-   "published": "2026-12-18T17:31:56.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n00fb800999",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Israel returns Palestinian teenagers’ bodies after months of withholding",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
-   "published": "2026-12-18T16:35:11.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n9842163666",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "UK mosques warned to stay vigilant after bomb threats: What we know",
-   "url": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
-   "published": "2026-12-18T16:34:30.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n3d1d4f0f46",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Russian strike sets wooden Ukrainian church ablaze",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
-   "published": "2026-12-18T16:17:39.000Z",
-   "severity": "high",
    "verified": true
   }
  ]
