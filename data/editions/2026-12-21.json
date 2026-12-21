@@ -1,9 +1,185 @@
 {
  "date": "2026-12-21",
  "edition": 280,
- "compiled": "2026-12-21T01:44:39.238Z",
+ "compiled": "2026-12-21T08:11:20.224Z",
  "model": "gpt-6-luna",
  "items": [
+  {
+   "id": "922b219737",
+   "section": "cyber",
+   "source": "BleepingComputer",
+   "weight": 0.6,
+   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+   "snippet": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
+   "published": "2026-12-21T03:53:54.000Z",
+   "also": [],
+   "score": 1.51,
+   "image": "/img/news/922b219737.webp",
+   "t": "2026-12-21",
+   "summary": "BleepingComputer reports that a critical Keycloak authentication bypass is being exploited to take over user accounts, including administrator accounts, without passwords or multi-factor authentication.",
+   "why": "Check exposure to the vulnerability and review account access, especially for administrator accounts.",
+   "tags": [
+    "Keycloak",
+    "authentication bypass",
+    "accounts"
+   ],
+   "ai": true
+  },
+  {
+   "id": "f22b26f961",
+   "section": "cyber",
+   "source": "The Hacker News",
+   "weight": 0.5,
+   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+   "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+   "snippet": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal ",
+   "published": "2026-12-21T07:27:23.000Z",
+   "also": [],
+   "score": 1.48,
+   "image": "/img/news/f22b26f961.webp",
+   "t": "2026-12-21",
+   "summary": "The FBI warns of a social engineering campaign by North Korea-linked TraderTraitor actors targeting DevOps employees.",
+   "why": "Review how DevOps employees verify unexpected requests and protect access to development operations.",
+   "tags": [
+    "FBI",
+    "social engineering",
+    "DevOps"
+   ],
+   "ai": true
+  },
+  {
+   "id": "f47e5974a5",
+   "section": "cyber",
+   "source": "Help Net Security",
+   "weight": 0.4,
+   "title": "Your compromised AI agent may look like a productive one",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring/",
+   "snippet": "In this interview, Ankita Gupta, CEO of Akto, talks about how security teams can spot and investigate attacks run by AI agents. She explains which human habits disappear when an agent does the work, and why dwell time alone tells a board too little. Gupta covers what agent logs should record, why each agent needs its o",
+   "published": "2026-12-21T07:00:30.000Z",
+   "also": [],
+   "score": 1.38,
+   "image": "/img/news/f47e5974a5.webp",
+   "t": "2026-12-21",
+   "summary": "Ankita Gupta discusses how security teams can spot and investigate attacks run by AI agents, and why dwell time alone may not tell boards enough.",
+   "why": "Consider how investigations can identify agent activity beyond measuring dwell time.",
+   "tags": [
+    "AI agents",
+    "investigation",
+    "dwell time"
+   ],
+   "ai": true
+  },
+  {
+   "id": "c6ecb454ca",
+   "section": "cyber",
+   "source": "Help Net Security",
+   "weight": 0.4,
+   "title": "RedAmon: Open-source AI penetration testing",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing/",
+   "snippet": "Most security scanners hand you a list of problems and wish you luck. RedAmon goes further: it looks for a weakness, tries to exploit it, and can then propose the code change that closes it. RedAmon is a free penetration testing framework driven by an AI agent. It’s released under the MIT license and runs in Docker on ",
+   "published": "2026-12-21T06:30:56.000Z",
+   "also": [],
+   "score": 1.37,
+   "image": "/img/news/c6ecb454ca.webp",
+   "t": "2026-12-21",
+   "summary": "RedAmon is an open-source AI penetration testing framework that can try to exploit weaknesses and propose code changes.",
+   "why": "Assess how automated testing and proposed code changes fit into security review.",
+   "tags": [
+    "RedAmon",
+    "AI agent",
+    "penetration testing"
+   ],
+   "ai": true
+  },
+  {
+   "id": "547b566afc",
+   "section": "cyber",
+   "source": "Help Net Security",
+   "weight": 0.4,
+   "title": "Your browser tabs can spy on each other through the GPU",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/research-gpu-side-channel-attack/",
+   "snippet": "Researchers have built a browser attack called GPUScope that lets one web page work out which site or video you have open in another tab. It runs on JavaScript, and it works in Chrome, Safari, and Firefox. The team, from Ruhr University Bochum and the Max Planck Institute for Security and Privacy, reported the problem ",
+   "published": "2026-12-21T06:00:02.000Z",
+   "also": [],
+   "score": 1.35,
+   "image": "/img/news/547b566afc.webp",
+   "t": "2026-12-21",
+   "summary": "Researchers say GPUScope uses JavaScript to infer which site or video is open in another browser tab, and works in Chrome, Safari, and Firefox.",
+   "why": "Review browser privacy risks from pages that can infer activity in other tabs.",
+   "tags": [
+    "GPUScope",
+    "browser",
+    "GPU"
+   ],
+   "ai": true
+  },
+  {
+   "id": "e6898011d5",
+   "section": "cyber",
+   "source": "Help Net Security",
+   "weight": 0.4,
+   "title": "Why fake a customer when you can hijack a real one?",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/customer-account-takeover-fraud/",
+   "snippet": "Fraudsters are breaking into real customers’ accounts, or talking the owners into sending the money themselves. Those two schemes are now the ones U.S. financial institutions most often name when asked what fraud they see. Last year’s leader, synthetic identity fraud, where a criminal signs up as a made-up person, has ",
+   "published": "2026-12-21T05:30:52.000Z",
+   "also": [],
+   "score": 1.34,
+   "image": "/img/news/e6898011d5.webp",
+   "t": "2026-12-21",
+   "summary": "The article says U.S. financial institutions most often report fraud involving compromised customer accounts or customers being persuaded to send money.",
+   "why": "Check protections and response processes for account takeover and customer-authorized transfers.",
+   "tags": [
+    "fraud",
+    "customer accounts",
+    "financial institutions"
+   ],
+   "ai": true
+  },
+  {
+   "id": "e50011ef45",
+   "section": "cyber",
+   "source": "Help Net Security",
+   "weight": 0.4,
+   "title": "Signs of sensitive data keep turning up in workplace AI prompts",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/employee-ai-use-sensitive-data/",
+   "snippet": "Employees send a quarter of their workplace AI file uploads through free or personal accounts, and fewer than one in 20 meet the bar for using the tools effectively. NROC Security found both after analyzing about 280,000 AI interactions at selected customer organizations. More people, a lot more apps AI is turning into",
+   "published": "2026-12-21T05:00:17.000Z",
+   "also": [],
+   "score": 1.33,
+   "image": "/img/news/e50011ef45.webp",
+   "t": "2026-12-21",
+   "summary": "NROC Security found sensitive data in workplace AI prompts; its analysis says a quarter of file uploads went through free or personal accounts.",
+   "why": "Review workplace AI use and whether employees upload sensitive files through personal accounts.",
+   "tags": [
+    "workplace AI",
+    "data",
+    "personal accounts"
+   ],
+   "ai": true
+  },
+  {
+   "id": "a5bf198d31",
+   "section": "cyber",
+   "source": "Help Net Security",
+   "weight": 0.4,
+   "title": "GitHub AI Scan now flags weak cryptography by default",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/github-ai-scan-cryptography-default/",
+   "snippet": "GitHub added weak and classical cryptography alerts to AI Scan, a feature of GitHub code scanning, and turned them on by default for repositories that already use it. Each alert names the code or configuration involved, gives the reason for the flag, and suggests next steps. A search for algorithm names across reposito",
+   "published": "2026-12-21T03:34:26.000Z",
+   "also": [],
+   "score": 1.3,
+   "image": "/img/news/a5bf198d31.webp",
+   "t": "2026-12-21",
+   "summary": "GitHub has enabled weak and classical cryptography alerts by default in AI Scan for repositories already using the feature.",
+   "why": "Review AI Scan alerts for weak or classical cryptography in covered repositories.",
+   "tags": [
+    "GitHub",
+    "cryptography",
+    "AI Scan"
+   ],
+   "ai": true
+  },
   {
    "id": "e31a255f46",
    "section": "cyber",
@@ -14,7 +190,7 @@
    "snippet": "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.",
    "published": "2026-12-20T16:43:00.000Z",
    "also": [],
-   "score": 1.41,
+   "score": 1.28,
    "image": "/img/news/e31a255f46.webp",
    "t": "2026-12-20",
    "summary": "Lawmakers voted to reauthorize Section 702 of the Foreign Intelligence Surveillance Act and send the measure to Trump.",
@@ -36,7 +212,7 @@
    "snippet": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.",
    "published": "2026-12-20T16:22:00.000Z",
    "also": [],
-   "score": 1.4,
+   "score": 1.27,
    "image": "/img/news/9b26e0db57.webp",
    "t": "2026-12-20",
    "summary": "Congress did not take up Kirsten Davies’s nomination to become National Cyber Director, and whether it will do so remains unclear.",
@@ -49,133 +225,24 @@
    "ai": true
   },
   {
-   "id": "4c1e91f01a",
-   "section": "cyber",
-   "source": "BleepingComputer",
-   "weight": 0.6,
-   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-   "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-   "snippet": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
-   "published": "2026-12-20T15:26:44.000Z",
-   "also": [],
-   "score": 1.39,
-   "image": "/img/news/4c1e91f01a.webp",
-   "t": "2026-12-20",
-   "summary": "A hacker was sentenced to 100 months in prison for working with a Russian state-sponsored group to breach and disrupt U.S. oil and gas infrastructure systems.",
-   "why": "Operators should review defenses for systems that support oil and gas infrastructure.",
-   "tags": [
-    "Russian-backed",
-    "energy sector",
-    "infrastructure"
-   ],
-   "ai": true
-  },
-  {
-   "id": "c0ca01d514",
-   "section": "cyber",
-   "source": "Help Net Security",
-   "weight": 0.4,
-   "title": "Anthropic releases Rattle, a Rust-like language, for when AI writes most code",
-   "url": "https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/",
-   "snippet": "Anthropic has released Rattle, a Rust-like programming language designed so that a program’s correctness can be proved all the way down to the bytes of its compiled x86 executable. The company published the language, its proof assistant and a formal model of x86 processors on GitHub as a research preview, and warns tha",
-   "published": "2026-12-20T23:12:25.000Z",
-   "also": [],
-   "score": 1.35,
-   "image": "/img/news/c0ca01d514.webp",
-   "t": "2026-12-21",
-   "summary": "Anthropic says Rattle is a Rust-like language designed to prove a program’s correctness down to the bytes of its compiled x86 executable. The company published the language and its proof assistant.",
-   "why": "Defenders can assess whether formal correctness proofs fit their software assurance needs.",
-   "tags": [
-    "Rattle",
-    "proof assistant"
-   ],
-   "ai": true
-  },
-  {
-   "id": "d79cdbe81e",
-   "section": "cyber",
-   "source": "SecurityWeek",
+   "id": "f085083ecf",
+   "section": "warfare",
+   "source": "Naval News",
    "weight": 0.5,
-   "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
-   "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
-   "snippet": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek .",
-   "published": "2026-12-20T11:00:00.000Z",
+   "title": "Gaining Time at Sea: HAVELSAN’s Approach to Surface Naval Command and Control",
+   "url": "https://www.navalnews.com/naval-news/2026/12/gaining-time-at-sea-havelsans-approach-to-surface-naval-command-and-control/",
+   "snippet": "A fleet’s ability to act on information at sea is shaped long before deployment, by how its ships, shore systems and unmanned assets are integrated. Sponsored by The first article examined how HAVELSAN brings submarine systems and operational data together to support command decisions. This second instalment turns to s",
+   "published": "2026-12-21T07:21:57.000Z",
    "also": [],
-   "score": 1.19,
-   "image": "/img/news/d79cdbe81e.webp",
-   "t": "2026-12-20",
-   "summary": "CISA added eight Mitel MiCollab flaws to its KEV catalog and urged federal civilian agencies to patch them within three days.",
-   "why": "Check MiCollab exposure and prioritize patching the listed flaws.",
+   "score": 1.48,
+   "image": "/img/news/f085083ecf.webp",
+   "t": "2026-12-21",
+   "summary": "A HAVELSAN article describes how integrating ships, shore systems, and unmanned assets shapes a fleet’s ability to act on information at sea.",
+   "why": "Integration of ships, shore systems, and unmanned assets is relevant to naval command and control.",
    "tags": [
-    "MiCollab",
-    "KEV",
-    "patch"
-   ],
-   "ai": true
-  },
-  {
-   "id": "6898a3568c",
-   "section": "cyber",
-   "source": "Help Net Security",
-   "weight": 0.4,
-   "title": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
-   "url": "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/",
-   "snippet": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Digital identity bribery is possible with EU wallet credentials, researchers show Signed credentials from digital identity systems like the EU Digital Identity Wallet can be turned into proof for automated bribes. Research",
-   "published": "2026-12-20T09:00:32.000Z",
-   "also": [],
-   "score": 1.05,
-   "image": "/img/news/6898a3568c.webp",
-   "t": "2026-12-20",
-   "summary": "The roundup says researchers showed that signed credentials from digital identity systems like the EU wallet may be vulnerable to bribery. Its title also cites a Deloitte staff-data breach and NemesIIS attacks escalating to ransomware.",
-   "why": "Review identity-verification controls and check whether NemesIIS-related activity or ransomware indicators appear in your environment.",
-   "tags": [
-    "EU wallet",
-    "NemesIIS",
-    "ransomware"
-   ],
-   "ai": true
-  },
-  {
-   "id": "f595eb2636",
-   "section": "cyber",
-   "source": "BleepingComputer",
-   "weight": 0.6,
-   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-   "snippet": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
-   "published": "2026-12-19T15:26:32.000Z",
-   "also": [],
-   "score": 0.89,
-   "image": "/img/news/f595eb2636.webp",
-   "t": "2026-12-19",
-   "summary": "Threat actors are posting tailored fake fixes on GitHub issues for OpenAI Codex and Claude Code, tricking users into running PowerShell commands that install malware.",
-   "why": "Verify commands from issue comments before running them, and review endpoint activity for suspicious PowerShell execution.",
-   "tags": [
-    "GitHub",
-    "PowerShell",
-    "malware"
-   ],
-   "ai": true
-  },
-  {
-   "id": "dd53c142f6",
-   "section": "cyber",
-   "source": "BleepingComputer",
-   "weight": 0.6,
-   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-   "snippet": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
-   "published": "2026-12-19T15:17:34.000Z",
-   "also": [],
-   "score": 0.88,
-   "image": "/img/news/dd53c142f6.webp",
-   "t": "2026-12-19",
-   "summary": "Konami disclosed that hackers accessed systems storing account data for its Konami Style online store; the title says up to 2.24 million accounts were affected.",
-   "why": "Check whether Konami Style account data is held or reused in your environment, and review relevant account protections.",
-   "tags": [
-    "Konami",
-    "account data",
-    "breach"
+    "HAVELSAN",
+    "naval",
+    "integration"
    ],
    "ai": true
   },
@@ -189,7 +256,7 @@
    "snippet": "Much is unknown about what appears to be a mysterious new tactical jet, but there are some clear possibilities as to its intended use case. The post Is This Our First Glimpse Of A New Single-Engine Chinese Fighter? (Updated) appeared first on TWZ .",
    "published": "2026-12-20T18:54:33.000Z",
    "also": [],
-   "score": 1.46,
+   "score": 1.32,
    "image": "/img/news/c41b4695eb.webp",
    "t": "2026-12-20",
    "summary": "The War Zone says a mysterious new Chinese tactical jet may be a single-engine fighter, but much about it remains unknown.",
@@ -211,7 +278,7 @@
    "snippet": "The Ministry of Defence is working with British company Valarian to build a secure system for storing and sharing sensitive military data.",
    "published": "2026-12-20T18:57:55.000Z",
    "also": [],
-   "score": 1.36,
+   "score": 1.22,
    "image": "/img/news/da98e1565d.webp",
    "t": "2026-12-20",
    "summary": "The UK Ministry of Defence is working with Valarian on a secure system to store and share sensitive military data.",
@@ -233,7 +300,7 @@
    "snippet": "The Indian Navy commissioned INS Amini, an Anti-Submarine Warfare Shallow Water Craft (ASW SWC), and DSC A22, a Diving Support Craft (DSC)... The post Indian Navy Commissions ASW Shallow Water Craft INS Amini and Diving Support Craft appeared first on Naval News .",
    "published": "2026-12-20T12:58:17.000Z",
    "also": [],
-   "score": 1.23,
+   "score": 1.1,
    "image": "/img/news/4bf07e5277.webp",
    "t": "2026-12-20",
    "summary": "The Indian Navy commissioned INS Amini, an Anti-Submarine Warfare Shallow Water Craft, and diving support craft DSC A22.",
@@ -242,28 +309,6 @@
     "Indian Navy",
     "ASW",
     "diving support"
-   ],
-   "ai": true
-  },
-  {
-   "id": "95aed0d022",
-   "section": "warfare",
-   "source": "The War Zone",
-   "weight": 0.6,
-   "title": "Sentinel ICBM In The Crosshairs Of Incoming House Armed Services Committee Chair",
-   "url": "https://www.twz.com/nuclear/sentinel-icbm-surging-costs-in-the-crosshairs-of-incoming-house-armed-services-committee-chair",
-   "snippet": "The Pentagon needs to \"take a hard look at what will have to be cut\" to continue with Sentinel, Rep. Adam Smith has warned. The post Sentinel ICBM In The Crosshairs Of Incoming House Armed Services Committee Chair appeared first on TWZ .",
-   "published": "2026-12-19T18:04:16.000Z",
-   "also": [],
-   "score": 0.94,
-   "image": "/img/news/95aed0d022.webp",
-   "t": "2026-12-19",
-   "summary": "Rep. Adam Smith says the Pentagon should assess what may need to be cut to continue the Sentinel ICBM program.",
-   "why": "The debate highlights how funding choices may affect a major weapons program.",
-   "tags": [
-    "Sentinel",
-    "ICBM",
-    "Pentagon"
    ],
    "ai": true
   },
@@ -277,7 +322,7 @@
    "snippet": "The latest Fictional Intelligence column looks back on a catastrophic cyberattack on the nation’s capital.",
    "published": "2026-12-19T20:56:45.000Z",
    "also": [],
-   "score": 0.9,
+   "score": 0.77,
    "image": "/img/news/c866ff3401.webp",
    "t": "2026-12-19",
    "summary": "Defense One’s Fictional Intelligence column looks back on a catastrophic cyberattack on the nation’s capital.",
@@ -296,9 +341,9 @@
    "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&amp;at_campaign=rss",
    "snippet": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-   "published": "2026-12-20T22:19:15.000Z",
+   "published": "2026-12-21T06:32:34.000Z",
    "also": [],
-   "score": 1.53,
+   "score": 1.57,
    "image": "/img/news/42b187ed40.webp",
    "t": "2026-12-20",
    "summary": "Ukraine says fresh strikes halted rail traffic on the Crimean Bridge; services were suspended while officials inspect it for damage.",
@@ -311,115 +356,46 @@
    "ai": true
   },
   {
-   "id": "f396e8a3ca",
+   "id": "40bd4b913e",
    "section": "geo",
    "source": "BBC World",
    "weight": 0.6,
-   "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-   "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&amp;at_campaign=rss",
-   "snippet": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
-   "published": "2026-12-20T05:26:43.000Z",
-   "also": [
-    {
-     "source": "DW",
-     "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf"
-    }
+   "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+   "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&amp;at_campaign=rss",
+   "snippet": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
+   "published": "2026-12-21T06:24:40.000Z",
+   "also": [],
+   "score": 1.56,
+   "image": "/img/news/40bd4b913e.webp",
+   "t": "2026-12-21",
+   "summary": "BBC reports that drones are ferrying heroin across Pakistan's border into India's Punjab, where families are losing children to overdoses.",
+   "why": "The report highlights cross-border drone use and its effects on communities in Punjab.",
+   "tags": [
+    "drones",
+    "heroin",
+    "Punjab"
    ],
+   "ai": true
+  },
+  {
+   "id": "3a4a5d73c8",
+   "section": "geo",
+   "source": "Foreign Policy",
+   "weight": 0.6,
+   "title": "Houthi Attacks Are Fueled by U.S. Software",
+   "url": "https://foreignpolicy.com/2026/12/21/houthi-attacks-ai-software/",
+   "snippet": "The decisive layer of modern war has shifted away from hardware, but government is yet to catch up.",
+   "published": "2026-12-21T05:01:46.000Z",
+   "also": [],
    "score": 1.53,
-   "image": "/img/news/f396e8a3ca.webp",
-   "t": "2026-12-20",
-   "summary": "BBC reports that Australia's Home Affairs department was hit amid a recent string of cyber-attacks affecting organisations across the country.",
-   "why": "Check relevant government-facing services and monitor for indicators associated with the reported attacks.",
-   "tags": [
-    "Home Affairs",
-    "cyber-attacks"
-   ],
-   "ai": true
-  },
-  {
-   "id": "03ff89c4aa",
-   "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
-   "snippet": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.",
-   "published": "2026-12-21T00:51:23.000Z",
-   "also": [],
-   "score": 1.48,
-   "image": "/img/news/03ff89c4aa.webp",
+   "image": "/img/news/3a4a5d73c8.webp",
    "t": "2026-12-21",
-   "summary": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.",
-   "why": "The figures are a claim by Hezbollah’s leader; track attribution when assessing conflict reporting.",
+   "summary": "Foreign Policy argues that software has become a decisive layer of modern war, while government has yet to catch up.",
+   "why": "The argument puts software and government readiness at the center of modern warfare.",
    "tags": [
-    "Hezbollah",
-    "casualties"
-   ],
-   "ai": true
-  },
-  {
-   "id": "8123446599",
-   "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Cyberattack targets Libya’s government websites, disrupts services",
-   "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
-   "snippet": "Technical teams are investigating the cyberattack on Libya's servers as its origins and full impact remain unclear.",
-   "published": "2026-12-21T00:37:47.000Z",
-   "also": [],
-   "score": 1.48,
-   "image": "/img/news/8123446599.webp",
-   "t": "2026-12-21",
-   "summary": "Technical teams are investigating a cyberattack on Libya’s government servers; its origins and full impact remain unclear.",
-   "why": "Check government-service availability and follow technical updates as investigators clarify the incident’s impact.",
-   "tags": [
-    "cyberattack",
-    "Libya",
-    "servers"
-   ],
-   "ai": true
-  },
-  {
-   "id": "31721115ea",
-   "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-   "snippet": "Top diplomat's comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
-   "published": "2026-12-21T00:00:00.000Z",
-   "also": [],
-   "score": 1.46,
-   "image": "/img/news/31721115ea.webp",
-   "t": "2026-12-21",
-   "summary": "Iran’s top diplomat says Iranians will not kneel despite US sanctions. Iranian forces said two more tankers had hit mines and caught fire in the Hormuz Strait.",
-   "why": "The reported tanker incidents put attention on maritime activity in the Hormuz Strait.",
-   "tags": [
-    "Hormuz Strait",
-    "tankers",
-    "sanctions"
-   ],
-   "ai": true
-  },
-  {
-   "id": "e0cde62c8e",
-   "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
-   "snippet": "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut.",
-   "published": "2026-12-20T23:32:15.000Z",
-   "also": [],
-   "score": 1.45,
-   "image": "/img/news/e0cde62c8e.webp",
-   "t": "2026-12-21",
-   "summary": "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut.",
-   "why": "The incident highlights tensions around Hezbollah supporters and Lebanon’s government.",
-   "tags": [
-    "Beirut",
-    "Hezbollah",
-    "national unity"
+    "software",
+    "war",
+    "government"
    ],
    "ai": true
   },
@@ -431,9 +407,9 @@
    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
    "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&amp;at_campaign=rss",
    "snippet": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-   "published": "2026-12-20T17:57:08.000Z",
+   "published": "2026-12-21T03:20:39.000Z",
    "also": [],
-   "score": 1.44,
+   "score": 1.5,
    "image": "/img/news/bc318a78ce.webp",
    "t": "2026-12-20",
    "summary": "Tens of thousands of Hezbollah supporters protested in central Beirut amid what the report calls the worst confrontation with the Lebanese state in almost two decades.",
@@ -446,24 +422,90 @@
    "ai": true
   },
   {
-   "id": "2c90111324",
+   "id": "6c077ec310",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "Chat GPT-6.3 Astra: Has AI killed privacy forever?",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever?traffic_source=rss",
+   "snippet": "Viral tests of OpenAI’s GPT-6.3 Astra raise surveillance, cybersecurity and privacy concerns.",
+   "published": "2026-12-21T06:05:33.000Z",
+   "also": [],
+   "score": 1.46,
+   "image": "/img/news/6c077ec310.webp",
+   "t": "2026-12-21",
+   "summary": "Al Jazeera says viral tests of OpenAI’s GPT-6.3 Astra have raised surveillance, cybersecurity, and privacy concerns.",
+   "why": "The concerns make surveillance and privacy relevant lenses for assessing AI.",
+   "tags": [
+    "AI",
+    "surveillance",
+    "privacy"
+   ],
+   "ai": true
+  },
+  {
+   "id": "caab22d213",
    "section": "geo",
    "source": "BBC World",
    "weight": 0.6,
-   "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-   "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&amp;at_campaign=rss",
-   "snippet": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
-   "published": "2026-12-20T16:23:27.000Z",
+   "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+   "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&amp;at_campaign=rss",
+   "snippet": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+   "published": "2026-12-21T00:12:22.000Z",
    "also": [],
-   "score": 1.41,
-   "image": "/img/news/2c90111324.webp",
-   "t": "2026-12-20",
-   "summary": "More than 150,000 Hezbollah supporters took part in a Beirut protest, according to AFP, citing an unnamed security source.",
-   "why": "The protest’s scale and location are relevant to assessing political tensions in Lebanon.",
+   "score": 1.43,
+   "image": "/img/news/caab22d213.webp",
+   "t": "2026-12-21",
+   "summary": "BBC reports that drones ferry heroin across the Pakistan border as families in India's Punjab lose children to drug overdoses.",
+   "why": "The report links cross-border drone use with a serious local impact in Punjab.",
    "tags": [
-    "Hezbollah",
-    "Beirut",
-    "protest"
+    "drones",
+    "Pakistan",
+    "Punjab"
+   ],
+   "ai": true
+  },
+  {
+   "id": "ae8127bc76",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "Israel suspected in Iranian scientist assassination",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
+   "snippet": "Iranian officials are investigating what they call the ‘targeted assassination’ of two people outside Tehran.",
+   "published": "2026-12-21T04:47:03.000Z",
+   "also": [],
+   "score": 1.43,
+   "image": "/img/news/ae8127bc76.webp",
+   "t": "2026-12-21",
+   "summary": "Iranian officials are investigating what they call the targeted assassination of two people outside Tehran.",
+   "why": "The investigation concerns an alleged targeted killing outside Tehran.",
+   "tags": [
+    "Iran",
+    "investigation",
+    "Tehran"
+   ],
+   "ai": true
+  },
+  {
+   "id": "3ee5532828",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "Saudi-led coalition releases video of Houthi missile interceptions",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+   "snippet": "The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Houthis.",
+   "published": "2026-12-21T02:25:07.000Z",
+   "also": [],
+   "score": 1.38,
+   "image": "/img/news/3ee5532828.webp",
+   "t": "2026-12-21",
+   "summary": "The Saudi-led coalition released footage it says shows the interception of a Houthi-launched missile and drone.",
+   "why": "The footage concerns missile and drone interception in the Houthi conflict.",
+   "tags": [
+    "Saudi-led coalition",
+    "missile",
+    "drone"
    ],
    "ai": true
   }
@@ -615,47 +657,47 @@
   }
  ],
  "run_today": [
-  "Review assurance claims for tools such as Rattle before relying on them in software development.",
-  "Check Libya government-service availability and follow technical updates on the reported attack.",
-  "Track incident updates for changes to affected services and the stated impact."
+  "Check Keycloak exposure and review administrator account activity.",
+  "Remind DevOps employees to verify unexpected requests before acting.",
+  "Review workplace AI controls for sensitive uploads to free or personal accounts."
  ],
  "learn": [
   {
    "domain": "cyber",
-   "term": "proof assistant",
-   "explainer": "A proof assistant is software used to construct or check formal proofs. Anthropic says Rattle includes one to support proofs about program correctness.",
-   "from_id": "c0ca01d514",
-   "from": "https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/",
-   "fromSource": "Help Net Security"
+   "term": "authentication bypass",
+   "explainer": "An authentication bypass is a flaw that lets someone get past a system’s normal identity checks. The Keycloak report says the flaw may allow account takeover without a password or multi-factor authentication.",
+   "from_id": "922b219737",
+   "from": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+   "fromSource": "BleepingComputer"
   },
   {
    "domain": "warfare",
-   "term": "single-engine fighter",
-   "explainer": "A single-engine fighter is a fighter aircraft powered by one engine. The headline frames a possible new Chinese aircraft this way, while the snippet says much about it remains unknown.",
-   "from_id": "c41b4695eb",
-   "from": "https://www.twz.com/news-features/is-this-our-first-glimpse-of-a-new-single-engine-chinese-fighter",
-   "fromSource": "The War Zone"
+   "term": "command and control",
+   "explainer": "Command and control refers to how forces coordinate and act on information. The HAVELSAN article connects this at sea with integrating ships, shore systems, and unmanned assets.",
+   "from_id": "f085083ecf",
+   "from": "https://www.navalnews.com/naval-news/2026/12/gaining-time-at-sea-havelsans-approach-to-surface-naval-command-and-control/",
+   "fromSource": "Naval News"
   },
   {
    "domain": "geo",
-   "term": "Hormuz Strait",
-   "explainer": "The Hormuz Strait is a named maritime passage. The item reports that two tankers hit mines and caught fire there, according to Iranian forces.",
-   "from_id": "31721115ea",
-   "from": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-   "fromSource": "Al Jazeera"
+   "term": "border",
+   "explainer": "A border is a boundary between territories. In the Punjab reports, it is the Pakistan-India boundary that drones are said to cross while carrying heroin.",
+   "from_id": "40bd4b913e",
+   "from": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&amp;at_campaign=rss",
+   "fromSource": "BBC World"
   }
  ],
  "analysis": {
-  "headline": "Disruption, infrastructure and uncertainty in today’s headlines",
+  "headline": "Disruption, software, and security risks across connected systems",
   "paragraphs": [
-   "Today’s top stories range from reported strikes affecting Crimea Bridge rail services to cyber-attacks in Australia and an attack disrupting Libya’s government websites. The incidents differ, but each raises questions about disruption to infrastructure or services. In both cyber stories, the available detail leaves the full scope unclear.",
-   "Conflict reporting also carries distinct uncertainties. Hezbollah’s leader gives casualty figures, while a story from Beirut reports shots fired at supporters and the prime minister’s call for national unity. In the Hormuz Strait, Iranian forces said tankers hit mines and caught fire. Attribution and careful separation of claims from confirmed detail matter.",
-   "The possible new Chinese tactical jet is described as mysterious, with much unknown and possible uses noted. Analysts should distinguish reported events from speculation, and watch for further detail on damage, service disruption, incident impact, and the jet’s intended use. These stories may connect through the challenge of interpreting incomplete information, not through a proven common cause."
+   "The top stories describe pressure on systems that connect people, infrastructure, and operations. Ukraine says strikes have halted rail traffic across the Crimean Bridge while officials inspect for damage. In Punjab, drones ferry heroin across the border, with families facing overdose losses. These stories show very different consequences from activity that crosses physical or operational boundaries.",
+   "The Keycloak report adds a direct access risk: a reportedly exploited authentication bypass may enable account takeover, including administrator accounts. The FBI warning describes social engineering targeting DevOps employees. Together, they suggest defenders should consider both technical weaknesses and how people are approached, while treating reported activity as reported rather than confirmed independently.",
+   "The HAVELSAN article emphasizes integration of ships, shore systems, and unmanned assets; Foreign Policy argues software has become a decisive layer of modern war. For analysts, these accounts make software and connections worth watching alongside physical systems. The bridge inspection, coalition interception footage, and reports of drone use also underline the importance of distinguishing official claims, reported events, and verified effects."
   ],
   "takeaways": [
-   "Separate attributed claims from confirmed details.",
-   "Track service disruption and incident impact as updates emerge.",
-   "Treat possible aircraft uses as possibilities, not established facts."
+   "Review exposed authentication systems and administrator access.",
+   "Treat DevOps social engineering as a security concern.",
+   "Track how software, integration, and physical operations intersect."
   ]
  },
  "health": [
@@ -675,13 +717,13 @@
    "name": "BleepingComputer",
    "section": "cyber",
    "ok": true,
-   "n": 3
+   "n": 2
   },
   {
    "name": "The Hacker News",
    "section": "cyber",
    "ok": true,
-   "n": 0
+   "n": 1
   },
   {
    "name": "The Record",
@@ -699,7 +741,7 @@
    "name": "Help Net Security",
    "section": "cyber",
    "ok": true,
-   "n": 2
+   "n": 8
   },
   {
    "name": "Dark Reading",
@@ -741,7 +783,7 @@
    "name": "The War Zone",
    "section": "warfare",
    "ok": true,
-   "n": 2
+   "n": 1
   },
   {
    "name": "Breaking Defense",
@@ -765,7 +807,7 @@
    "name": "Naval News",
    "section": "warfare",
    "ok": true,
-   "n": 1
+   "n": 2
   },
   {
    "name": "Bellingcat",
@@ -807,7 +849,7 @@
    "name": "Foreign Policy",
    "section": "geo",
    "ok": true,
-   "n": 0
+   "n": 1
   },
   {
    "name": "SpaceNews",
@@ -831,25 +873,25 @@
    "name": "SatNews",
    "section": "geo",
    "ok": true,
-   "n": 2
+   "n": 1
   },
   {
    "name": "BBC World",
    "section": "geo",
    "ok": true,
-   "n": 9
+   "n": 5
   },
   {
    "name": "Al Jazeera",
    "section": "geo",
    "ok": true,
-   "n": 15
+   "n": 8
   },
   {
    "name": "DW",
    "section": "geo",
    "ok": true,
-   "n": 9
+   "n": 7
   }
  ]
 }
