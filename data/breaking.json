@@ -1,8 +1,28 @@
 {
- "updated": "2026-12-20T21:39:26.211Z",
+ "updated": "2026-12-21T00:43:00.289Z",
  "health": [
   {
    "name": "CISA Advisories",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "MarketWatch",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "n": 5
+  },
+  {
+   "name": "BBC World",
+   "ok": true,
+   "n": 1
+  },
+  {
+   "name": "The DFIR Report",
    "ok": true,
    "n": 0
   },
@@ -12,27 +32,17 @@
    "error": "HTTP 410"
   },
   {
-   "name": "BleepingComputer",
+   "name": "Hackread",
    "ok": true,
    "n": 0
-  },
-  {
-   "name": "MarketWatch",
-   "ok": true,
-   "n": 2
   },
   {
    "name": "The Record",
    "ok": true,
-   "n": 2
-  },
-  {
-   "name": "Krebs on Security",
-   "ok": true,
    "n": 0
   },
   {
-   "name": "The DFIR Report",
+   "name": "BleepingComputer",
    "ok": true,
    "n": 0
   },
@@ -42,17 +52,7 @@
    "n": 0
   },
   {
-   "name": "Al Jazeera",
-   "ok": true,
-   "n": 9
-  },
-  {
-   "name": "BBC World",
-   "ok": true,
-   "n": 3
-  },
-  {
-   "name": "Hackread",
+   "name": "Krebs on Security",
    "ok": true,
    "n": 0
   },
@@ -62,7 +62,17 @@
    "n": 0
   },
   {
+   "name": "Dark Reading",
+   "ok": true,
+   "n": 0
+  },
+  {
    "name": "SecurityWeek",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "Security Affairs",
    "ok": true,
    "n": 0
   },
@@ -72,22 +82,12 @@
    "error": "fetch failed"
   },
   {
-   "name": "Security Affairs",
+   "name": "SOCRadar blog",
    "ok": true,
-   "n": 1
+   "n": 0
   },
   {
    "name": "BreachForums",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "Dark Reading",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "SOCRadar blog",
    "ok": true,
    "n": 0
   },
@@ -118,6 +118,28 @@
   }
  ],
  "items": [
+  {
+   "id": "n31721115ea",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+   "published": "2026-12-21T00:00:00.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "ne0cde62c8e",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+   "published": "2026-12-20T23:32:15.000Z",
+   "severity": "normal",
+   "verified": true
+  },
   {
    "id": "n757914606e",
    "kind": "news",
@@ -2359,149 +2381,6 @@
    "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
    "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
    "published": "2026-12-18T01:07:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n4cbecd2fbd",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-18T00:32:48.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n1635c2b72a",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Hackread",
-   "title": "“No Algorithm is Permanent”: Coinspaid Dev’s Engineering Approach to Post-Quantum Security",
-   "url": "https://hackread.com/algorithm-coinspaid-devs-engineering-quantum-security/",
-   "published": "2026-12-18T00:12:22.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n2766e05234",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
-   "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
-   "published": "2026-12-18T00:07:56.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n3b7adc77c9",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-   "published": "2026-12-18T00:00:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "ne00e68b1e4",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Hackread",
-   "title": "Booking.com Warns Passport and ID Data Is at Risk After Vendor Breach",
-   "url": "https://hackread.com/booking-com-passport-id-data-risk-after-vendor-breach/",
-   "published": "2026-12-17T23:43:17.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n70685b3754",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Security Affairs",
-   "title": "U.S. CISA adds Barracuda, Drupal and Ping Identity PingAM flaws to its Known Exploited Vulnerabilities catalog",
-   "url": "https://securityaffairs.com/205827/hacking/u-s-cisa-adds-barracuda-drupal-and-ping-identity-pingam-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
-   "published": "2026-12-17T23:40:52.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n2ff1955144",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
-   "url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
-   "published": "2026-12-17T23:28:08.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n0e01969ae0",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
-   "url": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
-   "published": "2026-12-17T23:11:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "ne2205f9acb",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
-   "url": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories",
-   "published": "2026-12-17T23:07:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n92ab4e3beb",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security.",
-   "url": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
-   "published": "2026-12-17T22:51:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n45b9ec9960",
-   "kind": "news",
-   "group": "cyber",
-   "source": "Dark Reading",
-   "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
-   "published": "2026-12-17T22:35:32.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "nc74017536a",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
-   "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-   "published": "2026-12-17T22:27:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n8a4652cd88",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
-   "url": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
-   "published": "2026-12-17T21:44:00.000Z",
    "severity": "normal",
    "verified": true
   }
