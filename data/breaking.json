@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:43:00.289Z",
+ "updated": "2026-12-21T06:21:34.887Z",
  "health": [
   {
    "name": "CISA Advisories",
@@ -7,24 +7,9 @@
    "n": 0
   },
   {
-   "name": "MarketWatch",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "Al Jazeera",
-   "ok": true,
-   "n": 5
-  },
-  {
-   "name": "BBC World",
+   "name": "BleepingComputer",
    "ok": true,
    "n": 1
-  },
-  {
-   "name": "The DFIR Report",
-   "ok": true,
-   "n": 0
   },
   {
    "name": "X cyber",
@@ -32,7 +17,7 @@
    "error": "HTTP 410"
   },
   {
-   "name": "Hackread",
+   "name": "Krebs on Security",
    "ok": true,
    "n": 0
   },
@@ -42,7 +27,27 @@
    "n": 0
   },
   {
-   "name": "BleepingComputer",
+   "name": "The DFIR Report",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "MarketWatch",
+   "ok": true,
+   "n": 3
+  },
+  {
+   "name": "BBC World",
+   "ok": true,
+   "n": 1
+  },
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "n": 5
+  },
+  {
+   "name": "Hackread",
    "ok": true,
    "n": 0
   },
@@ -52,12 +57,7 @@
    "n": 0
   },
   {
-   "name": "Krebs on Security",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "Daily Dark Web",
+   "name": "SecurityWeek",
    "ok": true,
    "n": 0
   },
@@ -67,7 +67,7 @@
    "n": 0
   },
   {
-   "name": "SecurityWeek",
+   "name": "Daily Dark Web",
    "ok": true,
    "n": 0
   },
@@ -78,8 +78,8 @@
   },
   {
    "name": "DarkForums",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "n": 7
   },
   {
    "name": "SOCRadar blog",
@@ -118,6 +118,83 @@
   }
  ],
  "items": [
+  {
+   "id": "n6c077ec310",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Chat GPT-6.3 Astra: Has AI killed privacy forever?",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever?traffic_source=rss",
+   "published": "2026-12-21T06:05:33.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nae8127bc76",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Israel suspected in Iranian scientist assassination",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
+   "published": "2026-12-21T04:47:03.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nfe9a1a9022",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?",
+   "url": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
+   "published": "2026-12-21T04:11:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n922b219737",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+   "published": "2026-12-21T03:53:54.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n3ee5532828",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Saudi-led coalition releases video of Houthi missile interceptions",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+   "published": "2026-12-21T02:25:07.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n03ff89c4aa",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+   "published": "2026-12-21T00:51:23.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n8123446599",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Cyberattack targets Libya’s government websites, disrupts services",
+   "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+   "published": "2026-12-21T00:37:47.000Z",
+   "severity": "normal",
+   "verified": true
+  },
   {
    "id": "n31721115ea",
    "kind": "news",
@@ -2283,105 +2360,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss",
    "published": "2026-12-18T06:40:21.000Z",
    "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n1cd8a463c6",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-   "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-   "published": "2026-12-18T06:04:58.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n2621a25523",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-   "published": "2026-12-18T06:00:54.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "ne20f692d93",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-   "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-   "published": "2026-12-18T05:21:43.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n7ad7d1ad5b",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-   "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-   "published": "2026-12-18T05:21:26.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n559a1aa04f",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-   "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-   "published": "2026-12-18T05:18:19.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n2818a49541",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-   "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-18T05:18:13.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n465069b8eb",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-   "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-18T02:02:10.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n18a695fb61",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Canada suggests Iran link to Toronto shootings, offers few details",
-   "url": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
-   "published": "2026-12-18T01:28:51.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n292c04c963",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
-   "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
-   "published": "2026-12-18T01:07:00.000Z",
-   "severity": "normal",
    "verified": true
   }
  ]
