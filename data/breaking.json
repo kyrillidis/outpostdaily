@@ -1,8 +1,28 @@
 {
- "updated": "2026-12-22T03:32:36.643Z",
+ "updated": "2026-12-22T10:41:39.719Z",
  "health": [
   {
-   "name": "CISA Advisories",
+   "name": "BleepingComputer",
+   "ok": true,
+   "n": 2
+  },
+  {
+   "name": "BBC World",
+   "ok": true,
+   "n": 1
+  },
+  {
+   "name": "MarketWatch",
+   "ok": true,
+   "n": 6
+  },
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "n": 8
+  },
+  {
+   "name": "The DFIR Report",
    "ok": true,
    "n": 0
   },
@@ -12,37 +32,12 @@
    "error": "HTTP 410"
   },
   {
-   "name": "BleepingComputer",
-   "ok": true,
-   "n": 1
-  },
-  {
-   "name": "MarketWatch",
-   "ok": true,
-   "n": 7
-  },
-  {
    "name": "Krebs on Security",
    "ok": true,
-   "n": 1
+   "n": 0
   },
   {
-   "name": "The Hacker News",
-   "ok": true,
-   "n": 3
-  },
-  {
-   "name": "Al Jazeera",
-   "ok": true,
-   "n": 8
-  },
-  {
-   "name": "BBC World",
-   "ok": true,
-   "n": 1
-  },
-  {
-   "name": "The DFIR Report",
+   "name": "CISA Advisories",
    "ok": true,
    "n": 0
   },
@@ -54,7 +49,27 @@
   {
    "name": "Hackread",
    "ok": true,
+   "n": 0
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
    "n": 2
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": true,
+   "n": 2
+  },
+  {
+   "name": "DarkForums",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "name": "Dark Reading",
+   "ok": true,
+   "n": 0
   },
   {
    "name": "Daily Dark Web",
@@ -62,32 +77,17 @@
    "n": 0
   },
   {
-   "name": "SecurityWeek",
-   "ok": true,
-   "n": 0
-  },
-  {
    "name": "Security Affairs",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "Dark Reading",
    "ok": true,
    "n": 1
   },
   {
-   "name": "DarkForums",
-   "ok": true,
-   "n": 7
-  },
-  {
-   "name": "SOCRadar blog",
+   "name": "BreachForums",
    "ok": true,
    "n": 0
   },
   {
-   "name": "BreachForums",
+   "name": "SOCRadar blog",
    "ok": true,
    "n": 0
   },
@@ -118,6 +118,237 @@
   }
  ],
  "items": [
+  {
+   "id": "n7ac0765c06",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Is Japan’s $410bn defence overhaul aimed at countering China?",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss",
+   "published": "2026-12-22T10:24:45.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n78f09e7ae7",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
+   "url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
+   "published": "2026-12-22T10:18:30.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n6c1ad5a930",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Goldman’s economics team got more right than wrong — except the part that mattered most to your wallet",
+   "url": "https://www.marketwatch.com/story/goldmans-economics-team-got-more-right-than-wrong-except-the-part-that-mattered-most-to-your-wallet-026dc1c2?mod=mw_rss_topstories",
+   "published": "2026-12-22T10:18:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nf0c5592b8e",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "My friend of 35 years is obsessed with other people’s mortgages and house values. Is it time to end the friendship?",
+   "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+   "published": "2026-12-22T10:15:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ne359da077f",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Why Citi says stocks have room to breathe right now, yet are missing a crucial spark",
+   "url": "https://www.marketwatch.com/story/why-citi-says-stocks-have-room-to-breathe-right-now-yet-are-missing-a-crucial-spark-9c095461?mod=mw_rss_topstories",
+   "published": "2026-12-22T10:13:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n21bd7aa4c1",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+   "published": "2026-12-22T10:05:05.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n3fa287384d",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "The $537 million personal real-estate portfolio of Mark Zuckerberg and Priscilla Chan",
+   "url": "https://www.marketwatch.com/story/the-537-million-personal-real-estate-portfolio-of-mark-zuckerberg-and-priscilla-chan-490bd6ee?mod=mw_rss_topstories",
+   "published": "2026-12-22T10:05:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n95742c363f",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "‘Million Dollar Listing’ star Josh Flagg’s real estate empire grows with a $17.2 million NYC purchase",
+   "url": "https://www.marketwatch.com/story/million-dollar-listing-star-josh-flaggs-real-estate-empire-grows-with-a-17-2-million-nyc-purchase-82f36c33?mod=mw_rss_topstories",
+   "published": "2026-12-22T09:58:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n4571b06ec8",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
+   "url": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack?traffic_source=rss",
+   "published": "2026-12-22T09:51:07.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n03beff685c",
+   "kind": "news",
+   "group": "cyber",
+   "source": "SecurityWeek",
+   "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+   "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+   "published": "2026-12-22T09:44:41.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nd0f46f626d",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
+   "url": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss",
+   "published": "2026-12-22T09:07:35.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nd036d4c567",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+   "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+   "published": "2026-12-22T09:01:11.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n6897a54dd1",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+   "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+   "published": "2026-12-22T08:51:20.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n8a3744bf5e",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
+   "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
+   "published": "2026-12-22T08:14:20.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n0f97ead2ad",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "MERS cases confirmed in China: Here’s what you need to know",
+   "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
+   "published": "2026-12-22T07:55:59.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nbc872b7ed5",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+   "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+   "published": "2026-12-22T07:33:08.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ne490a367ae",
+   "kind": "news",
+   "group": "cyber",
+   "source": "SecurityWeek",
+   "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+   "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+   "published": "2026-12-22T07:06:58.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n35b6c3e2e5",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Are Israel’s far-right media outlets and Nation State Law under attack?",
+   "url": "https://www.aljazeera.com/news/2026/12/22/are-israels-far-right-media-outlets-and-nation-state-law-under-attack?traffic_source=rss",
+   "published": "2026-12-22T07:02:18.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n9a5885dfc7",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Security Affairs",
+   "title": "Konami Warns of Data Breach Affecting Up to 2.24 Million Customers",
+   "url": "https://securityaffairs.com/206134/data-breach/konami-warns-of-data-breach-affecting-up-to-2-24-million-customers.html",
+   "published": "2026-12-22T06:09:01.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n28442cbd36",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+   "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-22T06:00:17.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n3264c90cec",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Palestine Weekly: New Israeli government talks change, but attacks continue",
+   "url": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
+   "published": "2026-12-22T05:30:27.000Z",
+   "severity": "high",
+   "verified": true
+  },
   {
    "id": "nfaf1780da4",
    "kind": "news",
@@ -2315,72 +2546,6 @@
    "title": "ARTEX, CyberStrikeAI and More: Tracking the Rise of Offensive AI Frameworks",
    "url": "https://securityaffairs.com/205921/ai/artex-cyberstrikeai-and-more-tracking-the-rise-of-offensive-ai-frameworks.html",
    "published": "2026-12-19T11:00:15.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nb9ede1a994",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
-   "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
-   "published": "2026-12-19T10:35:14.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n8b8480485e",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-   "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
-   "published": "2026-12-19T08:55:02.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n2bccd79387",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-   "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-   "published": "2026-12-19T06:57:04.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nfb7a1aeafc",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-   "published": "2026-12-19T06:49:06.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nf5fa177c4d",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Rubio clears way to deport Somali refugees without permanent residence",
-   "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
-   "published": "2026-12-19T04:57:37.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n8c84a8690a",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Hezbollah supporters launch fireworks toward govt headquarters",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters?traffic_source=rss",
-   "published": "2026-12-19T04:06:15.000Z",
    "severity": "normal",
    "verified": true
   }
