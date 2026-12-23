@@ -1,7 +1,7 @@
 {
  "date": "2026-12-23",
  "edition": 282,
- "compiled": "2026-12-23T14:33:05.983Z",
+ "compiled": "2026-12-23T20:20:58.110Z",
  "model": "gpt-6-luna",
  "items": [
   {
@@ -19,7 +19,7 @@
      "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/"
     }
    ],
-   "score": 1.87,
+   "score": 1.75,
    "image": "/img/news/6a2f2ad436.webp",
    "t": "2026-12-23",
    "summary": "Voya Financial says attackers breached its online portals and stole personal information belonging to thousands of financial advisors.",
@@ -32,199 +32,309 @@
    "ai": true
   },
   {
-   "id": "b818d4dd14",
+   "id": "f4d5056330",
+   "section": "cyber",
+   "source": "CISA Advisories",
+   "weight": 0.9,
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "snippet": "<div class=\"OutlineElement Ltr SCXW227576086 BCX8\"> <p>CISA has added four new vulnerabilities to its <a class=\"Hyperlink SCXW227576086 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" target=\"_blank\" rel=\"noreferrer noopener\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on e",
+   "published": "2026-12-23T12:00:00.000Z",
+   "also": [],
+   "score": 1.73,
+   "t": "2026-12-23",
+   "summary": "CISA says it added four vulnerabilities to its Known Exploited Vulnerabilities Catalog.",
+   "why": "Defenders should check the catalog and prioritize relevant vulnerabilities for remediation.",
+   "tags": [
+    "CISA",
+    "vulnerabilities",
+    "catalog"
+   ],
+   "ai": true
+  },
+  {
+   "id": "32a3269859",
    "section": "cyber",
    "source": "BleepingComputer",
    "weight": 0.6,
-   "title": "Game marketplace itch.io discloses data breach affecting early users",
-   "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-   "snippet": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
-   "published": "2026-12-23T13:54:39.000Z",
+   "title": "Australian agencies pause online services over holidays to thwart hackers",
+   "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+   "snippet": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+   "published": "2026-12-23T20:19:22.000Z",
+   "also": [],
+   "score": 1.6,
+   "image": "/img/news/32a3269859.webp",
+   "t": "2026-12-23",
+   "summary": "Australian federal agencies are taking some online services offline over the holidays as a cybersecurity precaution.",
+   "why": "Review which public services can be safely restricted during periods of reduced staffing.",
+   "tags": [
+    "Australia",
+    "online services",
+    "cybersecurity"
+   ],
+   "ai": true
+  },
+  {
+   "id": "0754c25319",
+   "section": "cyber",
+   "source": "The Record",
+   "weight": 0.6,
+   "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+   "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+   "snippet": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
+   "published": "2026-12-23T20:00:00.000Z",
    "also": [],
    "score": 1.59,
-   "image": "/img/news/b818d4dd14.webp",
+   "image": "/img/news/0754c25319.webp",
    "t": "2026-12-23",
-   "summary": "itch.io says hackers stole information on accounts registered before April 2015 and source code from an older server.",
-   "why": "Check whether older servers or accounts still hold exposed data or code.",
+   "summary": "Omaha’s government confirms hackers stole city residents’ data and are extorting the city; the report also notes incidents affecting local governments.",
+   "why": "Local defenders should review ransomware readiness, data protection, and incident-response plans.",
    "tags": [
-    "data breach",
-    "source code",
-    "older server"
+    "Omaha",
+    "ransomware",
+    "local government"
    ],
    "ai": true
   },
   {
-   "id": "d4b7e7c996",
+   "id": "c14f20ea46",
    "section": "cyber",
    "source": "BleepingComputer",
    "weight": 0.6,
-   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-   "snippet": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
-   "published": "2026-12-23T09:34:17.000Z",
+   "title": "W3C resets all account passwords after hackers breach its systems",
+   "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+   "snippet": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+   "published": "2026-12-23T18:33:14.000Z",
+   "also": [],
+   "score": 1.56,
+   "image": "/img/news/c14f20ea46.webp",
+   "t": "2026-12-23",
+   "summary": "W3C disclosed a breach exposing account credentials, databases, emails, confidential documents, and source code, and reset account passwords.",
+   "why": "Check for exposed credentials and rotate passwords or other affected access secrets.",
+   "tags": [
+    "W3C",
+    "credentials",
+    "breach"
+   ],
+   "ai": true
+  },
+  {
+   "id": "eddce57f8f",
+   "section": "cyber",
+   "source": "BleepingComputer",
+   "weight": 0.6,
+   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+   "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+   "snippet": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+   "published": "2026-12-23T17:40:49.000Z",
+   "also": [],
+   "score": 1.54,
+   "image": "/img/news/eddce57f8f.webp",
+   "t": "2026-12-23",
+   "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble; malicious code stole payment card data from DigiCert’s checkout page.",
+   "why": "Audit third-party scripts on payment pages and monitor for unauthorized changes.",
+   "tags": [
+    "third-party scripts",
+    "payment cards",
+    "malicious code"
+   ],
+   "ai": true
+  },
+  {
+   "id": "e893e1ee60",
+   "section": "cyber",
+   "source": "The Record",
+   "weight": 0.6,
+   "title": "Fidelity becomes latest UK investment platform to report data breach",
+   "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+   "snippet": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.",
+   "published": "2026-12-23T16:30:00.000Z",
+   "also": [],
+   "score": 1.52,
+   "image": "/img/news/e893e1ee60.webp",
+   "t": "2026-12-23",
+   "summary": "Fidelity International’s British arm reported a data breach amid cyber incidents affecting U.K. investment platforms.",
+   "why": "Investment platforms should review breach response and protection of customer data.",
+   "tags": [
+    "Fidelity",
+    "data breach",
+    "investment platforms"
+   ],
+   "ai": true
+  },
+  {
+   "id": "924d711ef7",
+   "section": "cyber",
+   "source": "The Record",
+   "weight": 0.6,
+   "title": "Suspected scam compound boss extradited to US from Japan",
+   "url": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
+   "snippet": "Chinese national Su Yuanmiao appeared in a U.S. federal court on Tuesday — the first time a suspected leader of the scamming industry in Southeast Asia has been brought to the U.S. to face charges.",
+   "published": "2026-12-23T15:20:00.000Z",
    "also": [],
    "score": 1.5,
-   "image": "/img/news/d4b7e7c996.webp",
+   "image": "/img/news/924d711ef7.webp",
    "t": "2026-12-23",
-   "summary": "ServiceNow warned customers that attackers are exploiting a critical-severity zero-day in its AI Platform.",
-   "why": "Prioritize patching the affected AI Platform and check for signs of exploitation.",
+   "summary": "Su Yuanmiao, described as a suspected scamming-industry leader in Southeast Asia, appeared in a U.S. federal court after extradition from Japan.",
+   "why": "The case connects alleged scam operations with cross-border law enforcement activity.",
    "tags": [
-    "zero-day",
-    "AI Platform",
-    "patch"
+    "scamming",
+    "Southeast Asia",
+    "extradition"
    ],
    "ai": true
   },
   {
-   "id": "3d71f1d338",
-   "section": "cyber",
-   "source": "SecurityWeek",
-   "weight": 0.5,
-   "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
-   "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
-   "snippet": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek .",
-   "published": "2026-12-23T13:49:52.000Z",
-   "also": [],
-   "score": 1.48,
-   "t": "2026-12-23",
-   "summary": "SecurityWeek reports an AI-assisted campaign targeting more than 130 organizations, including aerospace and defense firms in the US and Europe.",
-   "why": "Review security monitoring across aerospace and defense suppliers and related organizations.",
-   "tags": [
-    "AI-assisted",
-    "aerospace",
-    "defense"
-   ],
-   "ai": true
-  },
-  {
-   "id": "3645aa3740",
+   "id": "df3144809d",
    "section": "cyber",
    "source": "BleepingComputer",
    "weight": 0.6,
-   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-   "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-   "snippet": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
-   "published": "2026-12-23T08:30:49.000Z",
+   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+   "snippet": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
+   "published": "2026-12-23T15:00:10.000Z",
    "also": [],
-   "score": 1.47,
-   "image": "/img/news/3645aa3740.webp",
+   "score": 1.49,
+   "image": "/img/news/df3144809d.webp",
    "t": "2026-12-23",
-   "summary": "A dual Israeli-Russian citizen pleaded guilty to laundering nearly $3 million stolen in the Nomad Bridge cryptocurrency heist.",
-   "why": "The case highlights how stolen cryptocurrency may be laundered after a heist.",
+   "summary": "Eclypsium’s report warns of attacks targeting network appliances and says threat actors increasingly use AI agents to exploit vulnerabilities.",
+   "why": "Check network appliances for vulnerabilities and prioritize patching and monitoring.",
    "tags": [
-    "crypto",
-    "laundering",
-    "Nomad Bridge"
+    "network appliances",
+    "AI agents",
+    "vulnerabilities"
    ],
    "ai": true
   },
   {
-   "id": "09d44830e4",
+   "id": "8601db45fc",
    "section": "cyber",
-   "source": "The Hacker News",
-   "weight": 0.5,
-   "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-   "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-   "snippet": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for none",
-   "published": "2026-12-23T12:56:04.000Z",
+   "source": "The Record",
+   "weight": 0.6,
+   "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
+   "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+   "snippet": "Cegid, a Lyon-based maker of accounting and payroll software that says it has 750,000 customers in 130 countries, said it was “investigating a security problem\" affecting two of its services.",
+   "published": "2026-12-23T14:33:00.000Z",
    "also": [],
-   "score": 1.47,
-   "image": "/img/news/09d44830e4.webp",
+   "score": 1.48,
+   "image": "/img/news/8601db45fc.webp",
    "t": "2026-12-23",
-   "summary": "Researchers say a DNSSEC validation flaw let three widely used DNS resolvers return forged addresses for nonexistent names as authenticated answers.",
-   "why": "Check resolver software and DNSSEC validation behavior for exposure to forged answers.",
+   "summary": "Cegid says it is investigating a security problem affecting two services after hackers tested bank accounts following a cyberattack.",
+   "why": "Organizations using affected services should monitor accounts and follow vendor updates.",
    "tags": [
-    "DNSSEC",
-    "DNS resolvers",
-    "forged answers"
+    "Cegid",
+    "account testing",
+    "security problem"
    ],
    "ai": true
   },
   {
-   "id": "56c3806de4",
-   "section": "cyber",
-   "source": "The Hacker News",
-   "weight": 0.5,
-   "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-   "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-   "snippet": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network de",
-   "published": "2026-12-23T12:16:48.000Z",
+   "id": "15b5cbe5f9",
+   "section": "warfare",
+   "source": "The War Zone",
+   "weight": 0.6,
+   "title": "Marines Getting Autonomous ‘Narco-Sub’ Capable Of Hauling Nine-Tons",
+   "url": "https://www.twz.com/sea/marines-getting-autonomous-narco-sub-capable-of-hauling-nine-tons",
+   "snippet": "Saronic is best known for its Corsair drone boats, but it is now building a supersized semi-submersible designed for stealthy logistics deep in contested waters. The post Marines Getting Autonomous ‘Narco-Sub’ Capable Of Hauling Nine-Tons appeared first on TWZ .",
+   "published": "2026-12-23T19:41:01.000Z",
    "also": [],
-   "score": 1.45,
-   "image": "/img/news/56c3806de4.webp",
+   "score": 1.59,
+   "image": "/img/news/15b5cbe5f9.webp",
    "t": "2026-12-23",
-   "summary": "The Linux kernel project announced 548 CVEs in one day; one is a 14-year-old TUN driver flaw that can expose kernel memory to an unprivileged local user.",
-   "why": "Review kernel exposure and prioritize assessment of the TUN driver flaw.",
+   "summary": "Saronic is building a large semi-submersible designed for stealthy logistics in contested waters.",
+   "why": "The platform highlights autonomous maritime logistics as a capability relevant to contested environments.",
    "tags": [
-    "Linux kernel",
-    "CVEs",
-    "TUN"
+    "semi-submersible",
+    "logistics",
+    "contested waters"
    ],
    "ai": true
   },
   {
-   "id": "f8548b41fb",
-   "section": "cyber",
-   "source": "The Hacker News",
-   "weight": 0.5,
-   "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-   "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-   "snippet": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which systems the credenti",
-   "published": "2026-12-23T12:09:21.000Z",
+   "id": "9b4501d7e5",
+   "section": "warfare",
+   "source": "Breaking Defense",
+   "weight": 0.6,
+   "title": "A major weapons buildup and a blue wave: 2026 in review",
+   "url": "https://breakingdefense.com/2026/12/a-major-weapons-buildup-and-a-blue-wave-2026-in-review/",
+   "snippet": "A look at some of the biggest stories in 2026 from the defense industry to the halls of Congress.",
+   "published": "2026-12-23T20:00:00.000Z",
    "also": [],
-   "score": 1.45,
-   "image": "/img/news/f8548b41fb.webp",
+   "score": 1.59,
+   "image": "/img/news/9b4501d7e5.webp",
    "t": "2026-12-23",
-   "summary": "Redis says credentials exposed in a breach of its development systems were used for unauthorized access, with attempts still ongoing.",
-   "why": "Rotate exposed credentials and monitor for continued unauthorized access attempts.",
+   "summary": "Breaking Defense reviews major stories from 2026 across the defense industry and Congress.",
+   "why": "The review offers context on defense-industry and congressional developments.",
    "tags": [
-    "Redis",
-    "credentials",
-    "unauthorized access"
+    "defense industry",
+    "Congress",
+    "2026"
    ],
    "ai": true
   },
   {
-   "id": "08dce0da6b",
-   "section": "cyber",
-   "source": "The Hacker News",
-   "weight": 0.5,
-   "title": "Why Helpdesk Verification Has to Work Both Ways",
-   "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
-   "snippet": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send? Add the time pressure most social enginee",
-   "published": "2026-12-23T11:43:04.000Z",
+   "id": "3acf782734",
+   "section": "warfare",
+   "source": "The War Zone",
+   "weight": 0.6,
+   "title": "Finnish F/A-18 Hornet Shot Down Unidentified Craft In First Air-To-Air Engagement Since World War II",
+   "url": "https://www.twz.com/air/finnish-f-a-18-hornet-shot-down-unidentified-craft-in-first-air-to-air-engagement-since-world-war-ii",
+   "snippet": "What was shot down or where it originated from remains unclear, but it flew deep into Finnish airspace after crossing the border with Russia. The post Finnish F/A-18 Hornet Shot Down Unidentified Craft In First Air-To-Air Engagement Since World War II appeared first on TWZ .",
+   "published": "2026-12-23T19:19:56.000Z",
    "also": [],
-   "score": 1.44,
-   "image": "/img/news/08dce0da6b.webp",
+   "score": 1.58,
+   "image": "/img/news/3acf782734.webp",
    "t": "2026-12-23",
-   "summary": "The article describes a routine-sounding external Teams message asking an employee to use Quick Assist for mailbox support.",
-   "why": "Verify helpdesk requests through a trusted channel before granting remote access.",
+   "summary": "A Finnish F/A-18 shot down an unidentified craft that had crossed the Russian border and flown deep into Finnish airspace; its origin remains unclear.",
+   "why": "The incident raises airspace-monitoring and identification questions at a national border.",
    "tags": [
-    "helpdesk",
-    "Teams",
-    "Quick Assist"
+    "Finland",
+    "airspace",
+    "unidentified craft"
    ],
    "ai": true
   },
   {
-   "id": "519f96845a",
-   "section": "cyber",
-   "source": "The Hacker News",
-   "weight": 0.5,
-   "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-   "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-   "snippet": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets. \"Add the te",
-   "published": "2026-12-23T11:41:17.000Z",
+   "id": "3b10baaa23",
+   "section": "warfare",
+   "source": "Breaking Defense",
+   "weight": 0.6,
+   "title": "A NATO ‘victory’ blueprint and the death of FCAS: 2026 in review",
+   "url": "https://breakingdefense.com/2026/12/a-nato-victory-blueprint-and-the-death-of-fcas-2026-in-review/",
+   "snippet": "Ultimately, an industrial dispute between Airbus and Dassault over leadership and workshare issues relating to the New Generation Fighter, the centerpiece of FCAS, led to cancellation of the multibillion euro combat aircraft.",
+   "published": "2026-12-23T17:00:00.000Z",
    "also": [],
-   "score": 1.44,
-   "image": "/img/news/519f96845a.webp",
+   "score": 1.53,
+   "image": "/img/news/3b10baaa23.webp",
    "t": "2026-12-23",
-   "summary": "The report says nine news sites in several countries were observed serving the Coruna and DarkSword exploit chains.",
-   "why": "Check protections for users visiting news sites and investigate signs of exploit-chain activity.",
+   "summary": "Breaking Defense says an industrial dispute between Airbus and Dassault over FCAS leadership and workshare led to cancellation of the combat aircraft.",
+   "why": "The dispute illustrates how industrial arrangements can affect collaborative combat-aircraft programs.",
    "tags": [
-    "DarkSword",
-    "news sites",
-    "exploit chains"
+    "FCAS",
+    "Airbus",
+    "Dassault"
+   ],
+   "ai": true
+  },
+  {
+   "id": "bbbf882c4c",
+   "section": "warfare",
+   "source": "Defense News",
+   "weight": 0.5,
+   "title": "SpaceX says it slowed Starlink in Ukraine, claims unauthorized drone use",
+   "url": "https://www.defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/",
+   "snippet": "Ukrainian officials have said the disruption limited the military's ability to intercept Russian attack drones.",
+   "published": "2026-12-23T19:12:10.000Z",
+   "also": [],
+   "score": 1.48,
+   "image": "/img/news/bbbf882c4c.webp",
+   "t": "2026-12-23",
+   "summary": "SpaceX says it slowed Starlink in Ukraine and claims unauthorized drone use; Ukrainian officials said the disruption limited the military’s ability to intercept Russian attack drones.",
+   "why": "The report highlights how satellite connectivity can affect military drone operations.",
+   "tags": [
+    "Starlink",
+    "Ukraine",
+    "drones"
    ],
    "ai": true
   },
@@ -238,7 +348,7 @@
    "snippet": "It’s been pretty darn bumpy up there this year.",
    "published": "2026-12-23T14:00:00.000Z",
    "also": [],
-   "score": 1.59,
+   "score": 1.47,
    "image": "/img/news/de67969dba.webp",
    "t": "2026-12-23",
    "summary": "Breaking Defense’s headline describes a review of a bumpy year for activity in space during solar storms.",
@@ -250,181 +360,46 @@
    "ai": true
   },
   {
-   "id": "dd2eb575f9",
+   "id": "a5e9347114",
    "section": "warfare",
-   "source": "War on the Rocks",
-   "weight": 0.6,
-   "title": "Modular Aircrew for Modular Aircraft: Getting Ahead of Air Force Machine Teaming",
-   "url": "https://warontherocks.com/cogs-of-war/modular-aircrew-for-modular-aircraft-getting-ahead-of-air-force-machine-teaming/",
-   "snippet": "A decade into the deployment of the Air Force MQ-1 Predator, one of its remotely piloted aircraft squadrons was practically in revolt. Squadron aircrew had been working six days a week, up to 12 hours a day, for months. The pilots were mostly involuntary transfers from manned aircraft and were supposed to have returned",
-   "published": "2026-12-23T09:00:31.000Z",
-   "also": [],
-   "score": 1.48,
-   "image": "/img/news/dd2eb575f9.webp",
-   "t": "2026-12-23",
-   "summary": "The article recounts heavy workloads among aircrew in a remotely piloted aircraft squadron and considers modular aircrew for modular aircraft.",
-   "why": "Aircrew organization is an operational consideration for remotely piloted aircraft and machine teaming.",
-   "tags": [
-    "aircrew",
-    "modular aircraft",
-    "machine teaming"
-   ],
-   "ai": true
-  },
-  {
-   "id": "e8dad0481d",
-   "section": "warfare",
-   "source": "War on the Rocks",
-   "weight": 0.6,
-   "title": "2026 in 15 Conversations: Our Staff’s Favorite Members-Only Episodes and Newsletters",
-   "url": "https://warontherocks.com/2026-in-15-conversations-our-staffs-favorite-members-only-episodes-and-newsletters/",
-   "snippet": "What a year. In 2026, War on the Rocks members got exclusive, in-depth analysis as the biggest national security stories unfolded: the capture of Venezuelan President Nicolás Maduro, the wars in Iran and Ukraine, the evolving role of AI in war, nuclear risks, the shifting center of transnational terrorism, the Jensen H",
-   "published": "2026-12-23T08:30:41.000Z",
-   "also": [],
-   "score": 1.47,
-   "image": "/img/news/e8dad0481d.webp",
-   "t": "2026-12-23",
-   "summary": "War on the Rocks describes members-only coverage of national security stories, including AI in war and nuclear risks.",
-   "why": "The listed topics show areas of continuing national security analysis.",
-   "tags": [
-    "AI in war",
-    "nuclear risks"
-   ],
-   "ai": true
-  },
-  {
-   "id": "2d52060c70",
-   "section": "warfare",
-   "source": "War on the Rocks",
-   "weight": 0.6,
-   "title": "The First U.S. Army Christmas: Washington and the Hessians",
-   "url": "https://warontherocks.com/the-first-u-s-army-christmas-washington-and-the-hessians-4/",
-   "snippet": "Editor’s Note: This article was originally published in 2023.It is a story so well known it has become a meme. “Americans: Willing to cross a frozen river to kill you in your sleep on Christmas.” George Washington’s Continental Army, having suffered a series of major setbacks in the fighting around New York City in the",
-   "published": "2026-12-23T08:00:06.000Z",
+   "source": "Defense One",
+   "weight": 0.5,
+   "title": "New counter-drone handbook lays out lessons—and unsolved problems",
+   "url": "https://www.defenseone.com/threats/2026/12/new-counter-drone-handbook-lays-out-lessonsand-unsolved-problems/417977/",
+   "snippet": "JIATF 401’s guide is meant to give practical advice for fighting off small drones.",
+   "published": "2026-12-23T18:19:09.000Z",
    "also": [],
    "score": 1.46,
-   "image": "/img/news/2d52060c70.webp",
+   "image": "/img/news/a5e9347114.webp",
    "t": "2026-12-23",
-   "summary": "The article revisits George Washington’s Continental Army crossing a frozen river during the American Revolutionary War.",
-   "why": "The account concerns a historical military operation and its remembered significance.",
+   "summary": "JIATF 401’s new handbook is intended to provide practical advice for fighting off small drones.",
+   "why": "The handbook focuses on counter-drone practices and operational guidance.",
    "tags": [
-    "Continental Army",
-    "Washington"
+    "counter-drone",
+    "handbook",
+    "small drones"
    ],
    "ai": true
   },
   {
-   "id": "16392f2dfa",
+   "id": "9b9901ad95",
    "section": "warfare",
-   "source": "Naval News",
+   "source": "Defense News",
    "weight": 0.5,
-   "title": "Türkiye’s DESAN and US Firm ECR Sign MoU to Pursue US Navy Frigate Contract",
-   "url": "https://www.navalnews.com/naval-news/2026/12/desan-ecr-us-navy-frigate-contract/",
-   "snippet": "DESAN and ECR signed an MoU to pursue a US Navy frigate contract, proposing to build the first two ships in Türkiye before moving work to the US. The post Türkiye’s DESAN and US Firm ECR Sign MoU to Pursue US Navy Frigate Contract appeared first on Naval News .",
-   "published": "2026-12-23T09:37:27.000Z",
+   "title": "The US military just released a new counter-drone handbook. Here are the highlights.",
+   "url": "https://www.defensenews.com/industry/techwatch/2026/12/23/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights/",
+   "snippet": "The fundamentals handbook draws lessons from Ukraine and other current conflicts about drone warfare.",
+   "published": "2026-12-23T17:43:52.000Z",
    "also": [],
-   "score": 1.4,
-   "image": "/img/news/16392f2dfa.webp",
+   "score": 1.45,
+   "image": "/img/news/9b9901ad95.webp",
    "t": "2026-12-23",
-   "summary": "DESAN and ECR signed an MoU proposing to build the first two ships in Türkiye before moving work to the US as they pursue a US Navy frigate contract.",
-   "why": "The proposal connects shipbuilding work in Türkiye and the US to a frigate contract bid.",
+   "summary": "A U.S. military handbook draws lessons from Ukraine and other current conflicts about drone warfare.",
+   "why": "The guide gathers battlefield lessons relevant to countering and understanding drone warfare.",
    "tags": [
-    "frigate",
-    "shipbuilding",
-    "MoU"
-   ],
-   "ai": true
-  },
-  {
-   "id": "249bea62a9",
-   "section": "warfare",
-   "source": "The War Zone",
-   "weight": 0.6,
-   "title": "Tranche 1 Eurofighters Would Be A Potent But Painful Addition To Ukraine’s Air Force",
-   "url": "https://www.twz.com/air/tranche-1-eurofighters-would-be-a-potent-but-painful-addition-to-ukraines-air-force",
-   "snippet": "We examine the feasibility of Ukraine adding a ninth fast jet platform to its future air arm — the Tranche 1 Eurofighter Typhoon. The post Tranche 1 Eurofighters Would Be A Potent But Painful Addition To Ukraine’s Air Force appeared first on TWZ .",
-   "published": "2026-12-22T22:34:51.000Z",
-   "also": [],
-   "score": 1.27,
-   "image": "/img/news/249bea62a9.webp",
-   "t": "2026-12-23",
-   "summary": "The War Zone examines the feasibility of adding Tranche 1 Eurofighter Typhoons as a ninth fast jet platform to Ukraine’s future air force.",
-   "why": "The article frames the potential addition as a question of capability and force integration.",
-   "tags": [
-    "Eurofighter",
+    "handbook",
     "Ukraine",
-    "air force"
-   ],
-   "ai": true
-  },
-  {
-   "id": "7e5f0ef31d",
-   "section": "warfare",
-   "source": "The War Zone",
-   "weight": 0.6,
-   "title": "X-BAT VTOL Stealth Drone’s Engine Test Shows Crucial Design Feature",
-   "url": "https://www.twz.com/news-features/x-bat-vtol-fighter-drone-engine-test-shows-crucial-design-feature",
-   "snippet": "A giant 'hole' on top of the fuselage is key to X-BAT's ambitious vertical takeoff and landing capability. The post X-BAT VTOL Stealth Drone’s Engine Test Shows Crucial Design Feature appeared first on TWZ .",
-   "published": "2026-12-22T22:11:30.000Z",
-   "also": [],
-   "score": 1.26,
-   "image": "/img/news/7e5f0ef31d.webp",
-   "t": "2026-12-23",
-   "summary": "The War Zone says a feature on top of the X-BAT fuselage is key to its vertical takeoff and landing capability.",
-   "why": "The engine test highlights a design feature relevant to the drone’s vertical takeoff and landing.",
-   "tags": [
-    "X-BAT",
-    "drone",
-    "VTOL"
-   ],
-   "ai": true
-  },
-  {
-   "id": "e1fd93dedc",
-   "section": "warfare",
-   "source": "Breaking Defense",
-   "weight": 0.6,
-   "title": "AI is everywhere, from Iran airstrikes to muddy fields: 2026 in review",
-   "url": "https://breakingdefense.com/2026/12/ai-is-everywhere-from-iran-airstrikes-to-muddy-fields-2026-in-review/",
-   "snippet": "Artificial intelligence systems have evolved in just a few years from niche experiments to omnipresence — and 2026 saw the US military use it in real-world combat operations.",
-   "published": "2026-12-22T20:00:00.000Z",
-   "also": [],
-   "score": 1.21,
-   "image": "/img/news/e1fd93dedc.webp",
-   "t": "2026-12-22",
-   "summary": "Breaking Defense says AI has moved from niche experiments to widespread use, including US military operations in real-world combat.",
-   "why": "AI's use in combat makes its operational role and integration relevant to military analysis.",
-   "tags": [
-    "AI",
-    "US military",
-    "combat"
-   ],
-   "ai": true
-  },
-  {
-   "id": "9858dc77b9",
-   "section": "geo",
-   "source": "BBC World",
-   "weight": 0.6,
-   "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
-   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&amp;at_campaign=rss",
-   "snippet": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-   "published": "2026-12-23T13:37:26.000Z",
-   "also": [
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss"
-    }
-   ],
-   "score": 1.93,
-   "image": "/img/news/9858dc77b9.webp",
-   "t": "2026-12-23",
-   "summary": "The BBC reports Russian air strikes killed at least seven in Ukraine before a planned ceasefire; both sides also stepped up attacks on bridges.",
-   "why": "Bridge attacks highlight the operational and geographic significance of transport links.",
-   "tags": [
-    "Ukraine",
-    "air strikes",
-    "bridges"
+    "drone warfare"
    ],
    "ai": true
   },
@@ -436,14 +411,14 @@
    "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
    "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&amp;at_campaign=rss",
    "snippet": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-   "published": "2026-12-23T10:59:03.000Z",
+   "published": "2026-12-23T15:26:37.000Z",
    "also": [
     {
      "source": "DW",
      "url": "https://www.dw.com/en/no-immediate-plan-for-iran-strikes-trump-says-after-eisenkot-talks/a-80282555?maca=en-rss-en-all-1573-rdf"
     }
    ],
-   "score": 1.88,
+   "score": 1.85,
    "image": "/img/news/3a3151ff2c.webp",
    "t": "2026-12-23",
    "summary": "The BBC reports Trump said there was no immediate plan for further military action in Iran after meeting Israel's new prime minister, who called Trump Israel's \"best friend.\"",
@@ -456,139 +431,209 @@
    "ai": true
   },
   {
-   "id": "80f2fbda8b",
+   "id": "9858dc77b9",
    "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jerusalem-daily-eisenkot-gifts-trump-olive-tree-made-from-gaza?traffic_source=rss",
-   "snippet": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
-   "published": "2026-12-23T14:16:50.000Z",
+   "source": "BBC World",
+   "weight": 0.6,
+   "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&amp;at_campaign=rss",
+   "snippet": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+   "published": "2026-12-23T18:43:15.000Z",
    "also": [],
-   "score": 1.49,
-   "image": "/img/news/80f2fbda8b.webp",
+   "score": 1.57,
+   "image": "/img/news/9858dc77b9.webp",
    "t": "2026-12-23",
-   "summary": "Al Jazeera’s headline reports that Eisenkot gifted Trump an olive tree made from Gaza.",
-   "why": "The headline links a political gesture to Gaza.",
+   "summary": "The BBC reports Russian air strikes killed at least seven in Ukraine before a planned ceasefire; both sides also stepped up attacks on bridges.",
+   "why": "Bridge attacks highlight the operational and geographic significance of transport links.",
    "tags": [
-    "Eisenkot",
-    "Gaza",
-    "olive tree"
+    "Ukraine",
+    "air strikes",
+    "bridges"
    ],
    "ai": true
   },
   {
-   "id": "620cf2f4fd",
+   "id": "c29c126588",
    "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "‘Board of Peace’ accused of adopting Israeli position by Hamas",
-   "url": "https://www.aljazeera.com/news/2026/12/23/board-of-peace-accused-of-adopting-israeli-position-by-hamas?traffic_source=rss",
-   "snippet": "Analysts say the selective implementation of Trump’s peace plan is entrenching Israel’s occupation.",
-   "published": "2026-12-23T13:53:39.000Z",
+   "source": "BBC World",
+   "weight": 0.6,
+   "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+   "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&amp;at_campaign=rss",
+   "snippet": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+   "published": "2026-12-23T16:56:28.000Z",
    "also": [],
-   "score": 1.49,
-   "image": "/img/news/620cf2f4fd.webp",
+   "score": 1.53,
+   "image": "/img/news/c29c126588.webp",
    "t": "2026-12-23",
-   "summary": "Analysts say selective implementation of Trump’s peace plan is entrenching Israel’s occupation, according to Al Jazeera.",
-   "why": "The dispute concerns how implementation of a peace plan may affect the occupation.",
-   "tags": [
-    "peace plan",
-    "occupation",
-    "Israel"
-   ],
-   "ai": true
-  },
-  {
-   "id": "6295dc93b1",
-   "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
-   "snippet": "Beirut is gripped by mounting unrest, with roadblocks, burning tires and escalating political tensions",
-   "published": "2026-12-23T13:27:48.000Z",
-   "also": [],
-   "score": 1.48,
-   "image": "/img/news/6295dc93b1.webp",
-   "t": "2026-12-23",
-   "summary": "Al Jazeera reports roadblock protests, burning tires, and escalating political tensions in Beirut.",
-   "why": "Roadblocks and unrest may affect movement through Beirut.",
+   "summary": "Protesters in Beirut blocked roads, disrupting access to the city’s airport as demonstrations against Hezbollah’s disarmament intensified.",
+   "why": "Road blockages can disrupt access to critical transport infrastructure during protests.",
    "tags": [
     "Beirut",
-    "roadblocks",
+    "airport",
     "protests"
    ],
    "ai": true
   },
   {
-   "id": "2bb10ec53e",
+   "id": "15e0c5dacc",
    "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
-   "url": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss",
-   "snippet": "Prime Minister Shah honours the fallen soldiers at Kathmandu airport, draping national flags over their coffins.",
-   "published": "2026-12-23T12:58:12.000Z",
+   "source": "BBC World",
+   "weight": 0.6,
+   "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+   "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&amp;at_campaign=rss",
+   "snippet": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+   "published": "2026-12-23T16:54:36.000Z",
    "also": [],
-   "score": 1.47,
-   "image": "/img/news/2bb10ec53e.webp",
+   "score": 1.53,
+   "image": "/img/news/15e0c5dacc.webp",
    "t": "2026-12-23",
-   "summary": "Nepal received the bodies of UN peacekeepers killed by Israel in Syria; Prime Minister Shah honoured them at Kathmandu airport.",
-   "why": "The report connects peacekeeping in Syria with Nepal’s response to the deaths.",
+   "summary": "Finnish officials said an object that crossed the eastern border with Russia was likely an unmanned aircraft or missile, but did not say whether it was fired from Russia.",
+   "why": "The report underscores uncertainty in identifying objects crossing national borders.",
    "tags": [
-    "UN peacekeepers",
-    "Syria",
-    "Nepal"
+    "Finland",
+    "border",
+    "unmanned object"
    ],
    "ai": true
   },
   {
-   "id": "8063f6c120",
+   "id": "4baf027f5f",
    "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Israeli attacks kill at least five people in Gaza",
-   "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
-   "snippet": "Muhammed Fathi al-Hafi, who was due to celebrate his engagement ceremony this week, among those killed.",
-   "published": "2026-12-23T10:39:05.000Z",
+   "source": "Atlantic Council",
+   "weight": 0.6,
+   "title": "The Iran War and an emerging regional order",
+   "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-iran-war-and-an-emerging-regional-order/",
+   "snippet": "The eighth issue of the Defense Journal explores the geostrategic and defense technological implications of the Iran War and its impact on countries around the region. The post The Iran War and an emerging regional order appeared first on Atlantic Council .",
+   "published": "2026-12-23T15:00:00.000Z",
    "also": [],
-   "score": 1.42,
-   "image": "/img/news/8063f6c120.webp",
+   "score": 1.49,
+   "image": "/img/news/4baf027f5f.webp",
    "t": "2026-12-23",
-   "summary": "Al Jazeera reports Israeli attacks killed at least five people in Gaza, including a man due to celebrate his engagement.",
-   "why": "The report concerns civilian deaths in Gaza.",
+   "summary": "An Atlantic Council journal issue examines the Iran War’s geostrategic and defense-technology implications for countries around the region.",
+   "why": "The topic links regional strategy with the defense technologies involved in the war.",
    "tags": [
-    "Gaza",
-    "Israeli attacks",
-    "civilian deaths"
+    "Iran War",
+    "geostrategy",
+    "defense technology"
    ],
    "ai": true
   },
   {
-   "id": "83f9fd2d97",
+   "id": "af82f7ab8d",
    "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Are the US and Israel shifting strategy in the war on Iran?",
-   "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
-   "snippet": "Analysts say sanctions, assassinations and sabotage could become central to efforts to weaken Iran.",
-   "published": "2026-12-23T10:07:28.000Z",
+   "source": "Atlantic Council",
+   "weight": 0.6,
+   "title": "The defense-industrial reset of tomorrow’s battlefield: Lessons learned from the war with Iran",
+   "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-defense-industrial-reset-of-tomorrows-battlefield-lessons-learned-from-the-war-with-iran/",
+   "snippet": "The United States entered the war against Iran from a position of strength. But its technological superiority did not necessarily translate into political-military results on their own. The post The defense-industrial reset of tomorrow’s battlefield: Lessons learned from the war with Iran appeared first on Atlantic Cou",
+   "published": "2026-12-23T15:00:00.000Z",
    "also": [],
-   "score": 1.41,
-   "image": "/img/news/83f9fd2d97.webp",
+   "score": 1.49,
+   "image": "/img/news/af82f7ab8d.webp",
    "t": "2026-12-23",
-   "summary": "Analysts say sanctions, assassinations, and sabotage could become central to efforts to weaken Iran.",
-   "why": "The report frames these measures as possible elements of strategy toward Iran.",
+   "summary": "The article says U.S. technological superiority in the war with Iran did not necessarily translate into political-military results on its own.",
+   "why": "It highlights the distinction between technological advantage and political-military outcomes.",
    "tags": [
     "Iran",
-    "sanctions",
-    "sabotage"
+    "technology",
+    "political-military"
+   ],
+   "ai": true
+  },
+  {
+   "id": "c7f6de3d47",
+   "section": "geo",
+   "source": "Atlantic Council",
+   "weight": 0.6,
+   "title": "Iran war dilemmas confront key regional players",
+   "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/iran-war-dilemmas-confront-key-regional-players/",
+   "snippet": "Experts assess how the dilemmas facing regional countries involved and affected by the War in Iran. The post Iran war dilemmas confront key regional players appeared first on Atlantic Council .",
+   "published": "2026-12-23T15:00:00.000Z",
+   "also": [],
+   "score": 1.49,
+   "image": "/img/news/c7f6de3d47.webp",
+   "t": "2026-12-23",
+   "summary": "Experts assess dilemmas facing regional countries involved in and affected by the war in Iran.",
+   "why": "Regional states’ choices are central to understanding the conflict’s wider strategic effects.",
+   "tags": [
+    "Iran War",
+    "regional countries",
+    "dilemmas"
+   ],
+   "ai": true
+  },
+  {
+   "id": "5fa87ea0ec",
+   "section": "geo",
+   "source": "Atlantic Council",
+   "weight": 0.6,
+   "title": "Russia, China, and the Iran War",
+   "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/russia-china-and-the-iran-war/",
+   "snippet": "For both Moscow and Beijing, the on-again, off-again nature of the war with Iran presents a geopolitical opportunity with relatively little risk. The post Russia, China, and the Iran War appeared first on Atlantic Council .",
+   "published": "2026-12-23T15:00:00.000Z",
+   "also": [],
+   "score": 1.49,
+   "image": "/img/news/5fa87ea0ec.webp",
+   "t": "2026-12-23",
+   "summary": "The article says the on-again, off-again war with Iran presents Moscow and Beijing with a geopolitical opportunity and relatively little risk.",
+   "why": "It frames the conflict as relevant to the strategic calculations of Russia and China.",
+   "tags": [
+    "Russia",
+    "China",
+    "Iran War"
    ],
    "ai": true
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-156442",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+   "added": "2026-12-23",
+   "due": "2026-12-26",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 7.7,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
+  },
+  {
+   "cve": "CVE-2026-156441",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+   "added": "2026-12-23",
+   "due": "2026-12-26",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 9.1,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
+  },
+  {
+   "cve": "CVE-2026-125615",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+   "added": "2026-12-23",
+   "due": "2026-12-26",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 9.3,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+  },
+  {
+   "cve": "CVE-2026-144980",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+   "added": "2026-12-23",
+   "due": "2026-12-26",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 8.7,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
+  },
   {
    "cve": "CVE-2026-138442",
    "vendor": "ServiceNow",
@@ -684,98 +729,50 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "cvss": 7.2,
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859"
-  },
-  {
-   "cve": "CVE-2026-146857",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab SQL Injection Vulnerability",
-   "added": "2026-12-18",
-   "due": "2026-12-21",
-   "ransomware": false,
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "cvss": 7.2,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857"
-  },
-  {
-   "cve": "CVE-2026-155117",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
-   "added": "2026-12-18",
-   "due": "2026-12-21",
-   "ransomware": false,
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "cvss": 7.8,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117"
-  },
-  {
-   "cve": "CVE-2026-155111",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
-   "added": "2026-12-18",
-   "due": "2026-12-21",
-   "ransomware": false,
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "cvss": 8.1,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
-  },
-  {
-   "cve": "CVE-2026-155112",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab OS Command Injection Vulnerability",
-   "added": "2026-12-18",
-   "due": "2026-12-21",
-   "ransomware": false,
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "cvss": 8.8,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112"
   }
  ],
  "run_today": [
-  "Review Voya portal access and investigate for unauthorized activity involving advisor data.",
-  "Prioritize patching ServiceNow’s affected AI Platform and check for exploitation.",
-  "Rotate exposed Redis credentials and monitor for further unauthorized access attempts."
+  "Check CISA’s Known Exploited Vulnerabilities Catalog and prioritize relevant fixes.",
+  "Review access to online services and consider safe restrictions during reduced staffing.",
+  "Audit third-party scripts on payment pages for unauthorized changes."
  ],
  "learn": [
   {
    "domain": "cyber",
-   "term": "DNSSEC",
-   "explainer": "DNSSEC is a set of checks used to validate DNS answers. The report describes a flaw that let resolvers treat forged addresses for nonexistent names as authenticated.",
-   "from_id": "09d44830e4",
-   "from": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-   "fromSource": "The Hacker News"
+   "term": "Known Exploited Vulnerabilities Catalog",
+   "explainer": "A CISA catalog of vulnerabilities described as known exploited. Defenders can use it to identify issues that may need attention in their systems.",
+   "from_id": "f4d5056330",
+   "from": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "fromSource": "CISA Advisories"
   },
   {
    "domain": "warfare",
-   "term": "modular aircrew",
-   "explainer": "Modular aircrew refers to organizing aircrew in a way that can support modular aircraft. The article connects this idea to aircrew workloads and machine teaming.",
-   "from_id": "dd2eb575f9",
-   "from": "https://warontherocks.com/cogs-of-war/modular-aircrew-for-modular-aircraft-getting-ahead-of-air-force-machine-teaming/",
-   "fromSource": "War on the Rocks"
+   "term": "semi-submersible",
+   "explainer": "A vessel designed to operate partly below the water’s surface. In this item, it is described as a platform for stealthy logistics in contested waters.",
+   "from_id": "15b5cbe5f9",
+   "from": "https://www.twz.com/sea/marines-getting-autonomous-narco-sub-capable-of-hauling-nine-tons",
+   "fromSource": "The War Zone"
   },
   {
    "domain": "geo",
-   "term": "selective implementation",
-   "explainer": "Selective implementation means carrying out parts of a plan rather than applying it uniformly. Analysts in the report say this approach to Trump’s peace plan is entrenching Israel’s occupation.",
-   "from_id": "620cf2f4fd",
-   "from": "https://www.aljazeera.com/news/2026/12/23/board-of-peace-accused-of-adopting-israeli-position-by-hamas?traffic_source=rss",
-   "fromSource": "Al Jazeera"
+   "term": "airspace",
+   "explainer": "The area of sky above a territory. The Finnish reports describe an unidentified object crossing a border and entering Finnish airspace.",
+   "from_id": "3acf782734",
+   "from": "https://www.twz.com/air/finnish-f-a-18-hornet-shot-down-unidentified-craft-in-first-air-to-air-engagement-since-world-war-ii",
+   "fromSource": "The War Zone"
   }
  ],
  "analysis": {
-  "headline": "Breaches, conflict and contested political signals",
+  "headline": "Cyber exposure, operational dependence, and uncertain borders",
   "paragraphs": [
-   "The top stories span cyber incidents and geopolitical developments. Voya and itch.io disclosed stolen data, while ServiceNow warned that attackers are exploiting a zero-day. The reports differ in detail, but each makes the status of systems, information or policy relevant to readers.",
-   "For defenders, the breach disclosures and ServiceNow warning suggest distinct checks: assess exposure of portal data and older-server information, and prioritize the reported vulnerability. For analysts, the Ukraine and Iran headlines offer different signals: reported strikes and casualties in Ukraine, alongside a statement that there is no immediate plan for further military action in Iran.",
-   "The solar-storm review adds a space-related item, though its snippet gives little detail. Across the set, avoid treating brief headlines as a complete account. Watch for further reporting that clarifies breach scope, remediation, the operational effects of space conditions, and how events or stated positions develop."
+   "The cyber reports describe exposure across government, public services, and commercial platforms: stolen data in Omaha, a breach at Voya, and Australian agencies restricting services. CISA’s catalog update adds a remediation signal. Together, these stories suggest defenders need to balance service availability with access and data protection.",
+   "The warfare stories highlight operational reliance on technology, from a semi-submersible designed for logistics in contested waters to Starlink’s reported effects on drone interception. The counter-drone handbooks and defense-industry review add a focus on learning and organization. Their relevance depends on how capabilities are integrated and used.",
+   "The Finnish reports leave the object’s origin unclear, while the Iran stories frame regional and geopolitical questions without resolving them. For analysts, the common thread is uncertainty about attribution, effects, and intent. Watch for verified details, changes in service access, and how operational constraints shape decisions."
   ],
   "takeaways": [
-   "Check exposed systems and information, and prioritize the reported ServiceNow vulnerability.",
-   "Separate reported events from stated positions when assessing geopolitical headlines.",
-   "The solar-storm item is too brief to establish specific operational effects."
+   "Prioritize known vulnerabilities and review exposed services and third-party components.",
+   "Connectivity and logistics are operational factors, not just supporting infrastructure.",
+   "Separate confirmed details from unresolved attribution and strategic interpretation."
   ]
  },
  "health": [
@@ -783,7 +780,7 @@
    "name": "CISA Advisories",
    "section": "cyber",
    "ok": true,
-   "n": 1
+   "n": 2
   },
   {
    "name": "Krebs on Security",
@@ -795,13 +792,13 @@
    "name": "BleepingComputer",
    "section": "cyber",
    "ok": true,
-   "n": 13
+   "n": 15
   },
   {
    "name": "The Hacker News",
    "section": "cyber",
    "ok": true,
-   "n": 16
+   "n": 18
   },
   {
    "name": "The Record",
@@ -825,7 +822,7 @@
    "name": "Dark Reading",
    "section": "cyber",
    "ok": true,
-   "n": 3
+   "n": 4
   },
   {
    "name": "Unit 42",
@@ -843,7 +840,7 @@
    "name": "Microsoft Security",
    "section": "cyber",
    "ok": true,
-   "n": 2
+   "n": 1
   },
   {
    "name": "Schneier on Security",
@@ -861,31 +858,31 @@
    "name": "The War Zone",
    "section": "warfare",
    "ok": true,
-   "n": 3
+   "n": 5
   },
   {
    "name": "Breaking Defense",
    "section": "warfare",
    "ok": true,
-   "n": 6
+   "n": 8
   },
   {
    "name": "Defense One",
    "section": "warfare",
    "ok": true,
-   "n": 2
+   "n": 3
   },
   {
    "name": "Defense News",
    "section": "warfare",
    "ok": true,
-   "n": 4
+   "n": 8
   },
   {
    "name": "Naval News",
    "section": "warfare",
    "ok": true,
-   "n": 4
+   "n": 5
   },
   {
    "name": "Bellingcat",
@@ -921,7 +918,7 @@
    "name": "Atlantic Council",
    "section": "geo",
    "ok": true,
-   "n": 4
+   "n": 10
   },
   {
    "name": "Foreign Policy",
