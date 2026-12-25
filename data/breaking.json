@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:36:34.335Z",
+ "updated": "2026-12-25T00:40:19.027Z",
  "health": [
   {
    "name": "BleepingComputer",
@@ -7,19 +7,24 @@
    "n": 1
   },
   {
-   "name": "CISA Advisories",
-   "ok": true,
-   "n": 0
-  },
-  {
    "name": "X cyber",
    "ok": false,
    "error": "HTTP 410"
   },
   {
+   "name": "CISA Advisories",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "n": 0
+  },
+  {
    "name": "MarketWatch",
    "ok": true,
-   "n": 10
+   "n": 8
   },
   {
    "name": "The DFIR Report",
@@ -27,34 +32,29 @@
    "n": 0
   },
   {
-   "name": "BBC World",
-   "ok": true,
-   "n": 2
-  },
-  {
-   "name": "Al Jazeera",
-   "ok": true,
-   "n": 5
-  },
-  {
-   "name": "The Record",
-   "ok": true,
-   "n": 1
-  },
-  {
-   "name": "The Hacker News",
-   "ok": true,
-   "n": 1
-  },
-  {
    "name": "Krebs on Security",
    "ok": true,
    "n": 0
   },
   {
+   "name": "The Record",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "n": 6
+  },
+  {
    "name": "Hackread",
    "ok": true,
-   "n": 1
+   "n": 0
+  },
+  {
+   "name": "BBC World",
+   "ok": true,
+   "n": 2
   },
   {
    "name": "SecurityWeek",
@@ -69,20 +69,20 @@
   {
    "name": "Security Affairs",
    "ok": true,
-   "n": 3
+   "n": 0
   },
   {
    "name": "DarkForums",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "n": 7
   },
   {
-   "name": "Dark Reading",
+   "name": "SOCRadar blog",
    "ok": true,
    "n": 0
   },
   {
-   "name": "SOCRadar blog",
+   "name": "Dark Reading",
    "ok": true,
    "n": 0
   },
@@ -119,6 +119,50 @@
  ],
  "items": [
   {
+   "id": "nf089590f27",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+   "published": "2026-12-25T00:00:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n14ae110416",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "In call with Macron, Iranian president rejects cyberattack accusations",
+   "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
+   "published": "2026-12-24T23:37:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n00e860ad0f",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Libya’s eastern commander hands military command to son in succession move",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
+   "published": "2026-12-24T23:28:18.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n68485125a5",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+   "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-24T20:56:02.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
    "id": "nffab61f442",
    "kind": "news",
    "group": "cyber",
@@ -127,6 +171,28 @@
    "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
    "published": "2026-12-24T20:35:45.000Z",
    "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n437d1477ae",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+   "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+   "published": "2026-12-24T20:30:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n0d28485636",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
+   "published": "2026-12-24T20:19:29.000Z",
+   "severity": "normal",
    "verified": true
   },
   {
@@ -159,6 +225,17 @@
    "title": "Three killed, several injured in Damascus taxi explosion",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
    "published": "2026-12-24T19:28:18.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "ndc32d790f8",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Demand for cash jumps in Canada after cyber-attack warning",
+   "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-24T19:16:27.000Z",
    "severity": "high",
    "verified": true
   },
@@ -2865,248 +2942,6 @@
    "title": "Poland detains four suspected of Russia-linked arson plots",
    "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
    "published": "2026-12-22T01:12:23.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n494cc7c28d",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Sirens sound as Kuwait comes under Iranian attack",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
-   "published": "2026-12-22T00:20:07.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "nbd9e0ccb5d",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
-   "published": "2026-12-22T00:00:00.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n7554723fac",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "North Korea adopts new measures to strengthen nuclear arsenal",
-   "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
-   "published": "2026-12-21T23:43:42.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n39ae5c873c",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Who is Saddam Haftar, eastern Libya’s new military commander?",
-   "url": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss",
-   "published": "2026-12-21T23:42:12.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n73d81eb831",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Iraq condemns drone strike amid suspicion of assassination",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
-   "published": "2026-12-21T23:38:01.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n7fc669a7ff",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Iraq orders probe after ‘flagrant violation’ drone strike kills four",
-   "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss",
-   "published": "2026-12-21T23:35:31.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n5f654ea3e8",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
-   "url": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
-   "published": "2026-12-21T23:25:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nc529b7d71e",
-   "kind": "news",
-   "group": "cyber",
-   "source": "Krebs on Security",
-   "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-   "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-   "published": "2026-12-21T23:05:56.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n3b27e6fce4",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Yazio data breach exposes personal data of 26.5 million users",
-   "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-   "published": "2026-12-21T23:00:16.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "ne2975b480a",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-   "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-21T22:44:35.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n0512dad227",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Hackread",
-   "title": "Guitar Center Data Breach Exposes Financial Information of 4.4 Million People",
-   "url": "https://hackread.com/guitar-center-data-breach-exposes-info-4m-people/",
-   "published": "2026-12-21T22:30:37.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "nd34bd12336",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-   "url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
-   "published": "2026-12-21T22:07:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nba618a3d21",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Hackread",
-   "title": "How AI Is Changing Phishing Training",
-   "url": "https://hackread.com/how-ai-is-changing-phishing-training/",
-   "published": "2026-12-21T22:00:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n98e16030e8",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
-   "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
-   "published": "2026-12-21T21:55:59.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n0453a29bef",
-   "kind": "news",
-   "group": "cyber",
-   "source": "Dark Reading",
-   "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
-   "published": "2026-12-21T21:48:37.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "ne1ed401dfd",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
-   "url": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
-   "published": "2026-12-21T21:32:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n050256b2c8",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
-   "url": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
-   "published": "2026-12-21T21:30:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nde80848a75",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Security Affairs",
-   "title": "Apache patches max-severity Traffic Server bugs that could expose protected resources",
-   "url": "https://securityaffairs.com/206122/security/apache-patches-max-severity-traffic-server-bugs-that-could-expose-protected-resources.html",
-   "published": "2026-12-21T21:23:47.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n23cb070986",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
-   "url": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
-   "published": "2026-12-21T21:21:22.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n4dd8e20cb6",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
-   "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
-   "published": "2026-12-21T21:20:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nd2902cb2ff",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Four people killed in drone attack on Iraq highway",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
-   "published": "2026-12-21T21:05:29.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n4280acacd8",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
-   "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
-   "published": "2026-12-21T21:02:55.000Z",
    "severity": "normal",
    "verified": true
   }
