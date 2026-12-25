@@ -1,9 +1,72 @@
 {
  "date": "2026-12-25",
  "edition": 284,
- "compiled": "2026-12-25T06:47:07.197Z",
+ "compiled": "2026-12-25T14:27:14.801Z",
  "model": "gpt-6-luna",
  "items": [
+  {
+   "id": "d40cf565d7",
+   "section": "cyber",
+   "source": "SecurityWeek",
+   "weight": 0.5,
+   "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+   "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+   "snippet": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek .",
+   "published": "2026-12-25T12:33:46.000Z",
+   "also": [],
+   "score": 1.46,
+   "image": "/img/news/d40cf565d7.webp",
+   "t": "2026-12-25",
+   "summary": "SecurityWeek lists reports of a USPS cyber incident, Chinese espionage targeting The Intercept, a botnet targeting Android devices, and other stories.",
+   "why": "Defenders should check Windows SMB exposure and review Android protections against botnet activity.",
+   "tags": [
+    "SMB flaw",
+    "botnet"
+   ],
+   "ai": true
+  },
+  {
+   "id": "ae09608f5f",
+   "section": "cyber",
+   "source": "The Hacker News",
+   "weight": 0.5,
+   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+   "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+   "snippet": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from",
+   "published": "2026-12-25T10:01:01.000Z",
+   "also": [],
+   "score": 1.41,
+   "image": "/img/news/ae09608f5f.webp",
+   "t": "2026-12-25",
+   "summary": "Researchers identified a rewritten BLINDINGCAN backdoor used by the North Korea-linked Lazarus Group; the title says its tools can decrypt Chrome and Edge passwords.",
+   "why": "Review endpoint detections for backdoor activity and protect saved browser credentials.",
+   "tags": [
+    "BLINDINGCAN",
+    "passwords"
+   ],
+   "ai": true
+  },
+  {
+   "id": "97f72a1908",
+   "section": "cyber",
+   "source": "The Hacker News",
+   "weight": 0.5,
+   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+   "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+   "snippet": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificat",
+   "published": "2026-12-25T09:15:38.000Z",
+   "also": [],
+   "score": 1.39,
+   "image": "/img/news/97f72a1908.webp",
+   "t": "2026-12-25",
+   "summary": "A researcher found three wolfSSL client-certificate bypasses, all patched without CVEs to track. One described nginx accepting a later request after rejecting a certificate.",
+   "why": "Confirm wolfSSL updates are applied and test how certificate failures affect subsequent requests.",
+   "tags": [
+    "wolfSSL",
+    "certificates"
+   ],
+   "ai": true
+  },
   {
    "id": "d46863fba7",
    "section": "cyber",
@@ -19,7 +82,7 @@
      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
     }
    ],
-   "score": 1.53,
+   "score": 1.37,
    "image": "/img/news/d46863fba7.webp",
    "t": "2026-12-24",
    "summary": "Microsoft warns an unpatched SMB flaw could let attackers read, modify, or delete shared files without valid credentials, and shares mitigations.",
@@ -27,6 +90,27 @@
    "tags": [
     "SMB",
     "unpatched flaw"
+   ],
+   "ai": true
+  },
+  {
+   "id": "7c88228240",
+   "section": "cyber",
+   "source": "The Hacker News",
+   "weight": 0.5,
+   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+   "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+   "snippet": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompan",
+   "published": "2026-12-25T06:53:34.000Z",
+   "also": [],
+   "score": 1.34,
+   "image": "/img/news/7c88228240.webp",
+   "t": "2026-12-25",
+   "summary": "Calif says an iOS certificate flaw let a nearby attacker send an AirDrop PDF that opened without a tap; Apple fixed it.",
+   "why": "Install Apple's fix and review AirDrop settings on managed iPhones.",
+   "tags": [
+    "iOS",
+    "AirDrop"
    ],
    "ai": true
   },
@@ -40,7 +124,7 @@
    "snippet": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marke",
    "published": "2026-12-25T06:09:38.000Z",
    "also": [],
-   "score": 1.49,
+   "score": 1.33,
    "image": "/img/news/352d4106f9.webp",
    "t": "2026-12-25",
    "summary": "The Hacker News reports that an Eclipse Adoptium bot account briefly pointed the Temurin 17 Linux download link to an outside web host.",
@@ -62,7 +146,7 @@
    "snippet": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein r",
    "published": "2026-12-25T05:46:28.000Z",
    "also": [],
-   "score": 1.48,
+   "score": 1.32,
    "image": "/img/news/ed64ef5091.webp",
    "t": "2026-12-25",
    "summary": "Researchers disclosed a backdoor in Debian's anacron that can run a preselected payload with root privileges; the snippet says Ubuntu and Debian packages are affected.",
@@ -84,7 +168,7 @@
    "snippet": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
    "published": "2026-12-24T20:35:45.000Z",
    "also": [],
-   "score": 1.39,
+   "score": 1.23,
    "image": "/img/news/ffab61f442.webp",
    "t": "2026-12-25",
    "summary": "NHG Health disclosed a breach affecting approximately 1.1 million people. Singapore's health minister indicated threat actors may have used AI tools.",
@@ -105,7 +189,7 @@
    "snippet": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.",
    "published": "2026-12-24T15:00:00.000Z",
    "also": [],
-   "score": 1.27,
+   "score": 1.11,
    "image": "/img/news/ebb75d44fa.webp",
    "t": "2026-12-24",
    "summary": "The Record says the Pentagon is turning to private firms for offensive cyber capabilities, a shift from previous administrations’ more restrained approach amid concerns about geopolitical blowback or escalation.",
@@ -126,7 +210,7 @@
    "snippet": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
    "published": "2026-12-24T14:00:43.000Z",
    "also": [],
-   "score": 1.25,
+   "score": 1.09,
    "image": "/img/news/0bdc250cea.webp",
    "t": "2026-12-24",
    "summary": "KFC Japan says hackers breached a third-party cloud analytics service, exposing personal information belonging to app users.",
@@ -138,87 +222,23 @@
    "ai": true
   },
   {
-   "id": "a6c398fd22",
-   "section": "cyber",
-   "source": "BleepingComputer",
+   "id": "3e9b096ebd",
+   "section": "warfare",
+   "source": "War on the Rocks",
    "weight": 0.6,
-   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-   "snippet": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
-   "published": "2026-12-24T13:02:50.000Z",
+   "title": "The Last Gasp of Peace: The Christmas Truce of 1914 and the Modern Profession of Arms",
+   "url": "https://warontherocks.com/the-last-gasp-of-peace-the-christmas-truce-of-1914-and-the-modern-profession-of-arms-6/",
+   "snippet": "Editor’s Note: This article was originally published in 2019.The story of the Christmas Truce of 1914 is often considered “played out,” especially in historical circles, but it is a compelling tale; its best and most impactful role is on the young minds of the military who have not yet heard it. It is hard for most to ",
+   "published": "2026-12-25T08:30:44.000Z",
    "also": [],
-   "score": 1.23,
-   "image": "/img/news/a6c398fd22.webp",
-   "t": "2026-12-24",
-   "summary": "PaperCut warns that hackers are using AI tools to exploit complex vulnerability chains in internet-facing NG and MF servers.",
-   "why": "Check whether NG or MF servers are internet-facing and prioritize their vulnerability exposure.",
+   "score": 1.48,
+   "image": "/img/news/3e9b096ebd.webp",
+   "t": "2026-12-25",
+   "summary": "War on the Rocks revisits the Christmas Truce of 1914 and its relevance to the modern profession of arms.",
+   "why": "The story frames historical episodes as material for thinking about military professionalism.",
    "tags": [
-    "PaperCut",
-    "AI tools"
-   ],
-   "ai": true
-  },
-  {
-   "id": "c56c5ab286",
-   "section": "cyber",
-   "source": "The Hacker News",
-   "weight": 0.5,
-   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-   "snippet": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings f",
-   "published": "2026-12-24T16:02:30.000Z",
-   "also": [],
-   "score": 1.19,
-   "image": "/img/news/c56c5ab286.webp",
-   "t": "2026-12-24",
-   "summary": "PaperCut warns that attackers are actively exploiting multiple unpatched flaws in internet-facing NG/MF servers, using attacks it describes as AI-generated and multi-step.",
-   "why": "Check for internet-facing NG/MF servers and apply available mitigations or updates.",
-   "tags": [
-    "PaperCut",
-    "zero-day",
-    "AI"
-   ],
-   "ai": true
-  },
-  {
-   "id": "880d98c082",
-   "section": "cyber",
-   "source": "BleepingComputer",
-   "weight": 0.6,
-   "title": "MongoDB warns of critical flaw enabling admin password resets",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-   "snippet": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
-   "published": "2026-12-24T09:49:51.000Z",
-   "also": [],
-   "score": 1.16,
-   "image": "/img/news/880d98c082.webp",
-   "t": "2026-12-24",
-   "summary": "MongoDB warns that a critical Ops Manager flaw could let attackers reset the Global Owner password and gain full admin privileges.",
-   "why": "Review Ops Manager exposure and protect Global Owner account access.",
-   "tags": [
-    "Ops Manager",
-    "admin privileges"
-   ],
-   "ai": true
-  },
-  {
-   "id": "f9723d4f52",
-   "section": "cyber",
-   "source": "The Record",
-   "weight": 0.6,
-   "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
-   "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
-   "snippet": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested with the U.S. government.",
-   "published": "2026-12-24T09:30:00.000Z",
-   "also": [],
-   "score": 1.16,
-   "image": "/img/news/f9723d4f52.webp",
-   "t": "2026-12-24",
-   "summary": "SpaceX says it imposed restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October.",
-   "why": "The report highlights how satellite service restrictions can affect drone connectivity.",
-   "tags": [
-    "satellite internet",
-    "drones"
+    "Christmas Truce",
+    "profession of arms"
    ],
    "ai": true
   },
@@ -232,7 +252,7 @@
    "snippet": "Rudolph just came out of depot with major upgrades and he's ready to rock! The post Bunker Talk: Keep An Eye On The Chimney Edition appeared first on TWZ .",
    "published": "2026-12-24T18:02:23.000Z",
    "also": [],
-   "score": 1.33,
+   "score": 1.17,
    "image": "/img/news/0823543ebf.webp",
    "t": "2026-12-24",
    "summary": "The War Zone says Rudolph has returned from depot with major upgrades; the snippet provides no further details.",
@@ -253,7 +273,7 @@
    "snippet": "USS Pinckney has been first in line to get a host of upgrades to make older Arleigh Burke destroyers far more potent. The post USS Pinckney Getting SPY-6 Radar To Go With Its Super Electronic Warfare System appeared first on TWZ .",
    "published": "2026-12-24T17:10:56.000Z",
    "also": [],
-   "score": 1.32,
+   "score": 1.16,
    "image": "/img/news/bfe514e91d.webp",
    "t": "2026-12-24",
    "summary": "The War Zone reports USS Pickney is getting SPY-6 radar alongside an electronic warfare system as part of upgrades intended to improve older Arleigh Burke destroyers.",
@@ -275,7 +295,7 @@
    "snippet": "The new strategy, the first since 2023, seeks to end a “defensive-centric” posture in cyberspace, Assistant Secretary of Defense for Cyber Policy Katie Sutton told reporters.",
    "published": "2026-12-24T15:00:00.000Z",
    "also": [],
-   "score": 1.27,
+   "score": 1.11,
    "image": "/img/news/65fc3d859d.webp",
    "t": "2026-12-24",
    "summary": "A new DoD cyber strategy seeks to move beyond a defensive-centric posture and integrate digital capabilities into campaign plans, an official told reporters.",
@@ -296,7 +316,7 @@
    "snippet": "An unclassified summary of the long-awaited cybersecurity framework mentions AI, but not Russia.",
    "published": "2026-12-24T15:00:00.000Z",
    "also": [],
-   "score": 1.17,
+   "score": 1.01,
    "image": "/img/news/3b64ee79c8.webp",
    "t": "2026-12-24",
    "summary": "An unclassified summary of a new Pentagon cybersecurity framework says firms will be hired to help execute cyber operations; it mentions AI but not Russia.",
@@ -317,7 +337,7 @@
    "snippet": "As currently configured, the U.S. military would waste a $12 million dollar interceptor once the North American Aerospace Defense Command’s Santa Tracker configured Saint Nick was inbound with twelve reindeer showering one-way attack drones across the night sky.The reality of modern war is that precision mass is here a",
    "published": "2026-12-24T09:00:45.000Z",
    "also": [],
-   "score": 1.15,
+   "score": 0.99,
    "image": "/img/news/15be24c77e.webp",
    "t": "2026-12-24",
    "summary": "The article argues for fungible counter-drone systems and describes a scenario in which a costly interceptor could be wasted against one-way attack drones.",
@@ -338,7 +358,7 @@
    "snippet": "Editor’s Note: In honor of Christmas, we proudly publish the text of Brig. Gen. Anthony McAuliffe’s 1944 Christmas letter to the U.S. 101st Airborne Division at Bastogne. An image of the letter can be found here. Read the story behind this famous letter.MERRY CHRISTMASHEADQUARTERS 101ST AIRBORNE DIVISION Office of the ",
    "published": "2026-12-24T08:30:50.000Z",
    "also": [],
-   "score": 1.14,
+   "score": 0.98,
    "image": "/img/news/c2e5b9e7a3.webp",
    "t": "2026-12-24",
    "summary": "War on the Rocks publishes the text of Brig. Gen. Anthony McAuliffe’s 1944 Christmas letter to the U.S. 101st Airborne Division at Bastogne.",
@@ -359,7 +379,7 @@
    "snippet": "Defence sites will be better protected from hostile drones as restricted airspace is introduced over 155 new sites across the UK today.",
    "published": "2026-12-24T12:04:49.000Z",
    "also": [],
-   "score": 1.11,
+   "score": 0.95,
    "image": "/img/news/c30444602b.webp",
    "t": "2026-12-24",
    "summary": "The UK says restricted airspace is being introduced over 155 new defence sites to protect them from hostile drones.",
@@ -371,49 +391,23 @@
    "ai": true
   },
   {
-   "id": "ca282d3f53",
-   "section": "warfare",
-   "source": "Naval News",
-   "weight": 0.5,
-   "title": "Raytheon Eyes SPY-6 Integration on Japan’s Aegis and Non-Aegis Warships",
-   "url": "https://www.navalnews.com/features/2026/12/raytheon-spy-6-japan-aegis-non-aegis-warships/",
-   "snippet": "Raytheon tells Naval News SPY-6 could fit Japan’s Aegis and non-Aegis ships, including Mogami-class frigates, alongside a JPY 949M supplier investment. The post Raytheon Eyes SPY-6 Integration on Japan’s Aegis and Non-Aegis Warships appeared first on Naval News .",
-   "published": "2026-12-24T10:30:01.000Z",
-   "also": [],
-   "score": 1.08,
-   "image": "/img/news/ca282d3f53.webp",
-   "t": "2026-12-24",
-   "summary": "Raytheon tells Naval News that SPY-6 could fit Japan’s Aegis and non-Aegis ships, including Mogami-class frigates.",
-   "why": "The report concerns potential radar integration across different Japanese warship types.",
-   "tags": [
-    "SPY-6",
-    "warships"
-   ],
-   "ai": true
-  },
-  {
-   "id": "51194a08b8",
+   "id": "e996f2ea26",
    "section": "geo",
    "source": "BBC World",
    "weight": 0.6,
-   "title": "US and China agree to extend trade truce by six months",
-   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&amp;at_campaign=rss",
-   "snippet": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-   "published": "2026-12-24T14:25:11.000Z",
-   "also": [
-    {
-     "source": "DW",
-     "url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf"
-    }
-   ],
-   "score": 1.61,
-   "image": "/img/news/51194a08b8.webp",
-   "t": "2026-12-24",
-   "summary": "The US and China agreed to extend their trade truce by six months as Trump considers tighter US chip restrictions, which Beijing criticized.",
-   "why": "The truce and chip restrictions place trade relations and technology policy in focus.",
+   "title": "China warns of global economic chaos over US chip law",
+   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&amp;at_campaign=rss",
+   "snippet": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+   "published": "2026-12-25T14:01:20.000Z",
+   "also": [],
+   "score": 1.59,
+   "image": "/img/news/e996f2ea26.webp",
+   "t": "2026-12-25",
+   "summary": "The BBC reports China warned of global economic chaos over a US chip law; Trump said it would likely cause a large-scale trade war and worse.",
+   "why": "The dispute highlights the strategic stakes of legislation affecting chip trade.",
    "tags": [
-    "trade truce",
-    "chip restrictions"
+    "chip law",
+    "trade war"
    ],
    "ai": true
   },
@@ -422,12 +416,12 @@
    "section": "geo",
    "source": "BBC World",
    "weight": 0.6,
-   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+   "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
    "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&amp;at_campaign=rss",
-   "snippet": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-   "published": "2026-12-25T05:56:40.000Z",
+   "snippet": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+   "published": "2026-12-25T13:03:48.000Z",
    "also": [],
-   "score": 1.58,
+   "score": 1.57,
    "image": "/img/news/c0e457e9ca.webp",
    "t": "2026-12-25",
    "summary": "The BBC reports that a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding as the pontiff prays for peace.",
@@ -440,133 +434,128 @@
    "ai": true
   },
   {
-   "id": "0c9da7e26d",
+   "id": "7795459365",
+   "section": "geo",
+   "source": "Foreign Policy",
+   "weight": 0.6,
+   "title": "The Political Aftermath of This Year’s Energy Shock",
+   "url": "https://foreignpolicy.com/2026/12/25/us-iran-war-energy-oil-hormuz-top-reads/",
+   "snippet": "There is no going back to the way things were before the U.S.-Israeli war on Iran.",
+   "published": "2026-12-25T12:00:04.000Z",
+   "also": [],
+   "score": 1.55,
+   "image": "/img/news/7795459365.webp",
+   "t": "2026-12-25",
+   "summary": "Foreign Policy says there is no going back to conditions before the U.S.-Israeli war on Iran.",
+   "why": "The article signals lasting political consequences from an energy shock and conflict.",
+   "tags": [
+    "energy shock",
+    "Iran"
+   ],
+   "ai": true
+  },
+  {
+   "id": "03ea1be5c9",
+   "section": "geo",
+   "source": "Foreign Policy",
+   "weight": 0.6,
+   "title": "What Has Trump’s Trade War Ever Done For Us?",
+   "url": "https://foreignpolicy.com/2026/12/25/trump-trade-war-tariffs-second-term-deficit-china/",
+   "snippet": "Two years of ever-expanding tariffs haven't achieved the administration's goals.",
+   "published": "2026-12-25T11:00:04.000Z",
+   "also": [],
+   "score": 1.53,
+   "image": "/img/news/03ea1be5c9.webp",
+   "t": "2026-12-25",
+   "summary": "Foreign Policy says two years of expanding tariffs have not achieved the administration's goals.",
+   "why": "The piece raises questions about the effects of sustained tariff policy.",
+   "tags": [
+    "tariffs",
+    "trade war"
+   ],
+   "ai": true
+  },
+  {
+   "id": "eb95bf0243",
    "section": "geo",
    "source": "Al Jazeera",
    "weight": 0.5,
-   "title": "A Ukrainian soldier prays for peace on Christmas",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
-   "snippet": "A 37-year-old Ukrainian soldier with the callsign \"Loki\" says his greatest Christmas wish is for the war to end.",
-   "published": "2026-12-25T05:47:58.000Z",
+   "title": "Russia says ceasefire holding as both sides report thousands of violations",
+   "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+   "snippet": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
+   "published": "2026-12-25T13:23:27.000Z",
    "also": [],
    "score": 1.48,
-   "image": "/img/news/0c9da7e26d.webp",
+   "image": "/img/news/eb95bf0243.webp",
    "t": "2026-12-25",
-   "summary": "A Ukrainian soldier identified by the callsign Loki says his greatest Christmas wish is for the war to end.",
-   "why": "The account shows the human perspective behind the continuing war.",
+   "summary": "Russia says the ceasefire is holding as both sides report violations; Ukraine reports 4,000 kamikaze drones in 24 hours, while Russia accuses Kyiv of over 3,000 violations.",
+   "why": "The competing accounts make ceasefire monitoring and drone activity important operational context.",
    "tags": [
-    "Ukraine",
-    "soldier",
-    "peace"
+    "ceasefire",
+    "drones"
    ],
    "ai": true
   },
   {
-   "id": "9f564cc6e6",
+   "id": "bbc496092d",
    "section": "geo",
    "source": "Al Jazeera",
    "weight": 0.5,
-   "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
-   "url": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
-   "snippet": "Scattered congregations make it hard for Christians returning to Sudan's capital to worship together again.",
-   "published": "2026-12-25T05:28:55.000Z",
+   "title": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
+   "url": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
+   "snippet": "Palestinian women who survived deadly Israeli attacks struggle to provide for children while also coping with trauma.",
+   "published": "2026-12-25T12:05:58.000Z",
    "also": [],
-   "score": 1.47,
-   "image": "/img/news/9f564cc6e6.webp",
+   "score": 1.45,
+   "image": "/img/news/bbc496092d.webp",
    "t": "2026-12-25",
-   "summary": "Al Jazeera reports that scattered congregations make it difficult for Christians returning to Khartoum to worship together.",
-   "why": "The dispersion of congregations reflects the challenges of community life in a capital affected by war.",
+   "summary": "Al Jazeera reports that Palestinian women who survived deadly Israeli attacks are struggling to care for children while coping with trauma.",
+   "why": "The account highlights civilian and family impacts amid attacks.",
    "tags": [
-    "Khartoum",
-    "Christians",
-    "congregations"
+    "Palestinian women",
+    "trauma"
    ],
    "ai": true
   },
   {
-   "id": "e4307a068a",
+   "id": "b911b1bf15",
    "section": "geo",
    "source": "Al Jazeera",
    "weight": 0.5,
-   "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
-   "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
-   "snippet": "Beijing's embassy warns of 'resolute countermeasures' as Trump says he will sign a bill curbing AI chip sales to China.",
-   "published": "2026-12-25T04:52:42.000Z",
-   "also": [],
-   "score": 1.46,
-   "image": "/img/news/e4307a068a.webp",
-   "t": "2026-12-25",
-   "summary": "Beijing's embassy warns of countermeasures as Trump says he will sign a bill curbing AI chip sales to China.",
-   "why": "The dispute highlights the strategic stakes of trade measures affecting AI chips.",
-   "tags": [
-    "China",
-    "AI chips",
-    "trade"
-   ],
-   "ai": true
-  },
-  {
-   "id": "80a9aed99f",
-   "section": "geo",
-   "source": "BBC World",
-   "weight": 0.6,
-   "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
-   "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&amp;at_campaign=rss",
-   "snippet": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
-   "published": "2026-12-24T22:55:49.000Z",
+   "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+   "url": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
+   "snippet": "Gaza's small Christian community prays for normal life as dozens gather at Holy Family Church amid Israeli attacks.",
+   "published": "2026-12-25T11:32:57.000Z",
    "also": [],
    "score": 1.44,
-   "image": "/img/news/80a9aed99f.webp",
-   "t": "2026-12-24",
-   "summary": "The BBC describes the US military's annual Santa tracker and says the tradition began after a child called a military hotline by mistake.",
-   "why": "The item illustrates a military hotline's unexpected role in a public tradition.",
-   "tags": [
-    "Santa tracker",
-    "military hotline"
-   ],
-   "ai": true
-  },
-  {
-   "id": "0cb452a4c3",
-   "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
-   "snippet": "US President Donald Trump says he has spoken with Ukrainian President and Russian President Vladimir Putin.",
-   "published": "2026-12-25T03:58:01.000Z",
-   "also": [],
-   "score": 1.44,
-   "image": "/img/news/0cb452a4c3.webp",
+   "image": "/img/news/b911b1bf15.webp",
    "t": "2026-12-25",
-   "summary": "Trump says he has spoken with the Ukrainian president and Russian President Vladimir Putin as he welcomes the Christmas ceasefire.",
-   "why": "The reported contacts provide context for diplomacy around the ceasefire.",
+   "summary": "Al Jazeera reports that Gaza's Christian community prayed for normal life as dozens gathered at Holy Family Church amid Israeli attacks.",
+   "why": "The report offers a view of community life amid attacks and uncertainty.",
    "tags": [
-    "Trump",
-    "Russia",
-    "Ukraine"
-   ],
-   "ai": true
-  },
-  {
-   "id": "11575e2c91",
-   "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
-   "url": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
-   "snippet": "Eisenkot speaks separately to Democrat leadership, reiterates commitment to Trump's 20-point plan for Gaza.",
-   "published": "2026-12-25T03:07:41.000Z",
-   "also": [],
-   "score": 1.42,
-   "image": "/img/news/11575e2c91.webp",
-   "t": "2026-12-25",
-   "summary": "Eisenkot speaks separately with Democratic leadership and reiterates commitment to Trump's 20-point plan for Gaza.",
-   "why": "The talks indicate efforts to build political support around the Gaza plan.",
-   "tags": [
-    "Eisenkot",
     "Gaza",
-    "Democrats"
+    "Holy Family Church"
+   ],
+   "ai": true
+  },
+  {
+   "id": "93ceaf3c49",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
+   "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
+   "snippet": "Police say 51 Russians, including three this month, associated with $13bn Rooppur nuclear project have died since 2017.",
+   "published": "2026-12-25T11:17:31.000Z",
+   "also": [],
+   "score": 1.43,
+   "image": "/img/news/93ceaf3c49.webp",
+   "t": "2026-12-25",
+   "summary": "Police say 51 Russians associated with the Rooppur nuclear project have died since 2017, including three this month.",
+   "why": "The report draws attention to safety and personnel conditions at a major nuclear project.",
+   "tags": [
+    "Rooppur",
+    "nuclear project"
    ],
    "ai": true
   }
@@ -718,47 +707,47 @@
   }
  ],
  "run_today": [
-  "Verify the Temurin 17 download destination against a trusted source before distributing it.",
-  "Review how signing keys are controlled and used for software listings.",
-  "Check anacron versions and investigate unexpected processes running with root privileges."
+  "Check Windows SMB exposure and apply available mitigations for unpatched systems.",
+  "Review endpoint alerts for BLINDINGCAN activity and protect Chrome and Edge saved passwords.",
+  "Confirm iOS devices have Apple's AirDrop certificate-flaw fix."
  ],
  "learn": [
   {
    "domain": "cyber",
-   "term": "root privileges",
-   "explainer": "Root privileges are high-level permissions that let a process perform powerful actions on a Linux system. The reported anacron backdoor can run a preselected payload with these privileges.",
-   "from_id": "ed64ef5091",
-   "from": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-   "fromSource": "The Hacker News"
+   "term": "SMB flaw",
+   "explainer": "SMB is a Windows networking protocol used for sharing files and other resources. A flaw in SMB can create a security risk; defenders should check whether systems are exposed and whether mitigations are available.",
+   "from_id": "d40cf565d7",
+   "from": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+   "fromSource": "SecurityWeek"
   },
   {
    "domain": "warfare",
-   "term": "ceasefire",
-   "explainer": "A ceasefire is an agreed pause in fighting. The item describes a 48-hour Christmas ceasefire between Russia and Ukraine that appears to be largely holding.",
-   "from_id": "c0e457e9ca",
-   "from": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&amp;at_campaign=rss",
-   "fromSource": "BBC World"
+   "term": "Christmas Truce",
+   "explainer": "The Christmas Truce refers here to a 1914 episode discussed as a historical example with relevance to the modern profession of arms. The item presents it as a way to engage young minds.",
+   "from_id": "3e9b096ebd",
+   "from": "https://warontherocks.com/the-last-gasp-of-peace-the-christmas-truce-of-1914-and-the-modern-profession-of-arms-6/",
+   "fromSource": "War on the Rocks"
   },
   {
    "domain": "geo",
-   "term": "AI chip sales",
-   "explainer": "AI chip sales are the trade in chips used for artificial intelligence. The item describes a US bill to curb sales to China and Beijing's warning of countermeasures.",
-   "from_id": "e4307a068a",
-   "from": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
-   "fromSource": "Al Jazeera"
+   "term": "tariffs",
+   "explainer": "Tariffs are charges or restrictions applied to goods in trade. The article says two years of expanding tariffs have not achieved the administration's goals, making them a tool of economic policy with contested results.",
+   "from_id": "03ea1be5c9",
+   "from": "https://foreignpolicy.com/2026/12/25/trump-trade-war-tariffs-second-term-deficit-china/",
+   "fromSource": "Foreign Policy"
   }
  ],
  "analysis": {
-  "headline": "Trust, Truces and Strategic Pressure",
+  "headline": "Trade, Truces and the Limits of Stability",
   "paragraphs": [
-   "The stories show how trust is tested across different systems. The Temurin listing briefly pointed to an outside host, while researchers disclosed a backdoor in Debian's anacron. Both make verification important: defenders should check software sources, package versions and privileged activity.",
-   "The geopolitical stories also turn on whether agreements and signals can be relied on. The Russia-Ukraine Christmas ceasefire appears to be largely holding, while trade tensions over AI chip sales continue. These developments differ in kind, but each makes careful reading of claims and limits essential for analysts.",
-   "For defenders, the software reports are immediate prompts to validate downloads and inspect affected systems. For analysts, the ceasefire and chip dispute are indicators, not settled outcomes: the snippets describe a truce that appears to hold and warnings over proposed restrictions. Watch for changes in those stated conditions."
+   "The top stories point to pressure on systems that depend on negotiated rules. The chip-law warning and the assessment of expanding tariffs suggest trade policy may create consequences beyond its stated aims. The energy-shock article likewise describes a break with earlier conditions, without specifying what follows.",
+   "The ceasefire accounts show a different kind of uncertainty: both sides accuse one another of violations, while neither reported major strikes on the second of three short ceasefires. Reports of drone numbers add operational context, but do not settle whether the truce is holding. The historical article places the 1914 Christmas Truce alongside questions of the modern profession of arms.",
+   "For analysts, these stories call for separating claims from confirmed outcomes and tracking how political decisions, ceasefire reporting, and operational activity intersect. Defenders may also note that the broader briefing includes cyber incidents and vulnerabilities, but the top stories do not establish a link between those and the geopolitical developments. Watch for changes in reported conditions and stated policy goals."
   ],
   "takeaways": [
-   "Verify software sources and check systems for the reported anacron backdoor.",
-   "Treat a ceasefire described as holding as a limited, changing signal.",
-   "Track the stated chip restrictions and Beijing's response without assuming an outcome."
+   "Trade measures and chip legislation may carry wider economic consequences.",
+   "Ceasefire claims differ; neither side reported major strikes during the cited period.",
+   "Keep reported operational activity distinct from confirmed outcomes."
   ]
  },
  "health": [
@@ -778,25 +767,25 @@
    "name": "BleepingComputer",
    "section": "cyber",
    "ok": true,
-   "n": 7
+   "n": 5
   },
   {
    "name": "The Hacker News",
    "section": "cyber",
    "ok": true,
-   "n": 10
+   "n": 12
   },
   {
    "name": "The Record",
    "section": "cyber",
    "ok": true,
-   "n": 4
+   "n": 2
   },
   {
    "name": "SecurityWeek",
    "section": "cyber",
    "ok": true,
-   "n": 5
+   "n": 6
   },
   {
    "name": "Help Net Security",
@@ -808,13 +797,13 @@
    "name": "Dark Reading",
    "section": "cyber",
    "ok": true,
-   "n": 5
+   "n": 2
   },
   {
    "name": "Unit 42",
    "section": "cyber",
    "ok": true,
-   "n": 1
+   "n": 0
   },
   {
    "name": "Google Threat Intelligence",
@@ -826,7 +815,7 @@
    "name": "Microsoft Security",
    "section": "cyber",
    "ok": true,
-   "n": 1
+   "n": 0
   },
   {
    "name": "Schneier on Security",
@@ -838,19 +827,19 @@
    "name": "War on the Rocks",
    "section": "warfare",
    "ok": true,
-   "n": 2
+   "n": 3
   },
   {
    "name": "The War Zone",
    "section": "warfare",
    "ok": true,
-   "n": 5
+   "n": 2
   },
   {
    "name": "Breaking Defense",
    "section": "warfare",
    "ok": true,
-   "n": 3
+   "n": 1
   },
   {
    "name": "Defense One",
@@ -862,13 +851,13 @@
    "name": "Defense News",
    "section": "warfare",
    "ok": true,
-   "n": 2
+   "n": 0
   },
   {
    "name": "Naval News",
    "section": "warfare",
-   "ok": true,
-   "n": 1
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "name": "Bellingcat",
@@ -904,13 +893,13 @@
    "name": "Atlantic Council",
    "section": "geo",
    "ok": true,
-   "n": 2
+   "n": 0
   },
   {
    "name": "Foreign Policy",
    "section": "geo",
    "ok": true,
-   "n": 4
+   "n": 3
   },
   {
    "name": "SpaceNews",
@@ -940,7 +929,7 @@
    "name": "BBC World",
    "section": "geo",
    "ok": true,
-   "n": 8
+   "n": 9
   },
   {
    "name": "Al Jazeera",
@@ -952,7 +941,7 @@
    "name": "DW",
    "section": "geo",
    "ok": true,
-   "n": 5
+   "n": 7
   }
  ]
 }
