@@ -1,8 +1,23 @@
 {
- "updated": "2026-12-25T20:03:29.539Z",
+ "updated": "2026-12-25T23:51:38.729Z",
  "health": [
   {
-   "name": "BleepingComputer",
+   "name": "CISA Advisories",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "Krebs on Security",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "MarketWatch",
+   "ok": true,
+   "n": 4
+  },
+  {
+   "name": "BBC World",
    "ok": true,
    "n": 1
   },
@@ -12,9 +27,9 @@
    "n": 0
   },
   {
-   "name": "CISA Advisories",
+   "name": "Al Jazeera",
    "ok": true,
-   "n": 0
+   "n": 7
   },
   {
    "name": "X cyber",
@@ -22,9 +37,9 @@
    "error": "HTTP 410"
   },
   {
-   "name": "MarketWatch",
+   "name": "BleepingComputer",
    "ok": true,
-   "n": 2
+   "n": 0
   },
   {
    "name": "The Record",
@@ -32,19 +47,14 @@
    "n": 0
   },
   {
-   "name": "The Hacker News",
-   "ok": true,
-   "n": 3
-  },
-  {
-   "name": "Krebs on Security",
+   "name": "Hackread",
    "ok": true,
    "n": 0
   },
   {
-   "name": "Al Jazeera",
+   "name": "The Hacker News",
    "ok": true,
-   "n": 9
+   "n": 2
   },
   {
    "name": "SecurityWeek",
@@ -52,17 +62,7 @@
    "n": 0
   },
   {
-   "name": "BBC World",
-   "ok": true,
-   "n": 1
-  },
-  {
    "name": "Dark Reading",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "Hackread",
    "ok": true,
    "n": 0
   },
@@ -74,7 +74,7 @@
   {
    "name": "Security Affairs",
    "ok": true,
-   "n": 2
+   "n": 1
   },
   {
    "name": "DarkForums",
@@ -82,12 +82,12 @@
    "n": 7
   },
   {
-   "name": "BreachForums",
+   "name": "SOCRadar blog",
    "ok": true,
    "n": 0
   },
   {
-   "name": "SOCRadar blog",
+   "name": "BreachForums",
    "ok": true,
    "n": 0
   },
@@ -118,6 +118,83 @@
   }
  ],
  "items": [
+  {
+   "id": "nb01aafcf3e",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-25T23:21:36.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n1796e4ad86",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+   "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+   "published": "2026-12-25T22:13:39.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nc160a64b50",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "published": "2026-12-25T22:10:54.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nb5613691af",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "published": "2026-12-25T20:30:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n15ff652b47",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+   "published": "2026-12-25T20:18:38.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nf24a7744e4",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+   "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+   "published": "2026-12-25T20:12:52.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "neec545d8b8",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+   "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+   "published": "2026-12-25T20:12:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
   {
    "id": "n0b071b0979",
    "kind": "news",
@@ -2381,138 +2458,6 @@
    "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
    "published": "2026-12-23T00:00:00.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n51f151ad4a",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-   "published": "2026-12-22T22:32:06.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n2707303025",
-   "kind": "news",
-   "group": "cyber",
-   "source": "Dark Reading",
-   "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
-   "published": "2026-12-22T22:27:55.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n4718b09850",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "published": "2026-12-22T21:45:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n07643f7d67",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Father tries to build a life in Spain after Israel killed his wife and son",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
-   "published": "2026-12-22T21:31:52.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n1966da3f29",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Are Hezbollah protests an existential fight?",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
-   "published": "2026-12-22T21:26:19.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n084bd07464",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-   "published": "2026-12-22T21:25:12.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n168131cf45",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
-   "url": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
-   "published": "2026-12-22T21:09:30.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "naa10b7a82b",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention",
-   "url": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
-   "published": "2026-12-22T21:00:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n4fc0532a17",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
-   "url": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
-   "published": "2026-12-22T20:57:23.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n464d859819",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Security Affairs",
-   "title": "Yazio Data Breach Impacts 26.5 Million Users",
-   "url": "https://securityaffairs.com/206212/data-breach/yazio-data-breach-impacts-26-5-million-users.html",
-   "published": "2026-12-22T20:33:51.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "nadce759a6a",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
-   "url": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
-   "published": "2026-12-22T20:19:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n7e95f34deb",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "What we know about Ukraine's new ballistic missile",
-   "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-22T20:04:03.000Z",
    "severity": "high",
    "verified": true
   }
