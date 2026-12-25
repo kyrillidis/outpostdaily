@@ -1,7 +1,7 @@
 {
  "date": "2026-12-25",
  "edition": 284,
- "compiled": "2026-12-25T00:29:20.222Z",
+ "compiled": "2026-12-25T06:47:07.197Z",
  "model": "gpt-6-luna",
  "items": [
   {
@@ -19,7 +19,7 @@
      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
     }
    ],
-   "score": 1.67,
+   "score": 1.53,
    "image": "/img/news/d46863fba7.webp",
    "t": "2026-12-24",
    "summary": "Microsoft warns an unpatched SMB flaw could let attackers read, modify, or delete shared files without valid credentials, and shares mitigations.",
@@ -27,6 +27,50 @@
    "tags": [
     "SMB",
     "unpatched flaw"
+   ],
+   "ai": true
+  },
+  {
+   "id": "352d4106f9",
+   "section": "cyber",
+   "source": "The Hacker News",
+   "weight": 0.5,
+   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+   "snippet": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marke",
+   "published": "2026-12-25T06:09:38.000Z",
+   "also": [],
+   "score": 1.49,
+   "image": "/img/news/352d4106f9.webp",
+   "t": "2026-12-25",
+   "summary": "The Hacker News reports that an Eclipse Adoptium bot account briefly pointed the Temurin 17 Linux download link to an outside web host.",
+   "why": "Verify download destinations and signing-key integrity before trusting software listings.",
+   "tags": [
+    "Adoptium",
+    "Temurin 17",
+    "download URL"
+   ],
+   "ai": true
+  },
+  {
+   "id": "ed64ef5091",
+   "section": "cyber",
+   "source": "The Hacker News",
+   "weight": 0.5,
+   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "snippet": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein r",
+   "published": "2026-12-25T05:46:28.000Z",
+   "also": [],
+   "score": 1.48,
+   "image": "/img/news/ed64ef5091.webp",
+   "t": "2026-12-25",
+   "summary": "Researchers disclosed a backdoor in Debian's anacron that can run a preselected payload with root privileges; the snippet says Ubuntu and Debian packages are affected.",
+   "why": "Check anacron package versions and investigate unexpected root-level activity.",
+   "tags": [
+    "Linux",
+    "backdoor",
+    "anacron"
    ],
    "ai": true
   },
@@ -40,7 +84,7 @@
    "snippet": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
    "published": "2026-12-24T20:35:45.000Z",
    "also": [],
-   "score": 1.52,
+   "score": 1.39,
    "image": "/img/news/ffab61f442.webp",
    "t": "2026-12-25",
    "summary": "NHG Health disclosed a breach affecting approximately 1.1 million people. Singapore's health minister indicated threat actors may have used AI tools.",
@@ -61,7 +105,7 @@
    "snippet": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.",
    "published": "2026-12-24T15:00:00.000Z",
    "also": [],
-   "score": 1.4,
+   "score": 1.27,
    "image": "/img/news/ebb75d44fa.webp",
    "t": "2026-12-24",
    "summary": "The Record says the Pentagon is turning to private firms for offensive cyber capabilities, a shift from previous administrations’ more restrained approach amid concerns about geopolitical blowback or escalation.",
@@ -82,7 +126,7 @@
    "snippet": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
    "published": "2026-12-24T14:00:43.000Z",
    "also": [],
-   "score": 1.38,
+   "score": 1.25,
    "image": "/img/news/0bdc250cea.webp",
    "t": "2026-12-24",
    "summary": "KFC Japan says hackers breached a third-party cloud analytics service, exposing personal information belonging to app users.",
@@ -103,7 +147,7 @@
    "snippet": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
    "published": "2026-12-24T13:02:50.000Z",
    "also": [],
-   "score": 1.36,
+   "score": 1.23,
    "image": "/img/news/a6c398fd22.webp",
    "t": "2026-12-24",
    "summary": "PaperCut warns that hackers are using AI tools to exploit complex vulnerability chains in internet-facing NG and MF servers.",
@@ -124,7 +168,7 @@
    "snippet": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings f",
    "published": "2026-12-24T16:02:30.000Z",
    "also": [],
-   "score": 1.32,
+   "score": 1.19,
    "image": "/img/news/c56c5ab286.webp",
    "t": "2026-12-24",
    "summary": "PaperCut warns that attackers are actively exploiting multiple unpatched flaws in internet-facing NG/MF servers, using attacks it describes as AI-generated and multi-step.",
@@ -146,7 +190,7 @@
    "snippet": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
    "published": "2026-12-24T09:49:51.000Z",
    "also": [],
-   "score": 1.29,
+   "score": 1.16,
    "image": "/img/news/880d98c082.webp",
    "t": "2026-12-24",
    "summary": "MongoDB warns that a critical Ops Manager flaw could let attackers reset the Global Owner password and gain full admin privileges.",
@@ -167,7 +211,7 @@
    "snippet": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested with the U.S. government.",
    "published": "2026-12-24T09:30:00.000Z",
    "also": [],
-   "score": 1.29,
+   "score": 1.16,
    "image": "/img/news/f9723d4f52.webp",
    "t": "2026-12-24",
    "summary": "SpaceX says it imposed restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October.",
@@ -175,48 +219,6 @@
    "tags": [
     "satellite internet",
     "drones"
-   ],
-   "ai": true
-  },
-  {
-   "id": "36b882b9de",
-   "section": "cyber",
-   "source": "The Hacker News",
-   "weight": 0.5,
-   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-   "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-   "snippet": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication, said",
-   "published": "2026-12-24T14:09:37.000Z",
-   "also": [],
-   "score": 1.28,
-   "image": "/img/news/36b882b9de.webp",
-   "t": "2026-12-24",
-   "summary": "A card stealer found on newspaper checkout pages is described as part of a broader operation spanning more than 300 payment pages in eight countries.",
-   "why": "Check payment pages for unauthorized skimming code and review checkout-page integrity.",
-   "tags": [
-    "card stealer",
-    "payment pages"
-   ],
-   "ai": true
-  },
-  {
-   "id": "85146fb91c",
-   "section": "cyber",
-   "source": "The Hacker News",
-   "weight": 0.5,
-   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-   "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-   "snippet": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone the",
-   "published": "2026-12-24T14:06:20.000Z",
-   "also": [],
-   "score": 1.28,
-   "image": "/img/news/85146fb91c.webp",
-   "t": "2026-12-24",
-   "summary": "The roundup mentions Australian government websites and suspected hijacking of a newsroom’s confidential tip line; further details are limited in the snippet.",
-   "why": "The tip-line report makes protection of confidential reporting channels relevant to defenders.",
-   "tags": [
-    "government websites",
-    "tip line"
    ],
    "ai": true
   },
@@ -230,7 +232,7 @@
    "snippet": "Rudolph just came out of depot with major upgrades and he's ready to rock! The post Bunker Talk: Keep An Eye On The Chimney Edition appeared first on TWZ .",
    "published": "2026-12-24T18:02:23.000Z",
    "also": [],
-   "score": 1.47,
+   "score": 1.33,
    "image": "/img/news/0823543ebf.webp",
    "t": "2026-12-24",
    "summary": "The War Zone says Rudolph has returned from depot with major upgrades; the snippet provides no further details.",
@@ -251,7 +253,7 @@
    "snippet": "USS Pinckney has been first in line to get a host of upgrades to make older Arleigh Burke destroyers far more potent. The post USS Pinckney Getting SPY-6 Radar To Go With Its Super Electronic Warfare System appeared first on TWZ .",
    "published": "2026-12-24T17:10:56.000Z",
    "also": [],
-   "score": 1.45,
+   "score": 1.32,
    "image": "/img/news/bfe514e91d.webp",
    "t": "2026-12-24",
    "summary": "The War Zone reports USS Pickney is getting SPY-6 radar alongside an electronic warfare system as part of upgrades intended to improve older Arleigh Burke destroyers.",
@@ -273,7 +275,7 @@
    "snippet": "The new strategy, the first since 2023, seeks to end a “defensive-centric” posture in cyberspace, Assistant Secretary of Defense for Cyber Policy Katie Sutton told reporters.",
    "published": "2026-12-24T15:00:00.000Z",
    "also": [],
-   "score": 1.4,
+   "score": 1.27,
    "image": "/img/news/65fc3d859d.webp",
    "t": "2026-12-24",
    "summary": "A new DoD cyber strategy seeks to move beyond a defensive-centric posture and integrate digital capabilities into campaign plans, an official told reporters.",
@@ -294,7 +296,7 @@
    "snippet": "An unclassified summary of the long-awaited cybersecurity framework mentions AI, but not Russia.",
    "published": "2026-12-24T15:00:00.000Z",
    "also": [],
-   "score": 1.3,
+   "score": 1.17,
    "image": "/img/news/3b64ee79c8.webp",
    "t": "2026-12-24",
    "summary": "An unclassified summary of a new Pentagon cybersecurity framework says firms will be hired to help execute cyber operations; it mentions AI but not Russia.",
@@ -315,7 +317,7 @@
    "snippet": "As currently configured, the U.S. military would waste a $12 million dollar interceptor once the North American Aerospace Defense Command’s Santa Tracker configured Saint Nick was inbound with twelve reindeer showering one-way attack drones across the night sky.The reality of modern war is that precision mass is here a",
    "published": "2026-12-24T09:00:45.000Z",
    "also": [],
-   "score": 1.28,
+   "score": 1.15,
    "image": "/img/news/15be24c77e.webp",
    "t": "2026-12-24",
    "summary": "The article argues for fungible counter-drone systems and describes a scenario in which a costly interceptor could be wasted against one-way attack drones.",
@@ -336,7 +338,7 @@
    "snippet": "Editor’s Note: In honor of Christmas, we proudly publish the text of Brig. Gen. Anthony McAuliffe’s 1944 Christmas letter to the U.S. 101st Airborne Division at Bastogne. An image of the letter can be found here. Read the story behind this famous letter.MERRY CHRISTMASHEADQUARTERS 101ST AIRBORNE DIVISION Office of the ",
    "published": "2026-12-24T08:30:50.000Z",
    "also": [],
-   "score": 1.27,
+   "score": 1.14,
    "image": "/img/news/c2e5b9e7a3.webp",
    "t": "2026-12-24",
    "summary": "War on the Rocks publishes the text of Brig. Gen. Anthony McAuliffe’s 1944 Christmas letter to the U.S. 101st Airborne Division at Bastogne.",
@@ -357,7 +359,7 @@
    "snippet": "Defence sites will be better protected from hostile drones as restricted airspace is introduced over 155 new sites across the UK today.",
    "published": "2026-12-24T12:04:49.000Z",
    "also": [],
-   "score": 1.24,
+   "score": 1.11,
    "image": "/img/news/c30444602b.webp",
    "t": "2026-12-24",
    "summary": "The UK says restricted airspace is being introduced over 155 new defence sites to protect them from hostile drones.",
@@ -378,7 +380,7 @@
    "snippet": "Raytheon tells Naval News SPY-6 could fit Japan’s Aegis and non-Aegis ships, including Mogami-class frigates, alongside a JPY 949M supplier investment. The post Raytheon Eyes SPY-6 Integration on Japan’s Aegis and Non-Aegis Warships appeared first on Naval News .",
    "published": "2026-12-24T10:30:01.000Z",
    "also": [],
-   "score": 1.21,
+   "score": 1.08,
    "image": "/img/news/ca282d3f53.webp",
    "t": "2026-12-24",
    "summary": "Raytheon tells Naval News that SPY-6 could fit Japan’s Aegis and non-Aegis ships, including Mogami-class frigates.",
@@ -404,7 +406,7 @@
      "url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf"
     }
    ],
-   "score": 1.74,
+   "score": 1.61,
    "image": "/img/news/51194a08b8.webp",
    "t": "2026-12-24",
    "summary": "The US and China agreed to extend their trade truce by six months as Trump considers tighter US chip restrictions, which Beijing criticized.",
@@ -412,6 +414,94 @@
    "tags": [
     "trade truce",
     "chip restrictions"
+   ],
+   "ai": true
+  },
+  {
+   "id": "c0e457e9ca",
+   "section": "geo",
+   "source": "BBC World",
+   "weight": 0.6,
+   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&amp;at_campaign=rss",
+   "snippet": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+   "published": "2026-12-25T05:56:40.000Z",
+   "also": [],
+   "score": 1.58,
+   "image": "/img/news/c0e457e9ca.webp",
+   "t": "2026-12-25",
+   "summary": "The BBC reports that a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding as the pontiff prays for peace.",
+   "why": "The ceasefire offers a limited indicator of the conflict's immediate operational conditions.",
+   "tags": [
+    "ceasefire",
+    "Ukraine",
+    "Russia"
+   ],
+   "ai": true
+  },
+  {
+   "id": "0c9da7e26d",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "A Ukrainian soldier prays for peace on Christmas",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
+   "snippet": "A 37-year-old Ukrainian soldier with the callsign \"Loki\" says his greatest Christmas wish is for the war to end.",
+   "published": "2026-12-25T05:47:58.000Z",
+   "also": [],
+   "score": 1.48,
+   "image": "/img/news/0c9da7e26d.webp",
+   "t": "2026-12-25",
+   "summary": "A Ukrainian soldier identified by the callsign Loki says his greatest Christmas wish is for the war to end.",
+   "why": "The account shows the human perspective behind the continuing war.",
+   "tags": [
+    "Ukraine",
+    "soldier",
+    "peace"
+   ],
+   "ai": true
+  },
+  {
+   "id": "9f564cc6e6",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
+   "url": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
+   "snippet": "Scattered congregations make it hard for Christians returning to Sudan's capital to worship together again.",
+   "published": "2026-12-25T05:28:55.000Z",
+   "also": [],
+   "score": 1.47,
+   "image": "/img/news/9f564cc6e6.webp",
+   "t": "2026-12-25",
+   "summary": "Al Jazeera reports that scattered congregations make it difficult for Christians returning to Khartoum to worship together.",
+   "why": "The dispersion of congregations reflects the challenges of community life in a capital affected by war.",
+   "tags": [
+    "Khartoum",
+    "Christians",
+    "congregations"
+   ],
+   "ai": true
+  },
+  {
+   "id": "e4307a068a",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+   "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+   "snippet": "Beijing's embassy warns of 'resolute countermeasures' as Trump says he will sign a bill curbing AI chip sales to China.",
+   "published": "2026-12-25T04:52:42.000Z",
+   "also": [],
+   "score": 1.46,
+   "image": "/img/news/e4307a068a.webp",
+   "t": "2026-12-25",
+   "summary": "Beijing's embassy warns of countermeasures as Trump says he will sign a bill curbing AI chip sales to China.",
+   "why": "The dispute highlights the strategic stakes of trade measures affecting AI chips.",
+   "tags": [
+    "China",
+    "AI chips",
+    "trade"
    ],
    "ai": true
   },
@@ -425,7 +515,7 @@
    "snippet": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
    "published": "2026-12-24T22:55:49.000Z",
    "also": [],
-   "score": 1.57,
+   "score": 1.44,
    "image": "/img/news/80a9aed99f.webp",
    "t": "2026-12-24",
    "summary": "The BBC describes the US military's annual Santa tracker and says the tradition began after a child called a military hotline by mistake.",
@@ -437,128 +527,46 @@
    "ai": true
   },
   {
-   "id": "68485125a5",
-   "section": "geo",
-   "source": "BBC World",
-   "weight": 0.6,
-   "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-   "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&amp;at_campaign=rss",
-   "snippet": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-   "published": "2026-12-24T20:56:02.000Z",
-   "also": [],
-   "score": 1.53,
-   "image": "/img/news/68485125a5.webp",
-   "t": "2026-12-25",
-   "summary": "Troops near Sumy told the BBC they would act if Russian forces appeared to be preparing to attack during the ceasefire.",
-   "why": "The account highlights how troops assess possible threats while a ceasefire is in effect.",
-   "tags": [
-    "combat alert",
-    "ceasefire"
-   ],
-   "ai": true
-  },
-  {
-   "id": "d5f579d917",
-   "section": "geo",
-   "source": "BBC World",
-   "weight": 0.6,
-   "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-   "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&amp;at_campaign=rss",
-   "snippet": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
-   "published": "2026-12-24T19:53:56.000Z",
-   "also": [],
-   "score": 1.5,
-   "image": "/img/news/d5f579d917.webp",
-   "t": "2026-12-25",
-   "summary": "A family told the BBC that the Christmas truce brings little relief to the war-weary city of Sumy.",
-   "why": "Residents' accounts offer a view of how the truce is experienced in Sumy.",
-   "tags": [
-    "Christmas truce",
-    "Sumy"
-   ],
-   "ai": true
-  },
-  {
-   "id": "a7587cdef1",
-   "section": "geo",
-   "source": "BBC World",
-   "weight": 0.6,
-   "title": "Why talk of US military action against Cuba is growing",
-   "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&amp;at_campaign=rss",
-   "snippet": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
-   "published": "2026-12-24T19:30:36.000Z",
-   "also": [],
-   "score": 1.5,
-   "image": "/img/news/a7587cdef1.webp",
-   "t": "2026-12-24",
-   "summary": "BBC's Ione Wells explains three reasons speculation about possible US military action against Cuba is intensifying.",
-   "why": "The item reflects growing attention to possible military action and its regional implications.",
-   "tags": [
-    "Cuba",
-    "military action"
-   ],
-   "ai": true
-  },
-  {
-   "id": "dc32d790f8",
-   "section": "geo",
-   "source": "BBC World",
-   "weight": 0.6,
-   "title": "Demand for cash jumps in Canada after cyber-attack warning",
-   "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&amp;at_campaign=rss",
-   "snippet": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-   "published": "2026-12-24T19:16:27.000Z",
-   "also": [],
-   "score": 1.49,
-   "image": "/img/news/dc32d790f8.webp",
-   "t": "2026-12-25",
-   "summary": "Some Canadians reported trouble withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-   "why": "Check continuity plans for access to cash and other services if online banking is disrupted.",
-   "tags": [
-    "cyber-attack",
-    "online banking"
-   ],
-   "ai": true
-  },
-  {
-   "id": "f089590f27",
+   "id": "0cb452a4c3",
    "section": "geo",
    "source": "Al Jazeera",
    "weight": 0.5,
-   "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
-   "snippet": "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.",
-   "published": "2026-12-25T00:00:00.000Z",
+   "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+   "snippet": "US President Donald Trump says he has spoken with Ukrainian President and Russian President Vladimir Putin.",
+   "published": "2026-12-25T03:58:01.000Z",
    "also": [],
-   "score": 1.49,
-   "image": "/img/news/f089590f27.webp",
+   "score": 1.44,
+   "image": "/img/news/0cb452a4c3.webp",
    "t": "2026-12-25",
-   "summary": "Iran said 14 tankers hit mines near the Strait of Hormuz in two days; the US called the reports false.",
-   "why": "Conflicting accounts make the Strait of Hormuz a focus for monitoring claims about maritime security.",
+   "summary": "Trump says he has spoken with the Ukrainian president and Russian President Vladimir Putin as he welcomes the Christmas ceasefire.",
+   "why": "The reported contacts provide context for diplomacy around the ceasefire.",
    "tags": [
-    "tankers",
-    "Strait of Hormuz"
+    "Trump",
+    "Russia",
+    "Ukraine"
    ],
    "ai": true
   },
   {
-   "id": "14ae110416",
+   "id": "11575e2c91",
    "section": "geo",
    "source": "Al Jazeera",
    "weight": 0.5,
-   "title": "In call with Macron, Iranian president rejects cyberattack accusations",
-   "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
-   "snippet": "French president urges Tehran to stop 'hostile actions' as Paris blames the IRGC for hacks on supermarket fridges.",
-   "published": "2026-12-24T23:37:00.000Z",
+   "title": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
+   "url": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
+   "snippet": "Eisenkot speaks separately to Democrat leadership, reiterates commitment to Trump's 20-point plan for Gaza.",
+   "published": "2026-12-25T03:07:41.000Z",
    "also": [],
-   "score": 1.48,
-   "image": "/img/news/14ae110416.webp",
+   "score": 1.42,
+   "image": "/img/news/11575e2c91.webp",
    "t": "2026-12-25",
-   "summary": "Iran's president rejected cyberattack accusations during a call with Macron. Paris urged Tehran to stop hostile actions and blamed the IRGC for hacks on supermarket fridges.",
-   "why": "The competing accusations show why analysts should distinguish claims from confirmed details.",
+   "summary": "Eisenkot speaks separately with Democratic leadership and reiterates commitment to Trump's 20-point plan for Gaza.",
+   "why": "The talks indicate efforts to build political support around the Gaza plan.",
    "tags": [
-    "cyberattack",
-    "supermarket fridges"
+    "Eisenkot",
+    "Gaza",
+    "Democrats"
    ],
    "ai": true
   }
@@ -710,47 +718,47 @@
   }
  ],
  "run_today": [
-  "Review health-data access and incident records for unauthorized activity.",
-  "Check whether staff know the process for reporting unusual changes to shared health data.",
-  "Test continuity procedures for online banking disruptions and access to cash."
+  "Verify the Temurin 17 download destination against a trusted source before distributing it.",
+  "Review how signing keys are controlled and used for software listings.",
+  "Check anacron versions and investigate unexpected processes running with root privileges."
  ],
  "learn": [
   {
    "domain": "cyber",
-   "term": "Server Message Block (SMB)",
-   "explainer": "SMB is a network file-sharing protocol. Microsoft warned that an unpatched flaw in it could let attackers read, modify, or delete shared files without valid credentials.",
-   "from_id": "d46863fba7",
-   "from": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-   "fromSource": "BleepingComputer"
+   "term": "root privileges",
+   "explainer": "Root privileges are high-level permissions that let a process perform powerful actions on a Linux system. The reported anacron backdoor can run a preselected payload with these privileges.",
+   "from_id": "ed64ef5091",
+   "from": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "fromSource": "The Hacker News"
   },
   {
    "domain": "warfare",
-   "term": "combat alert",
-   "explainer": "A combat alert is a state of readiness to respond to a possible threat. In the Sumy account, troops said they would act if Russian forces appeared to be preparing to attack.",
-   "from_id": "68485125a5",
-   "from": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&amp;at_campaign=rss",
+   "term": "ceasefire",
+   "explainer": "A ceasefire is an agreed pause in fighting. The item describes a 48-hour Christmas ceasefire between Russia and Ukraine that appears to be largely holding.",
+   "from_id": "c0e457e9ca",
+   "from": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&amp;at_campaign=rss",
    "fromSource": "BBC World"
   },
   {
    "domain": "geo",
-   "term": "ceasefire",
-   "explainer": "A ceasefire is a pause in fighting. The Sumy accounts describe a ceasefire and Christmas truce, while noting that troops remained alert and residents experienced little relief.",
-   "from_id": "d5f579d917",
-   "from": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&amp;at_campaign=rss",
-   "fromSource": "BBC World"
+   "term": "AI chip sales",
+   "explainer": "AI chip sales are the trade in chips used for artificial intelligence. The item describes a US bill to curb sales to China and Beijing's warning of countermeasures.",
+   "from_id": "e4307a068a",
+   "from": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+   "fromSource": "Al Jazeera"
   }
  ],
  "analysis": {
-  "headline": "Warnings, disputed claims and uneasy pauses",
+  "headline": "Trust, Truces and Strategic Pressure",
   "paragraphs": [
-   "The stories pair warnings about digital risk with uncertainty about what has happened. NHG Health disclosed a breach, while its health minister indicated threat actors may have used AI tools. In Canada, Ottawa's warning about possible cyber-attack or digital outage coincided with reports of cash-withdrawal problems.",
-   "Other accounts show how difficult it can be to interpret events in tense settings. Troops near Sumy describe remaining on combat alert during a ceasefire, while a family says the truce brings little relief. Reports about tankers near Hormuz are also contested: Iran makes a claim that the US calls false.",
-   "For defenders, the reported breach and Canadian warning underline the value of checking incident records and continuity plans. For analysts, attribution and operational claims should remain attributed, not treated as settled. The trade truce alongside debate over chip restrictions, and the cyberattack accusations involving supermarket fridges, are developments to watch."
+   "The stories show how trust is tested across different systems. The Temurin listing briefly pointed to an outside host, while researchers disclosed a backdoor in Debian's anacron. Both make verification important: defenders should check software sources, package versions and privileged activity.",
+   "The geopolitical stories also turn on whether agreements and signals can be relied on. The Russia-Ukraine Christmas ceasefire appears to be largely holding, while trade tensions over AI chip sales continue. These developments differ in kind, but each makes careful reading of claims and limits essential for analysts.",
+   "For defenders, the software reports are immediate prompts to validate downloads and inspect affected systems. For analysts, the ceasefire and chip dispute are indicators, not settled outcomes: the snippets describe a truce that appears to hold and warnings over proposed restrictions. Watch for changes in those stated conditions."
   ],
   "takeaways": [
-   "Treat breach details and possible AI use as reported claims.",
-   "Check continuity plans for digital outages and interrupted banking.",
-   "Keep competing accounts attributed when assessing security events."
+   "Verify software sources and check systems for the reported anacron backdoor.",
+   "Treat a ceasefire described as holding as a limited, changing signal.",
+   "Track the stated chip restrictions and Beijing's response without assuming an outcome."
   ]
  },
  "health": [
@@ -770,25 +778,25 @@
    "name": "BleepingComputer",
    "section": "cyber",
    "ok": true,
-   "n": 11
+   "n": 7
   },
   {
    "name": "The Hacker News",
    "section": "cyber",
    "ok": true,
-   "n": 13
+   "n": 10
   },
   {
    "name": "The Record",
    "section": "cyber",
    "ok": true,
-   "n": 5
+   "n": 4
   },
   {
    "name": "SecurityWeek",
    "section": "cyber",
    "ok": true,
-   "n": 6
+   "n": 5
   },
   {
    "name": "Help Net Security",
@@ -800,7 +808,7 @@
    "name": "Dark Reading",
    "section": "cyber",
    "ok": true,
-   "n": 6
+   "n": 5
   },
   {
    "name": "Unit 42",
@@ -842,25 +850,25 @@
    "name": "Breaking Defense",
    "section": "warfare",
    "ok": true,
-   "n": 5
+   "n": 3
   },
   {
    "name": "Defense One",
    "section": "warfare",
    "ok": true,
-   "n": 2
+   "n": 1
   },
   {
    "name": "Defense News",
    "section": "warfare",
    "ok": true,
-   "n": 5
+   "n": 2
   },
   {
    "name": "Naval News",
    "section": "warfare",
    "ok": true,
-   "n": 2
+   "n": 1
   },
   {
    "name": "Bellingcat",
@@ -896,7 +904,7 @@
    "name": "Atlantic Council",
    "section": "geo",
    "ok": true,
-   "n": 8
+   "n": 2
   },
   {
    "name": "Foreign Policy",
@@ -920,7 +928,7 @@
    "name": "The Diplomat",
    "section": "geo",
    "ok": true,
-   "n": 4
+   "n": 0
   },
   {
    "name": "SatNews",
@@ -944,7 +952,7 @@
    "name": "DW",
    "section": "geo",
    "ok": true,
-   "n": 7
+   "n": 5
   }
  ]
 }
