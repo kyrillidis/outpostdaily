@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T00:40:19.027Z",
+ "updated": "2026-12-25T06:57:40.355Z",
  "health": [
   {
-   "name": "BleepingComputer",
+   "name": "CISA Advisories",
    "ok": true,
-   "n": 1
+   "n": 0
   },
   {
    "name": "X cyber",
@@ -12,22 +12,7 @@
    "error": "HTTP 410"
   },
   {
-   "name": "CISA Advisories",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "The Hacker News",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "MarketWatch",
-   "ok": true,
-   "n": 8
-  },
-  {
-   "name": "The DFIR Report",
+   "name": "BleepingComputer",
    "ok": true,
    "n": 0
   },
@@ -37,14 +22,34 @@
    "n": 0
   },
   {
+   "name": "Al Jazeera",
+   "ok": true,
+   "n": 7
+  },
+  {
+   "name": "BBC World",
+   "ok": true,
+   "n": 1
+  },
+  {
+   "name": "MarketWatch",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "The DFIR Report",
+   "ok": true,
+   "n": 0
+  },
+  {
    "name": "The Record",
    "ok": true,
    "n": 0
   },
   {
-   "name": "Al Jazeera",
+   "name": "The Hacker News",
    "ok": true,
-   "n": 6
+   "n": 2
   },
   {
    "name": "Hackread",
@@ -52,9 +57,9 @@
    "n": 0
   },
   {
-   "name": "BBC World",
+   "name": "Dark Reading",
    "ok": true,
-   "n": 2
+   "n": 0
   },
   {
    "name": "SecurityWeek",
@@ -69,22 +74,12 @@
   {
    "name": "Security Affairs",
    "ok": true,
-   "n": 0
+   "n": 1
   },
   {
    "name": "DarkForums",
    "ok": true,
    "n": 7
-  },
-  {
-   "name": "SOCRadar blog",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "Dark Reading",
-   "ok": true,
-   "n": 0
   },
   {
    "name": "BreachForums",
@@ -95,6 +90,11 @@
    "name": "X redteam",
    "ok": false,
    "error": "HTTP 410"
+  },
+  {
+   "name": "SOCRadar blog",
+   "ok": true,
+   "n": 0
   },
   {
    "name": "X blueteam",
@@ -118,6 +118,127 @@
   }
  ],
  "items": [
+  {
+   "id": "n8170c9f858",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+   "url": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
+   "published": "2026-12-25T06:47:54.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nb22756cb77",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Iraq’s prime minister says army to be deployed across country",
+   "url": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss",
+   "published": "2026-12-25T06:40:04.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n352d4106f9",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+   "published": "2026-12-25T06:09:38.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nc0e457e9ca",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-25T05:56:40.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n0c9da7e26d",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "A Ukrainian soldier prays for peace on Christmas",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
+   "published": "2026-12-25T05:47:58.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ned64ef5091",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "published": "2026-12-25T05:46:28.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n9f564cc6e6",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
+   "url": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
+   "published": "2026-12-25T05:28:55.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ne4307a068a",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+   "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+   "published": "2026-12-25T04:52:42.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n0cb452a4c3",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+   "published": "2026-12-25T03:58:01.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n11575e2c91",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
+   "url": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
+   "published": "2026-12-25T03:07:41.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n631df2b3d8",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Security Affairs",
+   "title": "Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People",
+   "url": "https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html",
+   "published": "2026-12-25T01:45:20.000Z",
+   "severity": "high",
+   "verified": true
+  },
   {
    "id": "nf089590f27",
    "kind": "news",
@@ -2866,83 +2987,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/22/are-israels-far-right-media-outlets-and-nation-state-law-under-attack?traffic_source=rss",
    "published": "2026-12-22T07:02:18.000Z",
    "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n9a5885dfc7",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Security Affairs",
-   "title": "Konami Warns of Data Breach Affecting Up to 2.24 Million Customers",
-   "url": "https://securityaffairs.com/206134/data-breach/konami-warns-of-data-breach-affecting-up-to-2-24-million-customers.html",
-   "published": "2026-12-22T06:09:01.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n28442cbd36",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-   "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-22T06:00:17.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n3264c90cec",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Palestine Weekly: New Israeli government talks change, but attacks continue",
-   "url": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
-   "published": "2026-12-22T05:30:27.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "nfaf1780da4",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-   "published": "2026-12-22T02:39:40.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "nabccb1d5f0",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-   "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-   "published": "2026-12-22T02:28:11.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n42169fa881",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-   "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-   "published": "2026-12-22T02:26:28.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nb9078564cc",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Poland detains four suspected of Russia-linked arson plots",
-   "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
-   "published": "2026-12-22T01:12:23.000Z",
-   "severity": "normal",
    "verified": true
   }
  ]
