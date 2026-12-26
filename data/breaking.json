@@ -1,23 +1,8 @@
 {
- "updated": "2026-12-26T03:27:09.111Z",
+ "updated": "2026-12-26T10:28:04.831Z",
  "health": [
   {
    "name": "BleepingComputer",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "The DFIR Report",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "MarketWatch",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "Krebs on Security",
    "ok": true,
    "n": 0
   },
@@ -27,29 +12,44 @@
    "error": "HTTP 410"
   },
   {
+   "name": "The Record",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "Krebs on Security",
+   "ok": true,
+   "n": 0
+  },
+  {
    "name": "CISA Advisories",
    "ok": true,
    "n": 0
   },
   {
-   "name": "The Record",
+   "name": "The Hacker News",
+   "ok": true,
+   "n": 2
+  },
+  {
+   "name": "BBC World",
+   "ok": true,
+   "n": 3
+  },
+  {
+   "name": "MarketWatch",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "The DFIR Report",
    "ok": true,
    "n": 0
   },
   {
    "name": "Al Jazeera",
    "ok": true,
-   "n": 6
-  },
-  {
-   "name": "The Hacker News",
-   "ok": true,
-   "n": 1
-  },
-  {
-   "name": "BBC World",
-   "ok": true,
-   "n": 1
+   "n": 7
   },
   {
    "name": "SecurityWeek",
@@ -57,7 +57,7 @@
    "n": 0
   },
   {
-   "name": "Hackread",
+   "name": "Dark Reading",
    "ok": true,
    "n": 0
   },
@@ -82,7 +82,7 @@
    "n": 0
   },
   {
-   "name": "Dark Reading",
+   "name": "Hackread",
    "ok": true,
    "n": 0
   },
@@ -118,6 +118,138 @@
   }
  ],
  "items": [
+  {
+   "id": "na672124468",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Chad says 56 soldiers killed in Boko Haram attack",
+   "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+   "published": "2026-12-26T09:08:28.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nb9394972bc",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "published": "2026-12-26T08:47:44.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "ndd5a5c3b02",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-26T08:34:20.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ndc260f6d60",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+   "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+   "published": "2026-12-26T07:55:15.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n83f30dee84",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Security Affairs",
+   "title": "CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron",
+   "url": "https://securityaffairs.com/206448/security/cve-2026-159651-google-uncovers-hidden-root-backdoor-in-linux-anacron.html",
+   "published": "2026-12-26T07:40:51.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n1ae576a57c",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "At least 14 people killed in retirement home fire in southern Brazil",
+   "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
+   "published": "2026-12-26T07:30:35.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nda48a7f046",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Hezbollah supporters clash with security forces in Beirut after Christmas",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
+   "published": "2026-12-26T07:22:36.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n90da9cebf1",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "published": "2026-12-26T06:46:11.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ne5304bebb6",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "War and inflation define uncertain future prospects for Iranians",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+   "published": "2026-12-26T06:26:45.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nd9b3091cf0",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "17 people killed in landslides and floods in Ecuador",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
+   "published": "2026-12-26T06:13:54.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nc9330db8c6",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Government versus Hezbollah: Can Lebanon’s political system change?",
+   "url": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
+   "published": "2026-12-26T06:09:11.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nb2099f457f",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+   "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-26T05:23:39.000Z",
+   "severity": "normal",
+   "verified": true
+  },
   {
    "id": "n9d028854a7",
    "kind": "news",
@@ -2294,171 +2426,6 @@
    "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
    "published": "2026-12-23T10:40:05.000Z",
    "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n2652eedff3",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "‘Outrageous’: Florida blacklists EU nations over Israeli settlement curbs",
-   "url": "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs?traffic_source=rss",
-   "published": "2026-12-23T08:42:43.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n63798b8e34",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
-   "url": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss",
-   "published": "2026-12-23T08:33:21.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n3645aa3740",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-   "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-   "published": "2026-12-23T08:30:49.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "ne5428efaa3",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
-   "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-   "published": "2026-12-23T08:21:46.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nd99de70972",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-   "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-   "published": "2026-12-23T08:06:55.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "nd0eed188e6",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Security Affairs",
-   "title": "U.S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog",
-   "url": "https://securityaffairs.com/206230/hacking/u-s-cisa-adds-servicenow-and-apple-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
-   "published": "2026-12-23T07:59:58.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n00c801adc3",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
-   "published": "2026-12-23T07:55:25.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n9858dc77b9",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-23T07:21:26.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n0e5c82cca3",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "US military kills two people in strike on alleged drug boat in Caribbean",
-   "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
-   "published": "2026-12-23T06:49:52.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n8e0376cbfe",
-   "kind": "news",
-   "group": "cyber",
-   "source": "SecurityWeek",
-   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-   "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
-   "published": "2026-12-23T06:47:22.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n01391f401d",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
-   "url": "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss",
-   "published": "2026-12-23T06:18:09.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n3a3151ff2c",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-23T06:15:28.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "ne398d944da",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Hezbollah supporters block many roads in Lebanon’s Beirut",
-   "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
-   "published": "2026-12-23T06:07:12.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n410ad6b167",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
-   "url": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss",
-   "published": "2026-12-23T05:14:58.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n9afa1bd91f",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "US says all Somali refugees must leave by February 15 or face deportation",
-   "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
-   "published": "2026-12-23T04:54:18.000Z",
-   "severity": "normal",
    "verified": true
   }
  ]
