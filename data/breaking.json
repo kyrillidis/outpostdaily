@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-26T16:34:47.798Z",
+ "updated": "2026-12-26T20:21:37.239Z",
  "health": [
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "n": 3
+  },
   {
    "name": "CISA Advisories",
    "ok": true,
@@ -12,32 +17,17 @@
    "error": "HTTP 410"
   },
   {
-   "name": "BleepingComputer",
-   "ok": true,
-   "n": 2
-  },
-  {
    "name": "The Hacker News",
    "ok": true,
    "n": 0
   },
   {
-   "name": "BBC World",
+   "name": "MarketWatch",
    "ok": true,
-   "n": 4
-  },
-  {
-   "name": "Al Jazeera",
-   "ok": true,
-   "n": 7
+   "n": 10
   },
   {
    "name": "The DFIR Report",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "The Record",
    "ok": true,
    "n": 0
   },
@@ -47,17 +37,32 @@
    "n": 0
   },
   {
-   "name": "MarketWatch",
+   "name": "The Record",
    "ok": true,
-   "n": 5
+   "n": 0
+  },
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "n": 10
+  },
+  {
+   "name": "BBC World",
+   "ok": true,
+   "n": 4
   },
   {
    "name": "Hackread",
    "ok": true,
-   "n": 1
+   "n": 0
   },
   {
    "name": "Daily Dark Web",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "Dark Reading",
    "ok": true,
    "n": 0
   },
@@ -67,27 +72,22 @@
    "n": 0
   },
   {
-   "name": "Security Affairs",
-   "ok": true,
-   "n": 1
-  },
-  {
    "name": "DarkForums",
    "ok": false,
    "error": "fetch failed"
   },
   {
-   "name": "Dark Reading",
+   "name": "Security Affairs",
+   "ok": true,
+   "n": 2
+  },
+  {
+   "name": "SOCRadar blog",
    "ok": true,
    "n": 0
   },
   {
    "name": "BreachForums",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "SOCRadar blog",
    "ok": true,
    "n": 0
   },
@@ -118,6 +118,171 @@
   }
  ],
  "items": [
+  {
+   "id": "nd03fdc5c99",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+   "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+   "published": "2026-12-26T19:58:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n2afc317a85",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+   "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+   "published": "2026-12-26T19:31:34.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n2031527f4f",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "published": "2026-12-26T19:15:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n264e820c38",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Can the US block China’s access to AI chips?",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+   "published": "2026-12-26T19:04:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ndbad0c9491",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+   "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-26T19:03:59.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n914a6acc6f",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+   "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+   "published": "2026-12-26T18:44:12.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nf0c5592b8e",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+   "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+   "published": "2026-12-26T18:30:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n7cf14db769",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+   "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-26T18:27:47.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n3f52678ee1",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+   "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+   "published": "2026-12-26T18:12:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ne14bc026d0",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Security Affairs",
+   "title": "Linux TCP Exploit Chains Two Old Kernel Bugs to Gain Remote Root Access",
+   "url": "https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html",
+   "published": "2026-12-26T18:02:12.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n6b7f8817b7",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+   "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+   "published": "2026-12-26T17:56:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nb4aae85d55",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+   "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+   "published": "2026-12-26T17:54:47.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nb09d9e1e31",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+   "published": "2026-12-26T16:55:29.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nada30f1d43",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "published": "2026-12-26T16:49:38.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n8a31a8313c",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+   "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+   "published": "2026-12-26T16:39:26.000Z",
+   "severity": "normal",
+   "verified": true
+  },
   {
    "id": "n344715b436",
    "kind": "news",
@@ -2051,182 +2216,6 @@
    "title": "Is Iran’s influence in the Middle East waning?",
    "url": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
    "published": "2026-12-23T20:29:35.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n50e316d6a2",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Retailers are patenting tech that could use your data to set in-store prices — and takes it further online",
-   "url": "https://www.marketwatch.com/story/retailers-are-patenting-tech-that-could-use-your-data-to-set-in-store-prices-and-takes-it-further-online-de179efa?mod=mw_rss_topstories",
-   "published": "2026-12-23T20:21:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n32a3269859",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Australian agencies pause online services over holidays to thwart hackers",
-   "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-   "published": "2026-12-23T20:19:22.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n5e71ec4805",
-   "kind": "news",
-   "group": "cyber",
-   "source": "Dark Reading",
-   "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
-   "published": "2026-12-23T20:00:16.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n0754c25319",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
-   "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
-   "published": "2026-12-23T20:00:00.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n307009db6e",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Meta headlines Citi’s list of top tech picks for 2027 — alongside these under-the-radar stocks",
-   "url": "https://www.marketwatch.com/story/meta-headlines-citis-list-of-top-tech-picks-for-2027-alongside-these-under-the-radar-stocks-5a0ed194?mod=mw_rss_topstories",
-   "published": "2026-12-23T19:51:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n846c8d8bec",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
-   "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
-   "published": "2026-12-23T19:50:40.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n7391bf9c11",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Security Affairs",
-   "title": "Attackers Exploit Critical Trellix HX Vulnerabilities Before Patches",
-   "url": "https://securityaffairs.com/206270/security/attackers-exploit-critical-trellix-hx-vulnerabilities-before-patches.html",
-   "published": "2026-12-23T19:42:50.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n81ab2af210",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-   "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-   "published": "2026-12-23T19:36:16.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n7e1d957d4b",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Six killed in South Africa by lightning strike during football match",
-   "url": "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss",
-   "published": "2026-12-23T19:19:48.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "nee0a3a895b",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "IBU ban on Russian athletes remains in place after CAS ruling",
-   "url": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss",
-   "published": "2026-12-23T18:39:31.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nc14f20ea46",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "W3C resets all account passwords after hackers breach its systems",
-   "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-   "published": "2026-12-23T18:33:14.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n10390f87ed",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Hackread",
-   "title": "Node.js RCE Exploit Found Just Three Days After Flaw Disclosure",
-   "url": "https://hackread.com/node-js-rce-exploit-found-after-flaw-disclosure/",
-   "published": "2026-12-23T17:53:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "neddce57f8f",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-   "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-   "published": "2026-12-23T17:40:49.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "ne6213f2039",
-   "kind": "news",
-   "group": "cyber",
-   "source": "Dark Reading",
-   "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
-   "url": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
-   "published": "2026-12-23T17:05:31.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n15e0c5dacc",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-   "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-23T16:54:36.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n8c199f247f",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-   "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-   "published": "2026-12-23T16:50:51.000Z",
    "severity": "normal",
    "verified": true
   }
