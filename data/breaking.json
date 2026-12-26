@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26T10:28:04.831Z",
+ "updated": "2026-12-26T16:34:47.798Z",
  "health": [
   {
-   "name": "BleepingComputer",
+   "name": "CISA Advisories",
    "ok": true,
    "n": 0
   },
@@ -10,6 +10,31 @@
    "name": "X cyber",
    "ok": false,
    "error": "HTTP 410"
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "n": 2
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "BBC World",
+   "ok": true,
+   "n": 4
+  },
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "n": 7
+  },
+  {
+   "name": "The DFIR Report",
+   "ok": true,
+   "n": 0
   },
   {
    "name": "The Record",
@@ -22,47 +47,22 @@
    "n": 0
   },
   {
-   "name": "CISA Advisories",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "The Hacker News",
-   "ok": true,
-   "n": 2
-  },
-  {
-   "name": "BBC World",
-   "ok": true,
-   "n": 3
-  },
-  {
    "name": "MarketWatch",
    "ok": true,
-   "n": 0
+   "n": 5
   },
   {
-   "name": "The DFIR Report",
+   "name": "Hackread",
    "ok": true,
-   "n": 0
-  },
-  {
-   "name": "Al Jazeera",
-   "ok": true,
-   "n": 7
-  },
-  {
-   "name": "SecurityWeek",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "Dark Reading",
-   "ok": true,
-   "n": 0
+   "n": 1
   },
   {
    "name": "Daily Dark Web",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "SecurityWeek",
    "ok": true,
    "n": 0
   },
@@ -73,16 +73,16 @@
   },
   {
    "name": "DarkForums",
-   "ok": true,
-   "n": 7
+   "ok": false,
+   "error": "fetch failed"
   },
   {
-   "name": "BreachForums",
+   "name": "Dark Reading",
    "ok": true,
    "n": 0
   },
   {
-   "name": "Hackread",
+   "name": "BreachForums",
    "ok": true,
    "n": 0
   },
@@ -118,6 +118,160 @@
   }
  ],
  "items": [
+  {
+   "id": "n344715b436",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Hezbollah supporters block Beirut airport road as protests resume",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+   "published": "2026-12-26T15:42:01.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n17a9de14ad",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+   "published": "2026-12-26T15:32:34.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ndf10fb4b1c",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Ukrainian war widow joins border guards after husband’s death",
+   "url": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
+   "published": "2026-12-26T15:27:40.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n6d6429e901",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
+   "published": "2026-12-26T15:05:29.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n1a8361a973",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "South Sudanese refugee honoured as ‘Poet of the Year’ in Kenya",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
+   "published": "2026-12-26T15:04:20.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "na4d4eb3922",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+   "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+   "published": "2026-12-26T14:31:40.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n96d9adf428",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
+   "published": "2026-12-26T14:30:37.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ne6d373c958",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Security Affairs",
+   "title": "Lazarus Rewrites BLINDINGCAN Backdoor After Intrusion in Japan",
+   "url": "https://securityaffairs.com/206492/cyber-warfare-2/lazarus-rewrites-blindingcan-backdoor-after-intrusion-in-japan.html",
+   "published": "2026-12-26T14:24:13.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n290e4c0b1d",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+   "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-26T13:50:26.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n8893567b16",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+   "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+   "published": "2026-12-26T13:13:59.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n9b02f2a249",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+   "url": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
+   "published": "2026-12-26T13:01:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ncc45222038",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+   "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+   "published": "2026-12-26T12:38:46.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n09854c2506",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries",
+   "url": "https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories",
+   "published": "2026-12-26T12:35:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n7ec337fca2",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Hackread",
+   "title": "MOTT.ADB Botnet Targets Android Phones and TV Boxes in 83 Countries",
+   "url": "https://hackread.com/mott-adb-botnet-android-phones-tv-boxes/",
+   "published": "2026-12-26T10:50:55.000Z",
+   "severity": "normal",
+   "verified": true
+  },
   {
    "id": "na672124468",
    "kind": "news",
@@ -2074,358 +2228,6 @@
    "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
    "published": "2026-12-23T16:50:51.000Z",
    "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "ne893e1ee60",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "Fidelity becomes latest UK investment platform to report data breach",
-   "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
-   "published": "2026-12-23T16:30:00.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n3a0a8f3f7a",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-   "url": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-   "published": "2026-12-23T16:23:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "na81c93f7cf",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
-   "url": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
-   "published": "2026-12-23T16:12:58.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n280c9be813",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-   "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-   "published": "2026-12-23T16:09:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n5ee046d1d8",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "You could have over $400 in unused perks hiding in your subscriptions",
-   "url": "https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories",
-   "published": "2026-12-23T15:46:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "ndef381b684",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-   "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-   "published": "2026-12-23T15:43:25.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nd16b82a08f",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Iran’s strategy for a wider war and building economic resilience",
-   "url": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
-   "published": "2026-12-23T15:43:05.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nf53af1ab99",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-   "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-   "published": "2026-12-23T15:29:06.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n924d711ef7",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "Suspected scam compound boss extradited to US from Japan",
-   "url": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
-   "published": "2026-12-23T15:20:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n6b7f8817b7",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-   "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-   "published": "2026-12-23T15:18:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n881996770c",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss",
-   "published": "2026-12-23T15:03:08.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "ndf3144809d",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-   "published": "2026-12-23T15:00:10.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n8601db45fc",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
-   "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
-   "published": "2026-12-23T14:33:00.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "nc133b88069",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
-   "url": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
-   "published": "2026-12-23T14:25:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n80f2fbda8b",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jerusalem-daily-eisenkot-gifts-trump-olive-tree-made-from-gaza?traffic_source=rss",
-   "published": "2026-12-23T14:16:50.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "ned9668a7ca",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Xerox and Kodak shares are suddenly hot as cyberattacks fuel interest in paper and microfilm",
-   "url": "https://www.marketwatch.com/story/xerox-and-kodak-shares-are-suddenly-hot-as-cyberattacks-fuel-interest-in-paper-and-microfilm-835322d7?mod=mw_rss_topstories",
-   "published": "2026-12-23T14:04:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nb818d4dd14",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Game marketplace itch.io discloses data breach affecting early users",
-   "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-   "published": "2026-12-23T13:54:39.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n620cf2f4fd",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "‘Board of Peace’ accused of adopting Israeli position by Hamas",
-   "url": "https://www.aljazeera.com/news/2026/12/23/board-of-peace-accused-of-adopting-israeli-position-by-hamas?traffic_source=rss",
-   "published": "2026-12-23T13:53:39.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n3d71f1d338",
-   "kind": "news",
-   "group": "cyber",
-   "source": "SecurityWeek",
-   "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
-   "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
-   "published": "2026-12-23T13:49:52.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "na92122444f",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "French students from Jewish schools ‘volunteered at Israeli bases’",
-   "url": "https://www.aljazeera.com/news/2026/12/23/french-students-from-jewish-schools-volunteered-at-israeli-bases?traffic_source=rss",
-   "published": "2026-12-23T13:47:47.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n6295dc93b1",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
-   "published": "2026-12-23T13:27:48.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nc29c126588",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-   "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-23T13:25:05.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nd26e79071b",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "SOCRadar blog",
-   "title": "DigiCert Breach: QuickFetch Card Skimmer Found on Shopping Cart via OneLink",
-   "url": "https://socradar.io/blog/digicert-breach-quickfetch-card-skimmer/",
-   "published": "2026-12-23T13:10:35.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n09d44830e4",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-   "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-   "published": "2026-12-23T12:56:04.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nfd49c76cd3",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "SOCRadar blog",
-   "title": "CVE-2026-145459: Apple MobileBackup Zero-Day Exploited",
-   "url": "https://socradar.io/blog/cve-2026-145459-apple-mobilebackup-zero-day/",
-   "published": "2026-12-23T12:23:01.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n1062f69d9d",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "SOCRadar blog",
-   "title": "LeaderboardCoup Floods skills.sh With 10,000 Malicious AI Skills",
-   "url": "https://socradar.io/blog/leaderboardcoup-skills-sh-malicious-ai-agent-skills/",
-   "published": "2026-12-23T12:22:37.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n56c3806de4",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-   "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-   "published": "2026-12-23T12:16:48.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nf8548b41fb",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-   "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-   "published": "2026-12-23T12:09:21.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n9b0c765aee",
-   "kind": "news",
-   "group": "cyber",
-   "source": "SecurityWeek",
-   "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
-   "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
-   "published": "2026-12-23T11:49:58.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n08dce0da6b",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Why Helpdesk Verification Has to Work Both Ways",
-   "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
-   "published": "2026-12-23T11:43:04.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n519f96845a",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-   "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-   "published": "2026-12-23T11:41:17.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n6a2f2ad436",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Financial services giant Voya discloses data breach affecting advisors",
-   "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-   "published": "2026-12-23T10:40:05.000Z",
-   "severity": "high",
    "verified": true
   }
  ]
