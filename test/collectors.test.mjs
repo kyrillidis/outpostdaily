@@ -23,7 +23,7 @@ test('isoOr gives an ISO time, or the fallback for a missing or invalid date', (
 });
 
 // ---- the whole script, offline: a stubbed fetch answers each source ----
-function runBreaking({ tweets, rss, html }) {
+function runBreaking({ tweets, rss, html, blipbird = false, failed = false }) {
   const dir = mkdtempSync(join(tmpdir(), 'outpost-breaking-'));
   try {
     cpSync(join(REPO, 'src'), join(dir, 'src'), { recursive: true });
@@ -32,13 +32,21 @@ function runBreaking({ tweets, rss, html }) {
     const cfg = JSON.parse(readFileSync(join(REPO, 'config/breaking.json'), 'utf8'));
     cfg.x = { cyber: ['someone'] }; cfg.news = [{ name: 'Feed', group: 'cyber', url: 'https://feed.test/rss' }]; cfg.forums = [{ name: 'Forum', url: 'https://forum.test/' }];
     writeFileSync(join(dir, 'config/breaking.json'), JSON.stringify(cfg));
-    writeFileSync(join(dir, 'stub.mjs'), `const B = ${JSON.stringify({ tweets, rss, html })};
-globalThis.fetch = async (url) => { url = String(url);
-  if (url.includes('twitterapi.io')) return { ok: true, status: 200, json: async () => ({ tweets: B.tweets }) };
+    writeFileSync(join(dir, 'stub.mjs'), `const B = ${JSON.stringify({ tweets, rss, html, blipbird, failed })};
+globalThis.fetch = async (url, options) => { url = String(url);
+  if (url.includes('/twitter/tweet/advanced_search')) {
+    const u = new URL(url);
+    if (u.host !== (B.blipbird ? 'api.blipbird.com' : 'api.twitterapi.io') ||
+        options.headers['x-api-key'] !== (B.blipbird ? 'new' : 'test-only') ||
+        options.redirect !== 'error' || !u.searchParams.get('query').includes('from:someone')) {
+      throw new Error('unexpected source, key or query');
+    }
+    return { ok: true, status: 200, json: async () => ({ tweets: B.tweets, status: B.failed ? 'error' : 'success' }) };
+  }
   if (url.includes('feed.test')) return { ok: true, status: 200, text: async () => B.rss };
   if (url.includes('forum.test')) return { ok: true, status: 200, text: async () => B.html };
   return { ok: false, status: 404 }; };`);
-    execFileSync('node', ['--import', './stub.mjs', 'src/breaking.mjs'], { cwd: dir, stdio: 'pipe', env: { PATH: process.env.PATH, TWITTERAPI_KEY: 'test-only' } });
+    execFileSync('node', ['--import', './stub.mjs', 'src/breaking.mjs'], { cwd: dir, stdio: 'pipe', env: { PATH: process.env.PATH, TWITTERAPI_KEY: 'test-only', BLIPBIRD_API_KEY: blipbird ? ' new ' : ' ' } });
     return JSON.parse(readFileSync(join(dir, 'data/breaking.json'), 'utf8'));
   } finally { rmSync(dir, { recursive: true, force: true }); }
 }
@@ -62,4 +70,17 @@ test('malformed posts, entries and links are skipped one by one; the good ones i
   assert.equal(by('news').length, 1, 'the entry with a good date survives; the one with a bad date is skipped');
   assert.equal(by('forum').length, 2);
   assert.deepEqual(out.health.filter((h) => !h.ok), [], 'no source is reported failed because of one bad item');
+});
+
+test('the selected paid X source keeps group names and does not turn failed reads into empty success', () => {
+  const opts = {
+    blipbird: true, rss: '<rss><channel/></rss>', html: '',
+    tweets: [{ id: '90', text: 'Sample post for the breaking news feed', author: { userName: 'someone' } }],
+  };
+  const ok = runBreaking(opts);
+  assert.equal(ok.items.find((item) => item.id === 'x90').source, '@someone');
+  assert.equal(ok.health.find((h) => h.name === 'X cyber').host, 'api.blipbird.com');
+  const bad = runBreaking({ ...opts, failed: true });
+  assert.equal(bad.health.find((h) => h.name === 'X cyber').ok, false);
+  assert.equal(bad.items.some((item) => item.id === 'x90'), false);
 });

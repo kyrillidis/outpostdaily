@@ -1,5 +1,5 @@
 // Breaking-news collector, run every 5 minutes by .github/workflows/breaking.yml.
-// Reads fast sources (X via twitterapi.io, security RSS, public forum listings),
+// Reads fast sources (X search, security RSS, public forum listings),
 // keeps a rolling 72-hour window in data/breaking.json and exits 0 whether or not anything changed.
 // Forum entries are published as UNVERIFIED claims: headline + link only, never leaked data.
 import { fileURLToPath } from 'node:url';
@@ -43,10 +43,12 @@ function photoOf(t, depth = 0) {
   return '';
 }
 
-// ---------- X through twitterapi.io: one search call per group returns only tweets newer than the last run ----------
+// ---------- X: one search per group, with an overlap for late arrivals ----------
 async function pullX() {
-  const key = process.env.TWITTERAPI_KEY;
-  if (!key) { health.push({ name: 'X (twitterapi.io)', ok: false, error: 'TWITTERAPI_KEY not set' }); return; }
+  const blipbirdKey = process.env.BLIPBIRD_API_KEY?.trim();
+  const key = blipbirdKey || process.env.TWITTERAPI_KEY;
+  if (!key) { health.push({ name: 'X (search)', ok: false, error: 'No X search key set' }); return; }
+  const host = blipbirdKey ? 'api.blipbird.com' : 'api.twitterapi.io';
   const back = Number(process.env.BACKFILL_HOURS) || 0; // manual runs can re-read recent posts to fill in pictures
   const since = Math.floor((back ? now - back * 3600e3 : prev.updated ? Date.parse(prev.updated) - 10 * 60e3 : now - 6 * 3600e3) / 1000);
   let first = true;
@@ -55,9 +57,11 @@ async function pullX() {
     first = false;
     const query = `(${handles.map((h) => 'from:' + h).join(' OR ')}) since_time:${since} -filter:replies -filter:retweets`;
     try {
-      const res = await fetch('https://api.twitterapi.io/twitter/tweet/advanced_search?' + new URLSearchParams({ query, queryType: 'Latest' }), { headers: { 'x-api-key': key, 'user-agent': UA }, signal: AbortSignal.timeout(25000) });
+      const res = await fetch(`https://${host}/twitter/tweet/advanced_search?` + new URLSearchParams({ query, queryType: 'Latest' }), { redirect: 'error', headers: { 'x-api-key': key, 'user-agent': UA }, signal: AbortSignal.timeout(25000) });
       if (!res.ok) throw new Error('HTTP ' + res.status);
-      const tweets = (await res.json()).tweets ?? [];
+      const page = await res.json();
+      if (page?.status === 'error' || !Array.isArray(page?.tweets)) throw new Error('Invalid X search response');
+      const tweets = page.tweets;
       for (const t of tweets) {
        try { // one malformed post must not lose the rest of the group
         const text = strip(t.text);
@@ -68,8 +72,8 @@ async function pullX() {
         found.push({ id: 'x' + t.id, kind: 'x', group, source: '@' + handle, title: cut(text, 240), url: `https://x.com/${handle}/status/${t.id}`, published: isoOr(t.createdAt, new Date(now).toISOString()), severity: sevOf(text, group), verified: false, ...(img && { img }) });
        } catch (e) { console.warn('x: skipped one post:', String(e.message).slice(0, 80)); }
       }
-      health.push({ name: `X ${group}`, ok: true, n: tweets.length });
-    } catch (e) { health.push({ name: `X ${group}`, ok: false, error: String(e.message).slice(0, 80) }); }
+      health.push({ name: `X ${group}`, host, ok: true, n: tweets.length });
+    } catch (e) { health.push({ name: `X ${group}`, host, ok: false, error: String(e.message).slice(0, 80) }); }
   }
 }
 
