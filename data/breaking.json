@@ -1,15 +1,10 @@
 {
- "updated": "2026-12-27T16:35:39.807Z",
+ "updated": "2026-12-27T20:58:08.860Z",
  "health": [
-  {
-   "name": "X cyber",
-   "ok": false,
-   "error": "HTTP 410"
-  },
   {
    "name": "BleepingComputer",
    "ok": true,
-   "n": 1
+   "n": 2
   },
   {
    "name": "CISA Advisories",
@@ -17,27 +12,32 @@
    "n": 0
   },
   {
+   "name": "X cyber",
+   "ok": false,
+   "error": "HTTP 410"
+  },
+  {
    "name": "MarketWatch",
    "ok": true,
-   "n": 7
+   "n": 6
   },
   {
-   "name": "BBC World",
-   "ok": true,
-   "n": 3
-  },
-  {
-   "name": "Al Jazeera",
-   "ok": true,
-   "n": 7
-  },
-  {
-   "name": "Krebs on Security",
+   "name": "The DFIR Report",
    "ok": true,
    "n": 0
   },
   {
-   "name": "The DFIR Report",
+   "name": "BBC World",
+   "ok": true,
+   "n": 2
+  },
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "n": 8
+  },
+  {
+   "name": "Krebs on Security",
    "ok": true,
    "n": 0
   },
@@ -47,17 +47,12 @@
    "n": 0
   },
   {
-   "name": "The Hacker News",
-   "ok": true,
-   "n": 0
-  },
-  {
    "name": "Hackread",
    "ok": true,
    "n": 0
   },
   {
-   "name": "SecurityWeek",
+   "name": "The Hacker News",
    "ok": true,
    "n": 0
   },
@@ -67,14 +62,19 @@
    "n": 0
   },
   {
+   "name": "Security Affairs",
+   "ok": true,
+   "n": 3
+  },
+  {
    "name": "Dark Reading",
    "ok": true,
    "n": 0
   },
   {
-   "name": "Security Affairs",
+   "name": "SecurityWeek",
    "ok": true,
-   "n": 1
+   "n": 0
   },
   {
    "name": "DarkForums",
@@ -119,6 +119,138 @@
  ],
  "items": [
   {
+   "id": "n6c783cdc58",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+   "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+   "published": "2026-12-27T20:37:26.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n43e8a47252",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
+   "published": "2026-12-27T19:27:35.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n06ca00286c",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Security Affairs",
+   "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 14",
+   "url": "https://securityaffairs.com/206653/ai/security-affairs-ai-cybersecurity-newsletter-round-14.html",
+   "published": "2026-12-27T19:12:45.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n8017b1d658",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+   "url": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+   "published": "2026-12-27T18:29:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n33c7c68157",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+   "published": "2026-12-27T18:04:36.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n213c9ae9c0",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Wartime budget leaves Iranian workers facing runaway inflation",
+   "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
+   "published": "2026-12-27T17:54:48.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n96939b6b73",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Security Affairs",
+   "title": "Russia Suspected of GPS Spoofing Against Thousands of British Flights",
+   "url": "https://securityaffairs.com/206627/cyber-warfare-2/russia-suspected-of-gps-spoofing-against-thousands-of-british-flights.html",
+   "published": "2026-12-27T17:24:59.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n9a8b624de1",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+   "published": "2026-12-27T16:45:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n7159ae83f9",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "published": "2026-12-27T16:40:59.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n49eca4351e",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss",
+   "published": "2026-12-27T16:36:01.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n135d944200",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Gaza’s displaced children share their wishes for 2027",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
+   "published": "2026-12-27T16:31:03.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n72e809ec7e",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Russian attacks kill at least 13 across Ukraine",
+   "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+   "published": "2026-12-27T16:30:35.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
    "id": "n6d8f48c8eb",
    "kind": "news",
    "group": "markets",
@@ -138,6 +270,17 @@
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
    "published": "2026-12-27T16:17:30.000Z",
    "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nca0ddd28bd",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Security Affairs",
+   "title": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 128",
+   "url": "https://securityaffairs.com/206609/breaking-news/security-affairs-malware-newsletter-round-128.html",
+   "published": "2026-12-27T16:17:04.000Z",
+   "severity": "normal",
    "verified": true
   },
   {
@@ -1710,193 +1853,6 @@
    "title": "Libya’s eastern commander hands military command to son in succession move",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
    "published": "2026-12-24T23:28:18.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n68485125a5",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-   "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-24T20:56:02.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "nffab61f442",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Singapore healthcare data breach impacts 1.1 million people",
-   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-   "published": "2026-12-24T20:35:45.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n437d1477ae",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-   "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-   "published": "2026-12-24T20:30:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n0d28485636",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
-   "published": "2026-12-24T20:19:29.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n2395f1777a",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-   "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "published": "2026-12-24T20:00:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n21948a84fc",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Drone strikes hit vehicles in former Kataib Hezbollah stronghold in Iraq",
-   "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
-   "published": "2026-12-24T19:36:19.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n308684d3e5",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Three killed, several injured in Damascus taxi explosion",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
-   "published": "2026-12-24T19:28:18.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "ndc32d790f8",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "Demand for cash jumps in Canada after cyber-attack warning",
-   "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-24T19:16:27.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "na4706cb61c",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-   "url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
-   "published": "2026-12-24T19:08:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "ncb0da918fb",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
-   "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
-   "published": "2026-12-24T18:38:02.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nf3323d96a5",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond",
-   "url": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
-   "published": "2026-12-24T18:33:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n9c639e95d2",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
-   "url": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
-   "published": "2026-12-24T18:24:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nf5568d3fdd",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-   "url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
-   "published": "2026-12-24T18:00:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nb6cf2d489b",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
-   "url": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories",
-   "published": "2026-12-24T17:59:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "ncf39324faf",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Security Affairs",
-   "title": "KFC Japan Data Breach May Expose Personal Information of 17.45 Million Users",
-   "url": "https://securityaffairs.com/206366/uncategorized/kfc-japan-data-breach-may-expose-personal-information-of-17-45-million-users.html",
-   "published": "2026-12-24T17:54:34.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "nc30ee9c7f2",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Yemen’s children take on the burden of feeding families as war rages",
-   "url": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
-   "published": "2026-12-24T17:38:04.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n4fcc0b4fcb",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Can India challenge China’s manufacturing dominance?",
-   "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
-   "published": "2026-12-24T17:00:00.000Z",
    "severity": "normal",
    "verified": true
   }
