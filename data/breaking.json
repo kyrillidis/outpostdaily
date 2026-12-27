@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-27T02:54:00.114Z",
+ "updated": "2026-12-27T09:36:02.568Z",
  "health": [
   {
-   "name": "BleepingComputer",
+   "name": "CISA Advisories",
    "ok": true,
    "n": 0
   },
   {
-   "name": "CISA Advisories",
+   "name": "BleepingComputer",
    "ok": true,
    "n": 0
   },
@@ -17,17 +17,22 @@
    "error": "HTTP 410"
   },
   {
-   "name": "The Record",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "The Hacker News",
-   "ok": true,
-   "n": 0
-  },
-  {
    "name": "MarketWatch",
+   "ok": true,
+   "n": 1
+  },
+  {
+   "name": "Krebs on Security",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "n": 4
+  },
+  {
+   "name": "The Record",
    "ok": true,
    "n": 0
   },
@@ -37,32 +42,17 @@
    "n": 0
   },
   {
-   "name": "Al Jazeera",
-   "ok": true,
-   "n": 10
-  },
-  {
    "name": "Hackread",
    "ok": true,
-   "n": 0
-  },
-  {
-   "name": "Krebs on Security",
-   "ok": true,
-   "n": 0
+   "n": 1
   },
   {
    "name": "BBC World",
    "ok": true,
-   "n": 2
+   "n": 4
   },
   {
-   "name": "SecurityWeek",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "Daily Dark Web",
+   "name": "The Hacker News",
    "ok": true,
    "n": 0
   },
@@ -72,9 +62,14 @@
    "n": 0
   },
   {
-   "name": "DarkForums",
+   "name": "Daily Dark Web",
    "ok": true,
-   "n": 7
+   "n": 0
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": true,
+   "n": 0
   },
   {
    "name": "Security Affairs",
@@ -82,12 +77,17 @@
    "n": 1
   },
   {
-   "name": "SOCRadar blog",
+   "name": "BreachForums",
    "ok": true,
    "n": 0
   },
   {
-   "name": "BreachForums",
+   "name": "DarkForums",
+   "ok": true,
+   "n": 7
+  },
+  {
+   "name": "SOCRadar blog",
    "ok": true,
    "n": 0
   },
@@ -118,6 +118,105 @@
   }
  ],
  "items": [
+  {
+   "id": "n93800858d2",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-27T08:33:11.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "na70cc20554",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Hackread",
+   "title": "Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography",
+   "url": "https://hackread.com/cryptography-consulting-releases-guide-to-help-organizations-migrate-to-post-quantum-cryptography/",
+   "published": "2026-12-27T08:30:53.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n7599b10f2e",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
+   "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
+   "published": "2026-12-27T08:23:42.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n6b522b85e0",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Security Affairs",
+   "title": "Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage",
+   "url": "https://securityaffairs.com/206556/ai/orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html",
+   "published": "2026-12-27T08:21:10.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "na91f3fcba8",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-27T07:26:19.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n6fb8eee961",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "One killed as two trains collide in northern Egypt",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss",
+   "published": "2026-12-27T06:59:13.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n2d6897c799",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Dr Hussam Abu Safia is the living, tortured symbol of Israeli medicide",
+   "url": "https://www.aljazeera.com/opinions/2026/12/27/dr-hussam-abu-safia-is-the-living-tortured-symbol-of-israeli-medicide?traffic_source=rss",
+   "published": "2026-12-27T06:58:06.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n9805718d0a",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "published": "2026-12-27T06:27:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n4970975752",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Israel releases footage of deadly airstrike in southern Syria",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+   "published": "2026-12-27T04:11:01.000Z",
+   "severity": "high",
+   "verified": true
+  },
   {
    "id": "fcbed596190",
    "kind": "forum",
@@ -1953,149 +2052,6 @@
    "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
    "published": "2026-12-24T09:49:51.000Z",
    "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "nf9723d4f52",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
-   "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
-   "published": "2026-12-24T09:30:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n5d6d007f96",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-   "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-   "published": "2026-12-24T09:24:19.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nd888781c5a",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-   "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-   "published": "2026-12-24T09:24:16.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nc4af3c96e2",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-   "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-24T07:48:00.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "ne1c3c650b2",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Why I find little comfort in the Christmas truce in Ukraine",
-   "url": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
-   "published": "2026-12-24T06:46:27.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n380b317eaf",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-   "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-   "published": "2026-12-24T06:32:03.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nc0a2d4aeab",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "‘He wants to tell stories again’: How reading sessions help Gaza children",
-   "url": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
-   "published": "2026-12-24T06:29:52.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nff47f520d7",
-   "kind": "news",
-   "group": "cyber",
-   "source": "SecurityWeek",
-   "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
-   "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
-   "published": "2026-12-24T06:29:15.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n0130ec2ebc",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Hackread",
-   "title": "Akamai Mitigated Over 1,000 DDoS Attacks on Rockstar Games Since August",
-   "url": "https://hackread.com/akamai-mitigated-ddos-attacks-rockstar-games/",
-   "published": "2026-12-24T06:20:20.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nc3b19866b4",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-   "published": "2026-12-24T05:48:28.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "na3fd1884a1",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-   "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
-   "published": "2026-12-24T05:45:04.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n25128d90dc",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
-   "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
-   "published": "2026-12-24T04:36:40.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n1ec61986fb",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-   "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-24T03:20:17.000Z",
-   "severity": "normal",
    "verified": true
   }
  ]
