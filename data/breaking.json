@@ -1,23 +1,13 @@
 {
- "updated": "2026-12-28T00:37:58.380Z",
+ "updated": "2026-12-28T07:21:57.839Z",
  "health": [
-  {
-   "name": "BleepingComputer",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "CISA Advisories",
-   "ok": true,
-   "n": 0
-  },
   {
    "name": "X cyber",
    "ok": false,
    "error": "HTTP 410"
   },
   {
-   "name": "The Record",
+   "name": "Krebs on Security",
    "ok": true,
    "n": 0
   },
@@ -27,17 +17,27 @@
    "n": 0
   },
   {
-   "name": "MarketWatch",
-   "ok": true,
-   "n": 4
-  },
-  {
-   "name": "The Hacker News",
+   "name": "BleepingComputer",
    "ok": true,
    "n": 0
   },
   {
-   "name": "SecurityWeek",
+   "name": "The Record",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "BBC World",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "n": 3
+  },
+  {
+   "name": "MarketWatch",
    "ok": true,
    "n": 0
   },
@@ -47,22 +47,37 @@
    "n": 0
   },
   {
-   "name": "Krebs on Security",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "Al Jazeera",
+   "name": "The Hacker News",
    "ok": true,
    "n": 5
   },
   {
-   "name": "BBC World",
+   "name": "Dark Reading",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "SecurityWeek",
    "ok": true,
    "n": 1
   },
   {
+   "name": "CISA Advisories",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "DarkForums",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
    "name": "Daily Dark Web",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "name": "Security Affairs",
    "ok": true,
    "n": 0
   },
@@ -72,29 +87,14 @@
    "n": 0
   },
   {
-   "name": "Dark Reading",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "DarkForums",
-   "ok": true,
-   "n": 7
-  },
-  {
-   "name": "Security Affairs",
-   "ok": true,
-   "n": 2
+   "name": "X redteam",
+   "ok": false,
+   "error": "HTTP 410"
   },
   {
    "name": "SOCRadar blog",
    "ok": true,
    "n": 0
-  },
-  {
-   "name": "X redteam",
-   "ok": false,
-   "error": "HTTP 410"
   },
   {
    "name": "X blueteam",
@@ -118,6 +118,105 @@
   }
  ],
  "items": [
+  {
+   "id": "nebbd21dbb8",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+   "published": "2026-12-28T05:46:55.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n92107bb764",
+   "kind": "news",
+   "group": "cyber",
+   "source": "SecurityWeek",
+   "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+   "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+   "published": "2026-12-28T05:41:08.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nb8ecf05da1",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "published": "2026-12-28T04:34:56.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n28c1c0e386",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+   "published": "2026-12-28T04:16:20.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nba2a2124df",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
+   "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
+   "published": "2026-12-28T03:55:21.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ne0e651f89c",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+   "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+   "published": "2026-12-28T03:49:24.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n1535b36aa7",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "published": "2026-12-28T03:04:29.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nb4b013de13",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Three explosions in Beirut’s southern suburbs",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
+   "published": "2026-12-28T02:16:37.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n56bcb54e01",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "China’s economy is entering 2027 burdened by consumers who won’t spend",
+   "url": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
+   "published": "2026-12-28T02:04:35.000Z",
+   "severity": "normal",
+   "verified": true
+  },
   {
    "id": "na84f35ba83",
    "kind": "news",
@@ -1766,127 +1865,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
    "published": "2026-12-25T08:54:51.000Z",
    "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n8170c9f858",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
-   "url": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
-   "published": "2026-12-25T06:47:54.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nb22756cb77",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Iraq’s prime minister says army to be deployed across country",
-   "url": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss",
-   "published": "2026-12-25T06:40:04.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n352d4106f9",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-   "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-   "published": "2026-12-25T06:09:38.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "nc0e457e9ca",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-25T05:56:40.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n0c9da7e26d",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "A Ukrainian soldier prays for peace on Christmas",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
-   "published": "2026-12-25T05:47:58.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "ned64ef5091",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-   "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-   "published": "2026-12-25T05:46:28.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n9f564cc6e6",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
-   "url": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
-   "published": "2026-12-25T05:28:55.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "ne4307a068a",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
-   "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
-   "published": "2026-12-25T04:52:42.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n0cb452a4c3",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
-   "published": "2026-12-25T03:58:01.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n11575e2c91",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
-   "url": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
-   "published": "2026-12-25T03:07:41.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n631df2b3d8",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Security Affairs",
-   "title": "Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People",
-   "url": "https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html",
-   "published": "2026-12-25T01:45:20.000Z",
-   "severity": "high",
    "verified": true
   }
  ]
