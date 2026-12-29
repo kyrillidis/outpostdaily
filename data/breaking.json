@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:47:53.763Z",
+ "updated": "2026-12-29T22:27:32.617Z",
  "health": [
   {
    "name": "CISA Advisories",
@@ -7,9 +7,9 @@
    "n": 0
   },
   {
-   "name": "MarketWatch",
+   "name": "BleepingComputer",
    "ok": true,
-   "n": 10
+   "n": 3
   },
   {
    "name": "Krebs on Security",
@@ -17,14 +17,14 @@
    "n": 0
   },
   {
-   "name": "BBC World",
-   "ok": true,
-   "n": 3
+   "name": "X cyber",
+   "ok": false,
+   "error": "HTTP 410"
   },
   {
-   "name": "Al Jazeera",
+   "name": "The Record",
    "ok": true,
-   "n": 9
+   "n": 3
   },
   {
    "name": "The DFIR Report",
@@ -32,39 +32,34 @@
    "n": 0
   },
   {
-   "name": "The Record",
+   "name": "MarketWatch",
    "ok": true,
-   "n": 4
-  },
-  {
-   "name": "X cyber",
-   "ok": false,
-   "error": "HTTP 410"
-  },
-  {
-   "name": "BleepingComputer",
-   "ok": true,
-   "n": 5
-  },
-  {
-   "name": "Hackread",
-   "ok": true,
-   "n": 0
+   "n": 9
   },
   {
    "name": "The Hacker News",
    "ok": true,
-   "n": 7
+   "n": 0
   },
   {
-   "name": "SecurityWeek",
+   "name": "BBC World",
    "ok": true,
-   "n": 3
+   "n": 2
+  },
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "n": 8
+  },
+  {
+   "name": "Hackread",
+   "ok": true,
+   "n": 1
   },
   {
    "name": "Dark Reading",
    "ok": true,
-   "n": 2
+   "n": 0
   },
   {
    "name": "Daily Dark Web",
@@ -74,7 +69,12 @@
   {
    "name": "Security Affairs",
    "ok": true,
-   "n": 0
+   "n": 2
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": true,
+   "n": 1
   },
   {
    "name": "DarkForums",
@@ -89,7 +89,7 @@
   {
    "name": "SOCRadar blog",
    "ok": true,
-   "n": 4
+   "n": 0
   },
   {
    "name": "X redteam",
@@ -118,6 +118,270 @@
   }
  ],
  "items": [
+  {
+   "id": "n7b9bc3e3f4",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+   "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+   "published": "2026-12-29T21:44:57.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nfd4159123c",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Hezbollah supporters block Beirut roads over push to disarm group",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
+   "published": "2026-12-29T21:39:58.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nad6bf095d5",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+   "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-29T21:34:32.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n0a99f45f02",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Record",
+   "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+   "url": "https://therecord.media/wyoming-state-government-cyberattacks",
+   "published": "2026-12-29T21:19:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n39663d5b10",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+   "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+   "published": "2026-12-29T21:12:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nfe2a4ccb3f",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Security Affairs",
+   "title": "Hackers Breach Google Testing Environment and Steal Gemini Code",
+   "url": "https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html",
+   "published": "2026-12-29T21:11:23.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n9097b8cb49",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Why has Trump attacked Cuba now?",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
+   "published": "2026-12-29T20:42:46.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n4e92cce808",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2026-12-29T20:40:58.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nd93ab8ba10",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "published": "2026-12-29T20:36:45.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n861c9b9053",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "‘Hands off Cuba’: Protests continue over US air strikes",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
+   "published": "2026-12-29T20:01:36.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nf76e93c3eb",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "MSF suspends South Sudan clinics after staff attacks",
+   "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
+   "published": "2026-12-29T20:01:23.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n748fd4c248",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Record",
+   "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+   "url": "https://therecord.media/playstation-privacy-policy-ai",
+   "published": "2026-12-29T19:45:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n26f6f61eea",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "published": "2026-12-29T19:17:32.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nff3fec45a2",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "UN Security Council members spar over US strike on Cuba, international law",
+   "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+   "published": "2026-12-29T19:15:05.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n8a10b02226",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Israel joining UNICEF board despite killing over 20,000 children",
+   "url": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss",
+   "published": "2026-12-29T19:13:28.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n31b7bb6361",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
+   "published": "2026-12-29T18:52:52.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nc897bc79aa",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+   "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+   "published": "2026-12-29T18:43:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n5b7c296030",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Security Affairs",
+   "title": "Dutch Banks Face Cyber Threats as Customers Lose Online Access",
+   "url": "https://securityaffairs.com/206840/security/dutch-banks-face-cyber-threats-as-customers-lose-online-access.html",
+   "published": "2026-12-29T18:32:59.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nbf2cd7d082",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
+   "url": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
+   "published": "2026-12-29T18:05:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nb5a4fe0dc4",
+   "kind": "news",
+   "group": "cyber",
+   "source": "SecurityWeek",
+   "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+   "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+   "published": "2026-12-29T17:58:28.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n28d25b5b29",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
+   "url": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
+   "published": "2026-12-29T17:52:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n8ee65c6c45",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
+   "url": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
+   "published": "2026-12-29T17:26:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n98f3338115",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Hackread",
+   "title": "The Best Cloud Container Runtime Protection Tools (and How Each Responds to Threats)",
+   "url": "https://hackread.com/best-cloud-container-runtime-protection-threats/",
+   "published": "2026-12-29T17:22:11.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nf6d0bd6af9",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Record",
+   "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+   "url": "https://therecord.media/starlink-hack-vienna-students",
+   "published": "2026-12-29T16:45:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
   {
    "id": "n8a7e9ccbbf",
    "kind": "news",
@@ -2129,215 +2393,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&amp;at_campaign=rss",
    "published": "2026-12-26T23:19:31.000Z",
    "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n27d5609df9",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Halal butchery in France faces online Islamophobic attacks",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
-   "published": "2026-12-26T21:44:53.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n25ea0df04d",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-26T21:38:10.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n0233191550",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
-   "published": "2026-12-26T21:37:24.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nb87fb1f275",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Poland and Finland report new Russian military airspace violations",
-   "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
-   "published": "2026-12-26T21:25:48.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "ne7622979c9",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
-   "published": "2026-12-26T20:22:46.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nd03fdc5c99",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-   "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-   "published": "2026-12-26T19:58:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n2afc317a85",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
-   "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
-   "published": "2026-12-26T19:31:34.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n2031527f4f",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "published": "2026-12-26T19:15:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n264e820c38",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Can the US block China’s access to AI chips?",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-   "published": "2026-12-26T19:04:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "ndbad0c9491",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-   "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-26T19:03:59.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n914a6acc6f",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-   "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
-   "published": "2026-12-26T18:44:12.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nf0c5592b8e",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-   "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-   "published": "2026-12-26T18:30:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n7cf14db769",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-   "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-26T18:27:47.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n3f52678ee1",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-   "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-   "published": "2026-12-26T18:12:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "ne14bc026d0",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Security Affairs",
-   "title": "Linux TCP Exploit Chains Two Old Kernel Bugs to Gain Remote Root Access",
-   "url": "https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html",
-   "published": "2026-12-26T18:02:12.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n6b7f8817b7",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-   "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-   "published": "2026-12-26T17:56:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nb4aae85d55",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
-   "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
-   "published": "2026-12-26T17:54:47.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "nb09d9e1e31",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-   "published": "2026-12-26T16:55:29.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nada30f1d43",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-   "published": "2026-12-26T16:49:38.000Z",
-   "severity": "high",
    "verified": true
   }
  ]
