@@ -1,215 +1,339 @@
 {
  "date": "2026-12-29",
  "edition": 288,
- "compiled": "2026-12-29T11:53:03.618Z",
+ "compiled": "2026-12-29T19:27:21.444Z",
  "model": "gpt-6-luna",
  "items": [
   {
-   "id": "e710ebdcd3",
+   "id": "3cefd144de",
    "section": "cyber",
    "source": "BleepingComputer",
    "weight": 0.6,
-   "title": "Microsoft Defender fails to block malicious sites on iPhones",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-   "snippet": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
-   "published": "2026-12-29T10:56:50.000Z",
-   "also": [],
-   "score": 1.58,
-   "image": "/img/news/e710ebdcd3.webp",
+   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+   "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+   "snippet": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+   "published": "2026-12-29T15:00:16.000Z",
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+    }
+   ],
+   "score": 1.86,
+   "image": "/img/news/3cefd144de.webp",
    "t": "2026-12-29",
-   "summary": "Microsoft says iPhone users on iOS 27 can still open malicious sites blocked by IT teams through Defender for Endpoint Web Protection.",
-   "why": "Test whether iPhone web protection blocks the sites your organization intends to restrict.",
+   "summary": "Google says an attacker breached a cloud testing environment and stole code from two Gemini AI models.",
+   "why": "Review access controls and monitoring for cloud testing environments.",
    "tags": [
-    "iPhone",
-    "Defender"
+    "Google",
+    "Gemini",
+    "cloud testing"
    ],
    "ai": true
   },
   {
-   "id": "1f8a48d3ab",
-   "section": "cyber",
-   "source": "BleepingComputer",
-   "weight": 0.6,
-   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-   "snippet": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
-   "published": "2026-12-29T09:16:32.000Z",
-   "also": [],
-   "score": 1.55,
-   "image": "/img/news/1f8a48d3ab.webp",
-   "t": "2026-12-29",
-   "summary": "CISA confirms attackers are exploiting a patched SonicWall authentication bypass flaw and ordered federal agencies to secure their systems by Thursday.",
-   "why": "Check SonicWall systems for the flaw and apply the available patch.",
-   "tags": [
-    "SonicWall",
-    "authentication bypass"
-   ],
-   "ai": true
-  },
-  {
-   "id": "524da6f3b0",
-   "section": "cyber",
-   "source": "BleepingComputer",
-   "weight": 0.6,
-   "title": "Citrix discloses breach, urges customers to rotate credentials",
-   "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-   "snippet": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
-   "published": "2026-12-29T08:14:58.000Z",
-   "also": [],
-   "score": 1.52,
-   "image": "/img/news/524da6f3b0.webp",
-   "t": "2026-12-29",
-   "summary": "Citrix warned that attackers who breached its Endpoint Management cloud service stole sensitive data, including credentials and API keys.",
-   "why": "Rotate affected credentials and API keys, as Citrix urges customers.",
-   "tags": [
-    "Citrix",
-    "credentials"
-   ],
-   "ai": true
-  },
-  {
-   "id": "151ac202b4",
-   "section": "cyber",
-   "source": "SecurityWeek",
-   "weight": 0.5,
-   "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-   "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
-   "snippet": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
-   "published": "2026-12-29T10:50:00.000Z",
-   "also": [],
-   "score": 1.48,
-   "t": "2026-12-29",
-   "summary": "SecurityWeek reports that an attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service and stole customer data.",
-   "why": "Review exposure to the Apache Axis flaw and protect related customer data.",
-   "tags": [
-    "Apache Axis",
-    "Citrix"
-   ],
-   "ai": true
-  },
-  {
-   "id": "935949db59",
-   "section": "cyber",
-   "source": "SecurityWeek",
-   "weight": 0.5,
-   "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-   "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
-   "snippet": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek .",
-   "published": "2026-12-29T10:25:43.000Z",
-   "also": [],
-   "score": 1.47,
-   "image": "/img/news/935949db59.webp",
-   "t": "2026-12-29",
-   "summary": "Halo has patched hosted instances, while threat actors are targeting self-hosted HaloPSA deployments.",
-   "why": "Check self-hosted HaloPSA deployments for the patch.",
-   "tags": [
-    "HaloPSA",
-    "self-hosted"
-   ],
-   "ai": true
-  },
-  {
-   "id": "365b839985",
-   "section": "cyber",
-   "source": "SecurityWeek",
-   "weight": 0.5,
-   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-   "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-   "snippet": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek .",
-   "published": "2026-12-29T08:42:00.000Z",
-   "also": [],
-   "score": 1.43,
-   "image": "/img/news/365b839985.webp",
-   "t": "2026-12-29",
-   "summary": "PaperCut fixed seven flaws and warns attackers chained up to four to achieve remote code execution.",
-   "why": "Apply PaperCut fixes and review systems for exposure to the exploited flaws.",
-   "tags": [
-    "PaperCut",
-    "remote code execution"
-   ],
-   "ai": true
-  },
-  {
-   "id": "4d9908f3ea",
-   "section": "cyber",
-   "source": "SecurityWeek",
-   "weight": 0.5,
-   "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
-   "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
-   "snippet": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek .",
-   "published": "2026-12-29T08:22:46.000Z",
-   "also": [],
-   "score": 1.43,
-   "image": "/img/news/4d9908f3ea.webp",
-   "t": "2026-12-29",
-   "summary": "Phoenix Contact took IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack.",
-   "why": "Review incident response plans for data theft and possible ransomware activity.",
-   "tags": [
-    "IT systems",
-    "ransomware"
-   ],
-   "ai": true
-  },
-  {
-   "id": "10b019e789",
-   "section": "cyber",
-   "source": "The Hacker News",
-   "weight": 0.5,
-   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-   "snippet": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command",
-   "published": "2026-12-29T07:50:25.000Z",
-   "also": [],
-   "score": 1.42,
-   "image": "/img/news/10b019e789.webp",
-   "t": "2026-12-29",
-   "summary": "The Hacker News reports active exploitation of a maximum-severity flaw in the ByteDance UI-TARS AI agent; three npm packages remain unpatched.",
-   "why": "Check whether your projects use the affected npm packages and follow patch availability.",
-   "tags": [
-    "UI-TARS",
-    "npm"
-   ],
-   "ai": true
-  },
-  {
-   "id": "5380067701",
+   "id": "d93225689c",
    "section": "cyber",
    "source": "CISA Advisories",
    "weight": 0.9,
-   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-   "snippet": "<p class=\"text-align-justify\">CISA has added three new vulnerabilities to its&nbsp;<a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\">Known Exploited Vulnerabilities (KEV) Catalog</a>, based on evidence of active exploitation.</p> <ul type=\"disc\"> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-20",
-   "published": "2026-12-28T12:00:00.000Z",
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "snippet": "<div class=\"OutlineElement Ltr SCXW227576086 BCX8\"> <p>CISA has added four new vulnerabilities to its <a class=\"Hyperlink SCXW227576086 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of activ",
+   "published": "2026-12-29T12:00:00.000Z",
    "also": [],
-   "score": 1.4,
-   "t": "2026-12-28",
-   "summary": "CISA added three vulnerabilities to its Known Exploited Vulnerabilities Catalog, citing evidence of active exploitation.",
-   "why": "Check whether affected products are present and prioritize remediation.",
+   "score": 1.74,
+   "t": "2026-12-29",
+   "summary": "CISA added four vulnerabilities to its Known Exploited Vulnerabilities Catalog.",
+   "why": "Check affected systems against the catalog and prioritize remediation.",
    "tags": [
     "CISA",
     "vulnerabilities",
-    "active exploitation"
+    "catalog"
    ],
    "ai": true
   },
   {
-   "id": "e81137fbc7",
+   "id": "26f6f61eea",
    "section": "cyber",
-   "source": "The Hacker News",
-   "weight": 0.5,
-   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-   "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-   "snippet": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company sa",
-   "published": "2026-12-29T04:18:04.000Z",
+   "source": "BleepingComputer",
+   "weight": 0.6,
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "snippet": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+   "published": "2026-12-29T19:17:32.000Z",
    "also": [],
-   "score": 1.34,
-   "image": "/img/news/e81137fbc7.webp",
+   "score": 1.6,
+   "image": "/img/news/26f6f61eea.webp",
    "t": "2026-12-29",
-   "summary": "Halo says it has observed limited exploitation of a newly disclosed critical flaw on unpatched self-hosted HaloPSA servers.",
-   "why": "Identify unpatched self-hosted HaloPSA servers and apply Halo’s fix.",
+   "summary": "Attackers are exploiting a critical UI-TARS vulnerability to execute commands without authentication.",
+   "why": "Check for UI-TARS exposure and apply available mitigations.",
    "tags": [
-    "HaloPSA",
-    "zero-day"
+    "UI-TARS",
+    "RCE",
+    "authentication"
+   ],
+   "ai": true
+  },
+  {
+   "id": "739dd3f235",
+   "section": "cyber",
+   "source": "BleepingComputer",
+   "weight": 0.6,
+   "title": "Wyoming declares state of emergency after flood of cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+   "snippet": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+   "published": "2026-12-29T16:32:43.000Z",
+   "also": [],
+   "score": 1.54,
+   "image": "/img/news/739dd3f235.webp",
+   "t": "2026-12-29",
+   "summary": "Wyoming declared a state of emergency following multiple cyberattacks, including a recent attack affecting government systems.",
+   "why": "Review incident readiness for systems supporting government operations.",
+   "tags": [
+    "Wyoming",
+    "cyberattacks",
+    "government systems"
+   ],
+   "ai": true
+  },
+  {
+   "id": "f6d0bd6af9",
+   "section": "cyber",
+   "source": "The Record",
+   "weight": 0.6,
+   "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+   "url": "https://therecord.media/starlink-hack-vienna-students",
+   "snippet": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
+   "published": "2026-12-29T16:45:00.000Z",
+   "also": [],
+   "score": 1.54,
+   "image": "/img/news/f6d0bd6af9.webp",
+   "t": "2026-12-29",
+   "summary": "Two Vienna students found a way to control a Starlink terminal’s operating system and received a SpaceX bug bounty.",
+   "why": "The finding highlights the security relevance of satellite terminal operating systems.",
+   "tags": [
+    "Starlink",
+    "operating system",
+    "bug bounty"
+   ],
+   "ai": true
+  },
+  {
+   "id": "31c59dfa15",
+   "section": "cyber",
+   "source": "The Record",
+   "weight": 0.6,
+   "title": "Testing environment for two AI models penetrated by attacker, Google says",
+   "url": "https://therecord.media/google-gemini-cyberattack-ai",
+   "snippet": "A cyber intruder was able to exploit a vulnerability involving a Google employee credential to steal copies of the Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a testing environment, the company said.",
+   "published": "2026-12-29T15:45:00.000Z",
+   "also": [],
+   "score": 1.52,
+   "image": "/img/news/31c59dfa15.webp",
+   "t": "2026-12-29",
+   "summary": "Google says an attacker used a vulnerability involving an employee credential to steal two Gemini model copies from a testing environment.",
+   "why": "Review employee credential protections and access to testing environments.",
+   "tags": [
+    "Google",
+    "employee credential",
+    "testing environment"
+   ],
+   "ai": true
+  },
+  {
+   "id": "aa26a47e86",
+   "section": "cyber",
+   "source": "BleepingComputer",
+   "weight": 0.6,
+   "title": "Hidden Claude Code data collector used on less than 10% of users",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+   "snippet": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+   "published": "2026-12-29T14:43:10.000Z",
+   "also": [],
+   "score": 1.5,
+   "image": "/img/news/aa26a47e86.webp",
+   "t": "2026-12-29",
+   "summary": "Anthropic says it removed a device-fingerprinting mechanism from Claude Desktop and is deleting data collected during the test.",
+   "why": "Check software data-collection behavior and how test data is handled.",
+   "tags": [
+    "Claude Desktop",
+    "device fingerprinting",
+    "data"
+   ],
+   "ai": true
+  },
+  {
+   "id": "61da39fb5c",
+   "section": "cyber",
+   "source": "The Record",
+   "weight": 0.6,
+   "title": "Citrix says breach exposed customers’ device management credentials",
+   "url": "https://therecord.media/citrix-cyberattack-breach-cloud",
+   "snippet": "Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to manage their employees’ phones and laptops.",
+   "published": "2026-12-29T13:30:00.000Z",
+   "also": [],
+   "score": 1.48,
+   "image": "/img/news/61da39fb5c.webp",
+   "t": "2026-12-29",
+   "summary": "Citrix says an attacker accessed a cloud service and stole customer data, potentially exposing device-management passwords and keys.",
+   "why": "Review device-management credentials and keys for exposure.",
+   "tags": [
+    "Citrix",
+    "credentials",
+    "device management"
+   ],
+   "ai": true
+  },
+  {
+   "id": "2c91eb7e3b",
+   "section": "cyber",
+   "source": "The Record",
+   "weight": 0.6,
+   "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
+   "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
+   "snippet": "The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for about 5.83 million patients — after a firewall engineer temporarily turned off multifactor identification protocols that protected its virtual private network in October 2024",
+   "published": "2026-12-29T13:27:00.000Z",
+   "also": [],
+   "score": 1.47,
+   "image": "/img/news/2c91eb7e3b.webp",
+   "t": "2026-12-29",
+   "summary": "Attorneys general allege a hacker accessed a health system and patient data after a firewall engineer temporarily disabled multifactor identification.",
+   "why": "Verify multifactor controls remain enabled and exceptions are tightly managed.",
+   "tags": [
+    "health system",
+    "firewall",
+    "multifactor"
+   ],
+   "ai": true
+  },
+  {
+   "id": "64944d28a8",
+   "section": "cyber",
+   "source": "The Record",
+   "weight": 0.6,
+   "title": "Russia arrests cybersecurity executive suspected of spying for Ukraine",
+   "url": "https://therecord.media/russia-ukraine-cyber-arrest-fsb",
+   "snippet": "Russia’s Federal Security Service (FSB) said it arrested the head of a Russian cybersecurity company, accusing him of using his professional access to computer networks to spy for Ukraine.",
+   "published": "2026-12-29T13:00:00.000Z",
+   "also": [],
+   "score": 1.47,
+   "image": "/img/news/64944d28a8.webp",
+   "t": "2026-12-29",
+   "summary": "Russia’s FSB said it arrested a cybersecurity company head, accusing him of using professional network access to spy for Ukraine.",
+   "why": "The allegation highlights how professional network access can carry intelligence significance.",
+   "tags": [
+    "Russia",
+    "cybersecurity",
+    "network access"
+   ],
+   "ai": true
+  },
+  {
+   "id": "be2e1579c1",
+   "section": "warfare",
+   "source": "War on the Rocks",
+   "weight": 0.6,
+   "title": "From Taboo to Talking Point: The Nordic Nuclear Debate",
+   "url": "https://warontherocks.com/from-taboo-to-talking-point-the-nordic-nuclear-debate/",
+   "snippet": "In early 2026, Johannes Kibsgaard wrote “Is it Time for a Nordic Nuke?” in which he argued the Nordic countries should consider building a shared, NATO-integrated nuclear deterrent. A year later, we asked Johannes to revisit his argument.Image: Nano BananaA year after your original article was written, how has the nucl",
+   "published": "2026-12-29T18:30:15.000Z",
+   "also": [],
+   "score": 1.58,
+   "image": "/img/news/be2e1579c1.webp",
+   "t": "2026-12-29",
+   "summary": "Johannes Kibsgaard revisits his argument that Nordic countries should consider a shared, NATO-integrated nuclear deterrent.",
+   "why": "The debate concerns how nuclear deterrence could be organized among Nordic countries and NATO.",
+   "tags": [
+    "Nordic",
+    "nuclear deterrent",
+    "NATO"
+   ],
+   "ai": true
+  },
+  {
+   "id": "d2e6be1669",
+   "section": "warfare",
+   "source": "Breaking Defense",
+   "weight": 0.6,
+   "title": "European navies expand drone fleets and autonomous units: 2027 preview",
+   "url": "https://breakingdefense.com/2026/12/european-navies-expand-drone-fleets-and-autonomous-units-2027-preview/",
+   "snippet": "Throughout 2026, many European Navies outlined a hybrid strategy to pair uncrewed assets with traditional manned warships, with naval drones seen as a force multiplier, not a replacement. This is expected to be formalized in a number of ways in the upcoming calendar year.",
+   "published": "2026-12-29T17:00:00.000Z",
+   "also": [],
+   "score": 1.55,
+   "image": "/img/news/d2e6be1669.webp",
+   "t": "2026-12-29",
+   "summary": "European navies outlined hybrid strategies pairing uncrewed assets with manned warships, with drones described as force multipliers.",
+   "why": "The approach treats naval drones as additions to, not replacements for, manned ships.",
+   "tags": [
+    "European navies",
+    "uncrewed assets",
+    "manned warships"
+   ],
+   "ai": true
+  },
+  {
+   "id": "9c630a76ae",
+   "section": "warfare",
+   "source": "Defense News",
+   "weight": 0.5,
+   "title": "Trump says Cuban drones ‘had a lot of bite.’ Experts are divided.",
+   "url": "https://www.defensenews.com/industry/techwatch/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided/",
+   "snippet": "Questions remain regarding the scale and scope of Cuba's drone and missile arsenal.",
+   "published": "2026-12-29T17:56:28.000Z",
+   "also": [],
+   "score": 1.47,
+   "t": "2026-12-29",
+   "summary": "Trump said Cuban drones had “a lot of bite,” while experts remain divided and questions persist about Cuba’s drone and missile arsenal.",
+   "why": "Uncertainty about the arsenal affects assessments of military capability and threat.",
+   "tags": [
+    "Cuba",
+    "drones",
+    "missiles"
+   ],
+   "ai": true
+  },
+  {
+   "id": "56827511e9",
+   "section": "warfare",
+   "source": "Defense News",
+   "weight": 0.5,
+   "title": "Bangladesh turns to China for fighter jets to modernize its Air Force",
+   "url": "https://www.defensenews.com/global/asia-pacific/2026/12/29/bangladesh-turns-to-china-for-fighter-jets-to-modernize-its-air-force/",
+   "snippet": "Bangladesh has signed an agreement with China to buy Chengdu Aircraft Corporation’s J-10 CE fighter jets, expanding Beijing's role as an arms supplier in the region.",
+   "published": "2026-12-29T15:30:53.000Z",
+   "also": [],
+   "score": 1.42,
+   "image": "/img/news/56827511e9.webp",
+   "t": "2026-12-29",
+   "summary": "Bangladesh signed an agreement with China to buy J-10 CE fighter jets, expanding Beijing’s role as a regional arms supplier.",
+   "why": "The agreement has strategic relevance to China’s role as an arms supplier in the region.",
+   "tags": [
+    "Bangladesh",
+    "China",
+    "fighter jets"
+   ],
+   "ai": true
+  },
+  {
+   "id": "b5a7e0dcf9",
+   "section": "warfare",
+   "source": "Defense News",
+   "weight": 0.5,
+   "title": "The South China Sea cauldron threatens to boil over",
+   "url": "https://www.defensenews.com/opinion/2026/12/29/the-south-china-sea-cauldron-threatens-to-boil-over/",
+   "snippet": "Despite harmonious rhetoric from the various U.S.-China leadership summits, the table is set for conflict, writes analyst Lyle Goldstein.",
+   "published": "2026-12-29T14:08:08.000Z",
+   "also": [],
+   "score": 1.39,
+   "image": "/img/news/b5a7e0dcf9.webp",
+   "t": "2026-12-29",
+   "summary": "Analyst Lyle Goldstein writes that the South China Sea could face conflict despite harmonious US-China summit rhetoric.",
+   "why": "The story contrasts diplomatic rhetoric with an analyst’s assessment of regional tensions.",
+   "tags": [
+    "South China Sea",
+    "US-China",
+    "conflict"
    ],
    "ai": true
   },
@@ -223,7 +347,7 @@
    "snippet": "2026 was billed as a proving-ground year for the defense tech industry. It was certainly a year in which underinvestment in emerging technologies and the industrial base became apparent.There were major milestones: The department finally began buying low-cost unmanned systems at scale, continued its streak of acquisiti",
    "published": "2026-12-29T09:00:28.000Z",
    "also": [],
-   "score": 1.54,
+   "score": 1.38,
    "image": "/img/news/423132756a.webp",
    "t": "2026-12-29",
    "summary": "War on the Rocks says 2026 exposed underinvestment in emerging technologies and the defense industrial base, alongside milestones including low-cost procurement.",
@@ -244,7 +368,7 @@
    "snippet": "The arsenal we were shown wasn't impressive even compared to some non-state actors, but that doesn't mean it was harmless. The post Were Cuba’s Drones Really A Threat? appeared first on TWZ .",
    "published": "2026-12-28T21:59:29.000Z",
    "also": [],
-   "score": 1.31,
+   "score": 1.15,
    "image": "/img/news/4a908fc70c.webp",
    "t": "2026-12-29",
    "summary": "The War Zone says the Cuban drone arsenal it was shown was unimpressive compared with some non-state actors, but not harmless.",
@@ -266,7 +390,7 @@
    "snippet": "U.S. officials offered new details and did not rule out additional strikes, while questions grow over the operation's justification. The post Everything We Know About The U.S. Strikes On Cuba appeared first on TWZ .",
    "published": "2026-12-28T20:22:39.000Z",
    "also": [],
-   "score": 1.28,
+   "score": 1.12,
    "image": "/img/news/85fc3bd65a.webp",
    "t": "2026-12-28",
    "summary": "U.S. officials offered new details on strikes on Cuba and did not rule out additional strikes; questions about the operation's justification remain.",
@@ -279,200 +403,6 @@
    "ai": true
   },
   {
-   "id": "84bbf0a0de",
-   "section": "warfare",
-   "source": "Breaking Defense",
-   "weight": 0.6,
-   "title": "Army leadership changes, autonomous warfare and the XM30: 2027 preview",
-   "url": "https://breakingdefense.com/2026/12/army-leadership-changes-autonomous-warfare-and-the-xm30-2027-preview/",
-   "snippet": "Going into the new year, questions remain on who will lead the Army, how the service will operate its new command, who will win the XM30 competition and more.",
-   "published": "2026-12-28T20:00:00.000Z",
-   "also": [],
-   "score": 1.27,
-   "image": "/img/news/84bbf0a0de.webp",
-   "t": "2026-12-28",
-   "summary": "A 2027 preview raises questions about Army leadership, a new command, the XM30 competition and autonomous warfare.",
-   "why": "Leadership, command arrangements and the XM30 competition frame Army planning questions.",
-   "tags": [
-    "Army",
-    "autonomous warfare",
-    "XM30"
-   ],
-   "ai": true
-  },
-  {
-   "id": "1962b7b231",
-   "section": "warfare",
-   "source": "Defense One",
-   "weight": 0.5,
-   "title": "Can Trump bomb away Cuba’s drone ambitions?",
-   "url": "https://www.defenseone.com/threats/2026/12/can-trump-bomb-away-cubas-drone-ambitions/418009/",
-   "snippet": "Or were Monday’s strikes the first step toward a long, difficult occupation?",
-   "published": "2026-12-29T00:57:09.000Z",
-   "also": [],
-   "score": 1.27,
-   "image": "/img/news/1962b7b231.webp",
-   "t": "2026-12-29",
-   "summary": "Defense One asks whether strikes on Cuba were the first step toward a long, difficult occupation.",
-   "why": "The question centers on the potential operational demands beyond airstrikes.",
-   "tags": [
-    "Cuba",
-    "strikes",
-    "occupation"
-   ],
-   "ai": true
-  },
-  {
-   "id": "084e80a931",
-   "section": "warfare",
-   "source": "Breaking Defense",
-   "weight": 0.6,
-   "title": "F-35 fighters and small diameter bombs: Here’s how the US says it struck a weapons facility in Cuba",
-   "url": "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba/",
-   "snippet": "The administration defended the strike as necessary to counter a weapons threat near US shores, while Havana and lawmakers in both parties questioned its justification and congressional oversight.",
-   "published": "2026-12-28T18:01:18.000Z",
-   "also": [],
-   "score": 1.23,
-   "image": "/img/news/084e80a931.webp",
-   "t": "2026-12-28",
-   "summary": "The administration defended the Cuba strike as necessary to counter a weapons threat; Havana and lawmakers questioned its justification and congressional oversight.",
-   "why": "The competing accounts put the strike's rationale and oversight in focus.",
-   "tags": [
-    "F-35",
-    "Cuba",
-    "oversight"
-   ],
-   "ai": true
-  },
-  {
-   "id": "2167dd82ed",
-   "section": "warfare",
-   "source": "Breaking Defense",
-   "weight": 0.6,
-   "title": "Middle East conflicts, potential F-35 deals, and defense expos: 2027 preview",
-   "url": "https://breakingdefense.com/2026/12/middle-east-conflicts-potential-f35-deals-and-defense-expos-2027-preview/",
-   "snippet": "The region is also expected to test US commitment to deliver the air defense, missiles and drone platforms deals to the Arab Gulf States.",
-   "published": "2026-12-28T17:00:00.000Z",
-   "also": [],
-   "score": 1.21,
-   "image": "/img/news/2167dd82ed.webp",
-   "t": "2026-12-28",
-   "summary": "A 2027 preview says Middle East conflicts may test U.S. commitment to deliver air defense, missiles and drone platforms to Arab Gulf States.",
-   "why": "The deals link regional conflict to defense deliveries and commitments.",
-   "tags": [
-    "Middle East",
-    "air defense",
-    "drone platforms"
-   ],
-   "ai": true
-  },
-  {
-   "id": "cb86bbbd40",
-   "section": "warfare",
-   "source": "Defense News",
-   "weight": 0.5,
-   "title": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones",
-   "url": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/",
-   "snippet": "The Pentagon is moving aggressively to develop interceptors that can stop jet-powered drones employed by Russia and Iran.",
-   "published": "2026-12-28T21:02:20.000Z",
-   "also": [],
-   "score": 1.19,
-   "image": "/img/news/cb86bbbd40.webp",
-   "t": "2026-12-28",
-   "summary": "The Pentagon is moving to develop interceptors that can stop jet-powered drones employed by Russia and Iran.",
-   "why": "Interceptor development addresses the operational challenge of stopping jet-powered drones.",
-   "tags": [
-    "interceptors",
-    "jet-powered drones",
-    "Pentagon"
-   ],
-   "ai": true
-  },
-  {
-   "id": "61614d67ae",
-   "section": "geo",
-   "source": "Foreign Policy",
-   "weight": 0.6,
-   "title": "How the Iran War Upended the World",
-   "url": "https://foreignpolicy.com/2026/12/29/iran-war-top-reads-us-israel-geopolitics-energy/",
-   "snippet": "Geopolitics looks very different today than it did at the start of 2026.",
-   "published": "2026-12-29T11:00:33.000Z",
-   "also": [],
-   "score": 1.58,
-   "image": "/img/news/61614d67ae.webp",
-   "t": "2026-12-29",
-   "summary": "Foreign Policy says geopolitics looks very different today than it did at the start of 2026.",
-   "why": "The comparison signals a changed geopolitical context, though the snippet gives no details about its drivers.",
-   "tags": [
-    "geopolitics",
-    "Iran War"
-   ],
-   "ai": true
-  },
-  {
-   "id": "acf0f55475",
-   "section": "geo",
-   "source": "BBC World",
-   "weight": 0.6,
-   "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-   "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&amp;at_campaign=rss",
-   "snippet": "One survivor was recovered after the plane came down on Monday, authorities say.",
-   "published": "2026-12-29T09:13:04.000Z",
-   "also": [],
-   "score": 1.54,
-   "image": "/img/news/acf0f55475.webp",
-   "t": "2026-12-29",
-   "summary": "Authorities say a Ukrainian pilot was among four people killed when a plane came down near a Nigerian airport; one survivor was recovered.",
-   "why": "The crash links aviation and personnel to a location near a Nigerian airport.",
-   "tags": [
-    "plane crash",
-    "Nigeria"
-   ],
-   "ai": true
-  },
-  {
-   "id": "aab53d1e6b",
-   "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Gaza tents flooded as officials warn storm poses ‘extreme danger’",
-   "url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
-   "snippet": "Gaza's Winter Emergency Committee warns that 230,000 families are at risk of flooding as storm brings more rain.",
-   "published": "2026-12-29T10:59:24.000Z",
-   "also": [],
-   "score": 1.48,
-   "image": "/img/news/aab53d1e6b.webp",
-   "t": "2026-12-29",
-   "summary": "Gaza's Winter Emergency Committee warns that 230,000 families are at risk of flooding as a storm brings more rain.",
-   "why": "The warning highlights where flooding may threaten families and emergency response.",
-   "tags": [
-    "Gaza",
-    "flooding"
-   ],
-   "ai": true
-  },
-  {
-   "id": "ae69b62954",
-   "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "The Cuba attack: A desperate attempt to distract",
-   "url": "https://www.aljazeera.com/opinions/2026/12/29/the-cuba-attack-a-desperate-attempt-to-distract?traffic_source=rss",
-   "snippet": "Striking an embargoed island cannot make dismal approval ratings, the Iran debacle and the Epstein files go away.",
-   "published": "2026-12-29T10:53:42.000Z",
-   "also": [],
-   "score": 1.48,
-   "image": "/img/news/ae69b62954.webp",
-   "t": "2026-12-29",
-   "summary": "The article argues that striking Cuba cannot distract from dismal approval ratings, the Iran debacle and the Epstein files.",
-   "why": "The claim frames the Cuba attack through domestic political context.",
-   "tags": [
-    "Cuba",
-    "Iran"
-   ],
-   "ai": true
-  },
-  {
    "id": "656f434786",
    "section": "geo",
    "source": "BBC World",
@@ -480,9 +410,9 @@
    "title": "Why has the US struck Cuba and what do we know so far?",
    "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&amp;at_campaign=rss",
    "snippet": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-   "published": "2026-12-29T05:18:53.000Z",
+   "published": "2026-12-29T19:26:38.000Z",
    "also": [],
-   "score": 1.46,
+   "score": 1.6,
    "image": "/img/news/656f434786.webp",
    "t": "2026-12-28",
    "summary": "The BBC reports that Trump says the U.S. struck a naval facility in Havana after days of speculation about military action.",
@@ -495,70 +425,209 @@
    "ai": true
   },
   {
-   "id": "1bf8de2a69",
+   "id": "223bcc73e7",
    "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
-   "url": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
-   "snippet": "Top officials accuse Washington of flouting international law and declare solidarity with Cuba after Havana strikes.",
-   "published": "2026-12-29T09:43:25.000Z",
+   "source": "Atlantic Council",
+   "weight": 0.6,
+   "title": "The long economic tail of precision military strikes against Cuba",
+   "url": "https://www.atlanticcouncil.org/dispatches/the-long-economic-tail-of-precision-military-strikes-against-cuba/",
+   "snippet": "An escalating US military pressure campaign will inflict sharp economic costs on Cuba, while also injecting volatility into the global economy. The post The long economic tail of precision military strikes against Cuba appeared first on Atlantic Council .",
+   "published": "2026-12-29T18:57:04.000Z",
    "also": [],
-   "score": 1.45,
-   "image": "/img/news/1bf8de2a69.webp",
+   "score": 1.59,
+   "image": "/img/news/223bcc73e7.webp",
    "t": "2026-12-29",
-   "summary": "Iranian officials accuse Washington of flouting international law and express solidarity with Cuba after strikes on Havana.",
-   "why": "The statements indicate diplomatic reactions to the strikes and their international-law framing.",
+   "summary": "The Atlantic Council says US military pressure on Cuba will bring economic costs and volatility to the global economy.",
+   "why": "The analysis links military pressure on Cuba to wider economic effects.",
    "tags": [
-    "Iran",
-    "Cuba"
+    "Cuba",
+    "military pressure",
+    "global economy"
    ],
    "ai": true
   },
   {
-   "id": "fd00f4fc20",
+   "id": "ccb0565cef",
+   "section": "geo",
+   "source": "Atlantic Council",
+   "weight": 0.6,
+   "title": "Europe must act to defend against Russia’s escalating information war",
+   "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/europe-must-act-to-defend-against-russias-escalating-information-war/",
+   "snippet": "As the fifth anniversary of Russia’s full-scale invasion of Ukraine approaches, the Kremlin's information war against Europe is escalating, write Halyna Padalko, Rob Bauer, and Eleonora Russell. The post Europe must act to defend against Russia’s escalating information war appeared first on Atlantic Council .",
+   "published": "2026-12-29T18:19:39.000Z",
+   "also": [],
+   "score": 1.58,
+   "image": "/img/news/ccb0565cef.webp",
+   "t": "2026-12-29",
+   "summary": "The authors say Russia’s information war against Europe is escalating and argue Europe must act to defend against it.",
+   "why": "The story frames information operations as a strategic challenge for Europe.",
+   "tags": [
+    "Europe",
+    "Russia",
+    "information war"
+   ],
+   "ai": true
+  },
+  {
+   "id": "da2b7e3323",
    "section": "geo",
    "source": "BBC World",
    "weight": 0.6,
-   "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-   "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&amp;at_campaign=rss",
-   "snippet": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
-   "published": "2026-12-29T02:49:28.000Z",
+   "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+   "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&amp;at_campaign=rss",
+   "snippet": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+   "published": "2026-12-29T16:44:33.000Z",
    "also": [],
-   "score": 1.41,
-   "image": "/img/news/fd00f4fc20.webp",
+   "score": 1.54,
+   "image": "/img/news/da2b7e3323.webp",
    "t": "2026-12-29",
-   "summary": "Some experts question whether Cuba's military has the technical capability to threaten the US mainland, despite claims about drones and weapons.",
-   "why": "Assessing capability claims matters when interpreting threats and military rationale.",
+   "summary": "Finland’s president Alexander Stubb told the BBC that it is “quite rare” for Vladimir Putin to apologize.",
+   "why": "The reported apology concerns diplomatic signaling between Russia and Finland.",
    "tags": [
-    "Cuba",
-    "drones"
+    "Finland",
+    "Russia",
+    "apology"
    ],
    "ai": true
   },
   {
-   "id": "b4b311f9df",
+   "id": "ff3fec45a2",
    "section": "geo",
    "source": "Al Jazeera",
    "weight": 0.5,
-   "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
-   "url": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss",
-   "snippet": "On the ground in the West Bank and Gaza, reality is already diverging from the new Israeli government’s rhetoric.",
-   "published": "2026-12-29T07:39:20.000Z",
+   "title": "UN Security Council members spar over US strike on Cuba, international law",
+   "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+   "snippet": "China and Russia were among the members warning that the US was destabilising the international order with Cuba attack.",
+   "published": "2026-12-29T19:15:05.000Z",
    "also": [],
-   "score": 1.41,
-   "image": "/img/news/b4b311f9df.webp",
+   "score": 1.5,
+   "image": "/img/news/ff3fec45a2.webp",
    "t": "2026-12-29",
-   "summary": "The article says events on the ground in the West Bank and Gaza are diverging from the new Israeli government’s rhetoric.",
-   "why": "The contrast highlights a gap between political messaging and conditions on the ground.",
+   "summary": "China and Russia were among UN Security Council members warning that the US strike on Cuba was destabilizing the international order.",
+   "why": "The dispute highlights competing views of the strike’s implications for international order.",
    "tags": [
-    "West Bank",
-    "Gaza"
+    "UN Security Council",
+    "Cuba",
+    "international law"
+   ],
+   "ai": true
+  },
+  {
+   "id": "8a10b02226",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "Israel joining UNICEF board despite killing over 20,000 children",
+   "url": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss",
+   "snippet": "The Israeli military remains on the UN blacklist for grave violations against children.",
+   "published": "2026-12-29T19:13:28.000Z",
+   "also": [],
+   "score": 1.5,
+   "image": "/img/news/8a10b02226.webp",
+   "t": "2026-12-29",
+   "summary": "Israel is joining the UNICEF board while its military remains on the UN blacklist for grave violations against children.",
+   "why": "The juxtaposition raises questions about international institutions and accountability.",
+   "tags": [
+    "Israel",
+    "UNICEF",
+    "UN blacklist"
+   ],
+   "ai": true
+  },
+  {
+   "id": "31b7bb6361",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
+   "snippet": "US envoy Mike Waltz defended President Donald Trump’s order for strikes on Cuba at the UN Security Council.",
+   "published": "2026-12-29T18:52:52.000Z",
+   "also": [],
+   "score": 1.49,
+   "image": "/img/news/31b7bb6361.webp",
+   "t": "2026-12-29",
+   "summary": "US envoy Mike Waltz defended President Donald Trump’s order for strikes on Cuba at an emergency UN Security Council meeting.",
+   "why": "The meeting shows the diplomatic debate around US strikes on Cuba.",
+   "tags": [
+    "Cuba",
+    "UN Security Council",
+    "US envoy"
+   ],
+   "ai": true
+  },
+  {
+   "id": "9020031777",
+   "section": "geo",
+   "source": "Foreign Policy",
+   "weight": 0.6,
+   "title": "Trump’s Imperial Overstretch Could Be the Last Straw for NATO",
+   "url": "https://foreignpolicy.com/2026/12/29/trump-nato-cuba-attack-alliance-russia-putin-war-military/",
+   "snippet": "The administration’s chaotic foreign policy is deepening the schism within the alliance.",
+   "published": "2026-12-29T13:44:18.000Z",
+   "also": [],
+   "score": 1.48,
+   "image": "/img/news/9020031777.webp",
+   "t": "2026-12-29",
+   "summary": "Foreign Policy says the administration’s foreign policy is deepening a schism within NATO.",
+   "why": "The reported divide has implications for alliance cohesion.",
+   "tags": [
+    "NATO",
+    "foreign policy",
+    "alliance"
    ],
    "ai": true
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-161211",
+   "vendor": "Validator",
+   "product": "Nu.Validator",
+   "name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+   "added": "2026-12-29",
+   "due": "2027-01-01",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 9.8,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211"
+  },
+  {
+   "cve": "CVE-2026-52728",
+   "vendor": "pluginsGLPI",
+   "product": "GenericObject",
+   "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+   "added": "2026-12-29",
+   "due": "2027-01-01",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 8.9,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728"
+  },
+  {
+   "cve": "CVE-2020-15175",
+   "vendor": "GLPI Project / Teclib",
+   "product": "GLPI",
+   "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+   "added": "2026-12-29",
+   "due": "2027-01-01",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": 7.4,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175"
+  },
+  {
+   "cve": "CVE-2026-149358",
+   "vendor": "CAREL",
+   "product": "boss Supervisors",
+   "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+   "added": "2026-12-29",
+   "due": "2027-01-01",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cvss": null,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358"
+  },
   {
    "cve": "CVE-2026-152654",
    "vendor": "SonicWall",
@@ -654,98 +723,50 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "cvss": 9.3,
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
-  },
-  {
-   "cve": "CVE-2026-145459",
-   "vendor": "Apple",
-   "product": "iOS and iPadOS",
-   "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
-   "added": "2026-12-22",
-   "due": "2026-12-25",
-   "ransomware": false,
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "cvss": 7,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
-  },
-  {
-   "cve": "CVE-2026-152070",
-   "vendor": "Acronis",
-   "product": "Acronis Backup",
-   "name": "Acronis Backup Improper Authorization Vulnerability",
-   "added": "2026-12-18",
-   "due": "2027-01-01",
-   "ransomware": false,
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "cvss": 8.8,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
-  },
-  {
-   "cve": "CVE-2026-152079",
-   "vendor": "Acronis",
-   "product": "Acronis Backup",
-   "name": "Acronis Backup OS Command Injection Vulnerability",
-   "added": "2026-12-18",
-   "due": "2027-01-01",
-   "ransomware": false,
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "cvss": 8.8,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
-  },
-  {
-   "cve": "CVE-2026-146888",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab OS Command Injection Vulnerability",
-   "added": "2026-12-18",
-   "due": "2026-12-21",
-   "ransomware": false,
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "cvss": 9,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
   }
  ],
  "run_today": [
-  "Test iPhone web protection against sites your team blocks.",
-  "Check SonicWall systems for the authentication bypass flaw and apply the patch.",
-  "Rotate credentials and API keys exposed in the Citrix breach."
+  "Compare exposed systems with CISA’s Known Exploited Vulnerabilities Catalog and prioritize remediation.",
+  "Check for UI-TARS exposure and restrict access to affected AI agent environments.",
+  "Review cloud testing access and employee credentials, especially permissions that can reach model code."
  ],
  "learn": [
   {
    "domain": "cyber",
-   "term": "authentication bypass",
-   "explainer": "An authentication bypass flaw lets someone get past a system’s normal identity check. The SonicWall report says attackers are exploiting a recently patched flaw of this kind.",
-   "from_id": "1f8a48d3ab",
-   "from": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-   "fromSource": "BleepingComputer"
+   "term": "Known Exploited Vulnerabilities Catalog",
+   "explainer": "A CISA catalog listing vulnerabilities known to be exploited. Defenders can use it to identify affected systems and help prioritize remediation.",
+   "from_id": "d93225689c",
+   "from": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "fromSource": "CISA Advisories"
   },
   {
    "domain": "warfare",
-   "term": "defense industrial base",
-   "explainer": "The defense industrial base refers to the industrial capacity involved in defense. The article says underinvestment in this base became apparent in 2026.",
-   "from_id": "423132756a",
-   "from": "https://warontherocks.com/cogs-of-war/most-read-cogs-of-war-articles-of-2026/",
-   "fromSource": "War on the Rocks"
+   "term": "uncrewed assets",
+   "explainer": "Military platforms that operate without a crew aboard. The item describes European navies pairing them with manned warships as part of a hybrid strategy.",
+   "from_id": "d2e6be1669",
+   "from": "https://breakingdefense.com/2026/12/european-navies-expand-drone-fleets-and-autonomous-units-2027-preview/",
+   "fromSource": "Breaking Defense"
   },
   {
    "domain": "geo",
-   "term": "geopolitics",
-   "explainer": "Geopolitics is the way political relationships and events shape how countries relate to one another. The article describes a changed geopolitical picture around the Iran War.",
-   "from_id": "61614d67ae",
-   "from": "https://foreignpolicy.com/2026/12/29/iran-war-top-reads-us-israel-geopolitics-energy/",
-   "fromSource": "Foreign Policy"
+   "term": "information war",
+   "explainer": "The use of information as part of strategic competition. The item describes Russia’s information war against Europe as escalating, according to its authors.",
+   "from_id": "ccb0565cef",
+   "from": "https://www.atlanticcouncil.org/blogs/ukrainealert/europe-must-act-to-defend-against-russias-escalating-information-war/",
+   "fromSource": "Atlantic Council"
   }
  ],
  "analysis": {
-  "headline": "Control gaps, contested claims and changing contexts",
+  "headline": "Exposure, force design and contested narratives",
   "paragraphs": [
-   "The cyber reports point to different control challenges: Microsoft says blocked sites may remain accessible on iPhones, while CISA confirms exploitation of a patched SonicWall flaw. The Citrix reports add stolen credentials and API keys, underscoring the value of checking both enforcement and exposed access.",
-   "The other stories describe uncertainty at different scales. The Iran War headline signals a changed geopolitical picture without explaining it; Cuba coverage includes competing claims about threats and capability. In Gaza, an emergency committee warns of flood risk, while the defense technology roundup highlights underinvestment and industrial-base concerns.",
-   "For defenders, verify that protections work on the devices and systems actually in use, prioritize known exploited flaws, and act on exposed credentials. For analysts, separate reported events from claims and note what the snippets do not establish. Watch for further details on the cyber incidents, capability assessments and the stated flood risk."
+   "The cyber stories point to risks across cloud testing environments, employee credentials and software vulnerabilities. Google says model code was stolen, while CISA’s catalog and reported exploitation of UI-TARS put vulnerability management in focus. Together, they suggest defenders should verify both access controls and exposure to known flaws.",
+   "The Cuba stories combine a reported US strike, debate at the UN and claims about economic effects. These accounts describe different dimensions of the same issue, but the supplied snippets do not establish how those effects will unfold. Analysts should distinguish reported events, official arguments and assessments.",
+   "Other items show distinct questions about capability and strategy: Nordic nuclear deterrence, European naval drones, and Russia’s information war against Europe. These do not establish a shared trend, but they make force design and information activity worth tracking alongside cyber exposure and diplomatic responses."
   ],
   "takeaways": [
-   "Verify security controls in practice, not only in policy.",
-   "Treat exploited flaws and exposed credentials as immediate review priorities.",
-   "Distinguish stated claims from established details in geopolitical reporting."
+   "Review cloud access, employee credentials and known exploited vulnerabilities.",
+   "Separate claims about Cuba from assessments of economic and diplomatic effects.",
+   "Track how deterrence, uncrewed systems and information operations are discussed."
   ]
  },
  "health": [
@@ -753,7 +774,7 @@
    "name": "CISA Advisories",
    "section": "cyber",
    "ok": true,
-   "n": 1
+   "n": 2
   },
   {
    "name": "Krebs on Security",
@@ -765,13 +786,13 @@
    "name": "BleepingComputer",
    "section": "cyber",
    "ok": true,
-   "n": 11
+   "n": 15
   },
   {
    "name": "The Hacker News",
    "section": "cyber",
    "ok": true,
-   "n": 18
+   "n": 20
   },
   {
    "name": "The Record",
@@ -789,13 +810,13 @@
    "name": "Help Net Security",
    "section": "cyber",
    "ok": true,
-   "n": 9
+   "n": 5
   },
   {
    "name": "Dark Reading",
    "section": "cyber",
    "ok": true,
-   "n": 2
+   "n": 4
   },
   {
    "name": "Unit 42",
@@ -819,13 +840,13 @@
    "name": "Schneier on Security",
    "section": "cyber",
    "ok": true,
-   "n": 1
+   "n": 2
   },
   {
    "name": "War on the Rocks",
    "section": "warfare",
    "ok": true,
-   "n": 2
+   "n": 3
   },
   {
    "name": "The War Zone",
@@ -837,7 +858,7 @@
    "name": "Breaking Defense",
    "section": "warfare",
    "ok": true,
-   "n": 5
+   "n": 6
   },
   {
    "name": "Defense One",
@@ -891,13 +912,13 @@
    "name": "Atlantic Council",
    "section": "geo",
    "ok": true,
-   "n": 1
+   "n": 3
   },
   {
    "name": "Foreign Policy",
    "section": "geo",
    "ok": true,
-   "n": 4
+   "n": 5
   },
   {
    "name": "SpaceNews",
@@ -915,31 +936,31 @@
    "name": "The Diplomat",
    "section": "geo",
    "ok": true,
-   "n": 4
+   "n": 5
   },
   {
    "name": "SatNews",
    "section": "geo",
    "ok": true,
-   "n": 2
+   "n": 4
   },
   {
    "name": "BBC World",
    "section": "geo",
    "ok": true,
-   "n": 9
+   "n": 7
   },
   {
    "name": "Al Jazeera",
    "section": "geo",
    "ok": true,
-   "n": 8
+   "n": 14
   },
   {
    "name": "DW",
    "section": "geo",
    "ok": true,
-   "n": 6
+   "n": 4
   }
  ]
 }
