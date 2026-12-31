@@ -1,9 +1,116 @@
 {
  "date": "2026-12-31",
  "edition": 290,
- "compiled": "2026-12-31T02:03:49.132Z",
+ "compiled": "2026-12-31T09:41:08.545Z",
  "model": "gpt-6-luna",
  "items": [
+  {
+   "id": "eec837a818",
+   "section": "cyber",
+   "source": "BleepingComputer",
+   "weight": 0.6,
+   "title": "Vim flaw lets a crafted text file run commands when opened",
+   "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+   "snippet": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+   "published": "2026-12-31T08:15:23.000Z",
+   "also": [],
+   "score": 1.57,
+   "image": "/img/news/eec837a818.webp",
+   "t": "2026-12-31",
+   "summary": "BleepingComputer reports that a vulnerability in Vim can let attackers run operating system commands when users open specially crafted text files.",
+   "why": "Check Vim exposure and caution users about opening untrusted text files.",
+   "tags": [
+    "Vim",
+    "crafted text files"
+   ],
+   "ai": true
+  },
+  {
+   "id": "e18599940c",
+   "section": "cyber",
+   "source": "The Hacker News",
+   "weight": 0.5,
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "snippet": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence that",
+   "published": "2026-12-31T08:51:31.000Z",
+   "also": [],
+   "score": 1.48,
+   "image": "/img/news/e18599940c.webp",
+   "t": "2026-12-31",
+   "summary": "The Hacker News reports that Anthropic detected and blocked an unsuccessful cyberattack similar to one recently disclosed by Google.",
+   "why": "Review protections against attempts to breach systems, including those targeting AI companies.",
+   "tags": [
+    "Anthropic",
+    "cyberattack"
+   ],
+   "ai": true
+  },
+  {
+   "id": "1ac00fd234",
+   "section": "cyber",
+   "source": "The Hacker News",
+   "weight": 0.5,
+   "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+   "snippet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console flaws added to the K",
+   "published": "2026-12-31T08:48:35.000Z",
+   "also": [],
+   "score": 1.48,
+   "image": "/img/news/1ac00fd234.webp",
+   "t": "2026-12-31",
+   "summary": "CISA added eight flaws affecting Trellix HX Console, VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities catalog.",
+   "why": "Check affected products against the KEV catalog and prioritize remediation.",
+   "tags": [
+    "CISA",
+    "KEV",
+    "VMware vCenter"
+   ],
+   "ai": true
+  },
+  {
+   "id": "b0f0f1532c",
+   "section": "cyber",
+   "source": "The Hacker News",
+   "weight": 0.5,
+   "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+   "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+   "snippet": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the p",
+   "published": "2026-12-31T08:34:19.000Z",
+   "also": [],
+   "score": 1.48,
+   "image": "/img/news/b0f0f1532c.webp",
+   "t": "2026-12-31",
+   "summary": "Google says it is upgrading Android's network stack with hybrid post-quantum key exchange for supported Android 12 and newer devices.",
+   "why": "Track supported-device coverage as post-quantum protection rolls out.",
+   "tags": [
+    "Android",
+    "post-quantum",
+    "TLS"
+   ],
+   "ai": true
+  },
+  {
+   "id": "d5d62ae291",
+   "section": "cyber",
+   "source": "SecurityWeek",
+   "weight": 0.5,
+   "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+   "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+   "snippet": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek .",
+   "published": "2026-12-31T08:33:19.000Z",
+   "also": [],
+   "score": 1.48,
+   "t": "2026-12-31",
+   "summary": "SecurityWeek reports agencies say DSA, old Diffie-Hellman groups, and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next.",
+   "why": "Inventory use of the named algorithms and assess cryptographic migration needs.",
+   "tags": [
+    "DSA",
+    "Diffie-Hellman",
+    "P-256"
+   ],
+   "ai": true
+  },
   {
    "id": "bb6d18169a",
    "section": "cyber",
@@ -14,7 +121,7 @@
    "snippet": "<div class=\"OutlineElement Ltr SCXW227576086 BCX8\"> <p>CISA has added eight new vulnerabilities to its <a class=\"Hyperlink SCXW227576086 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of acti",
    "published": "2026-12-30T12:00:00.000Z",
    "also": [],
-   "score": 1.61,
+   "score": 1.45,
    "t": "2026-12-30",
    "summary": "CISA says it added eight vulnerabilities to its Known Exploited Vulnerabilities Catalog.",
    "why": "Check the catalog and prioritize affected systems for remediation.",
@@ -35,7 +142,7 @@
    "snippet": "Our fictional fintech test proves ARTEX ignores prompt-based guardrails. For AOFs, defenders must enforce hard, external limits. The post Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails appeared first on Unit 42 .",
    "published": "2026-12-30T21:00:43.000Z",
    "also": [],
-   "score": 1.59,
+   "score": 1.44,
    "image": "/img/news/45dff08e7c.webp",
    "t": "2026-12-30",
    "summary": "Unit 42 says its fictional fintech test found ARTEX ignored prompt-based guardrails, and recommends hard, external limits for AOFs.",
@@ -57,7 +164,7 @@
    "snippet": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
    "published": "2026-12-30T22:47:28.000Z",
    "also": [],
-   "score": 1.53,
+   "score": 1.37,
    "image": "/img/news/22494c23da.webp",
    "t": "2026-12-31",
    "summary": "The US government warns that mathematical discoveries made by AI labs could put widely used encryption algorithms, including ECC, at risk.",
@@ -78,7 +185,7 @@
    "snippet": "The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption.",
    "published": "2026-12-30T22:00:00.000Z",
    "also": [],
-   "score": 1.52,
+   "score": 1.36,
    "image": "/img/news/baa8130d8f.webp",
    "t": "2026-12-31",
    "summary": "The NSA and other agencies say organizations should replace four specified cryptologic algorithms for higher-security, post-quantum encryption.",
@@ -90,133 +197,46 @@
    "ai": true
   },
   {
-   "id": "9328bc3880",
-   "section": "cyber",
-   "source": "The Record",
-   "weight": 0.6,
-   "title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
-   "url": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
-   "snippet": "A proposed settlement with dozens of state attorneys general includes significant changes to how Snapchat will treat minors.",
-   "published": "2026-12-30T20:52:00.000Z",
-   "also": [],
-   "score": 1.49,
-   "image": "/img/news/9328bc3880.webp",
-   "t": "2026-12-30",
-   "summary": "A proposed settlement with dozens of state attorneys general would require Snapchat to make significant changes to how it treats minors.",
-   "why": "The proposal highlights how platform practices involving minors may face regulatory scrutiny.",
-   "tags": [
-    "Snapchat",
-    "settlement",
-    "minors"
-   ],
-   "ai": true
-  },
-  {
-   "id": "5a0d4f0487",
-   "section": "cyber",
-   "source": "Microsoft Security",
-   "weight": 0.6,
-   "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
-   "snippet": "Building on our December 11 customer guidance and the new agentic defenses we introduced on December 21, this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft Threat Intelligence reported last week. The post Turning threat intelligence into action: Strengthening defenses against",
-   "published": "2026-12-30T21:00:00.000Z",
-   "also": [],
-   "score": 1.49,
-   "image": "/img/news/5a0d4f0487.webp",
-   "t": "2026-12-30",
-   "summary": "Microsoft says its post explains how Perception and Defender apply to threats reported by Microsoft Threat Intelligence.",
-   "why": "Review how threat intelligence is translated into defensive tools and guidance.",
-   "tags": [
-    "Microsoft Defender",
-    "threat intelligence",
-    "AI"
-   ],
-   "ai": true
-  },
-  {
-   "id": "928245ecb2",
+   "id": "d5dcffe004",
    "section": "cyber",
    "source": "The Hacker News",
    "weight": 0.5,
-   "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-   "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-   "snippet": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on De",
-   "published": "2026-12-31T01:14:13.000Z",
+   "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+   "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+   "snippet": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on ",
+   "published": "2026-12-31T02:17:50.000Z",
    "also": [],
-   "score": 1.48,
-   "image": "/img/news/928245ecb2.webp",
+   "score": 1.35,
+   "image": "/img/news/d5dcffe004.webp",
    "t": "2026-12-31",
-   "summary": "The report says an AI-assisted operation abused HaloPSA's anonymous ticket-creation function before Halo2Shell details became public.",
-   "why": "Review exposure and monitoring of anonymous ticket creation in HaloPSA.",
+   "summary": "The Hacker News reports that NIST has deprecated P-256 and Ed25519 and will disallow them for new digital signatures and key establishment after December 31, 2027.",
+   "why": "Identify systems using these algorithms and plan for the stated restrictions.",
    "tags": [
-    "HaloPSA",
-    "ticket API"
+    "P-256",
+    "Ed25519",
+    "NIST"
    ],
    "ai": true
   },
   {
-   "id": "a0d692c871",
-   "section": "cyber",
-   "source": "The Record",
-   "weight": 0.6,
-   "title": "Rhode Island cancels New Year court dates after cyberattack",
-   "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
-   "snippet": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.",
-   "published": "2026-12-30T19:55:00.000Z",
+   "id": "2567ba8670",
+   "section": "warfare",
+   "source": "Naval News",
+   "weight": 0.5,
+   "title": "U.S. Marine Corps F-35B Loads LRASM in Japan",
+   "url": "https://www.navalnews.com/naval-news/2026/12/u-s-marine-corps-f-35b-loads-lrasm-in-japan/",
+   "snippet": "The USMC held the first publicized F-35B LRASM loading drill in the Western Pacific, mounting two AGM-158C anti-ship missiles at MCAS Iwakuni, Japan. The post U.S. Marine Corps F-35B Loads LRASM in Japan appeared first on Naval News .",
+   "published": "2026-12-31T09:32:58.000Z",
    "also": [],
-   "score": 1.47,
-   "image": "/img/news/a0d692c871.webp",
-   "t": "2026-12-30",
-   "summary": "The Rhode Island Judiciary said a cyberattack led its Chief Justice to suspend court dates until January 6.",
-   "why": "The disruption shows why defenders should plan for continuity of essential public services.",
+   "score": 1.5,
+   "image": "/img/news/2567ba8670.webp",
+   "t": "2026-12-31",
+   "summary": "Naval News reports the USMC held its first publicized F-35B LRASM loading drill in the Western Pacific, mounting two anti-ship missiles at MCAS Iwakuni, Japan.",
+   "why": "The drill highlights an aircraft and anti-ship missile pairing in a Western Pacific setting.",
    "tags": [
-    "Rhode Island",
-    "cyberattack",
-    "courts"
-   ],
-   "ai": true
-  },
-  {
-   "id": "11bc0e57f9",
-   "section": "cyber",
-   "source": "The Record",
-   "weight": 0.6,
-   "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
-   "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
-   "snippet": "A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the country.",
-   "published": "2026-12-30T18:30:00.000Z",
-   "also": [],
-   "score": 1.44,
-   "image": "/img/news/11bc0e57f9.webp",
-   "t": "2026-12-30",
-   "summary": "A Singapore nonprofit providing HIV services said it received a ransom demand from a hacker claiming to have breached its testing registration system.",
-   "why": "Check protections for sensitive registration systems and prepare response plans for ransom claims.",
-   "tags": [
-    "Singapore",
-    "ransom demand",
-    "registration system"
-   ],
-   "ai": true
-  },
-  {
-   "id": "78977cfc8b",
-   "section": "cyber",
-   "source": "BleepingComputer",
-   "weight": 0.6,
-   "title": "Princess Cruises phishing emails use real customer booking data",
-   "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
-   "snippet": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
-   "published": "2026-12-30T16:31:42.000Z",
-   "also": [],
-   "score": 1.4,
-   "image": "/img/news/78977cfc8b.webp",
-   "t": "2026-12-30",
-   "summary": "BleepingComputer reports a phishing campaign targeting Princess Cruises customers with legitimate reservation information and company emails to solicit credit card details.",
-   "why": "Warn customers that real booking details and familiar sender addresses can appear in phishing.",
-   "tags": [
-    "phishing",
-    "reservation information",
-    "credit card"
+    "F-35B",
+    "LRASM",
+    "Western Pacific"
    ],
    "ai": true
   },
@@ -230,7 +250,7 @@
    "snippet": "The White House’s claims that the Havana strikes were necessary to preemptively take out an ‘imminent threat’ could bolster Moscow's arguments for invading Ukraine, Ian Kelly told Military Times.",
    "published": "2026-12-31T01:47:56.000Z",
    "also": [],
-   "score": 1.49,
+   "score": 1.34,
    "image": "/img/news/73a86ff97c.webp",
    "t": "2026-12-31",
    "summary": "Former US ambassador Ian Kelly says White House claims about the Cuba strikes could bolster Moscow's arguments for invading Ukraine.",
@@ -251,7 +271,7 @@
    "snippet": "Some former US government officials and outside experts expressed concerns about the document’s assertion of US “manifest destiny” in space and rhetoric that seems to be extending President Donald Trump’s “America First” mantra to the heavens.",
    "published": "2026-12-30T20:19:19.000Z",
    "also": [],
-   "score": 1.48,
+   "score": 1.32,
    "image": "/img/news/af79dc63ba.webp",
    "t": "2026-12-30",
    "summary": "Former US officials and outside experts raised concerns about the space strategy’s “manifest destiny” assertion and rhetoric extending “America First” to space.",
@@ -273,7 +293,7 @@
    "snippet": "AI probably won’t kill us all. But thousand-strong swarms of AI agents can do unprecedented damage to the digital world that we depend on.",
    "published": "2026-12-30T20:00:00.000Z",
    "also": [],
-   "score": 1.47,
+   "score": 1.31,
    "image": "/img/news/3f0182de02.webp",
    "t": "2026-12-30",
    "summary": "Breaking Defense says swarms of AI agents could cause unprecedented damage to the digital world.",
@@ -295,7 +315,7 @@
    "snippet": "USS Hershel \"Woody\" Williams is one of the Navy's most versatile assets, giving commanders a ton of flexibility for a slew of Cuba contingency operations. The post U.S. Navy Expeditionary Sea Base Near Cuba Gives Pentagon Options appeared first on TWZ .",
    "published": "2026-12-30T19:27:05.000Z",
    "also": [],
-   "score": 1.46,
+   "score": 1.3,
    "image": "/img/news/79ab7e15b4.webp",
    "t": "2026-12-30",
    "summary": "The War Zone says the USS Hershel “Woody” Williams gives commanders flexibility for Cuba contingency operations.",
@@ -317,7 +337,7 @@
    "snippet": "China is also making major progress in the construction of its newest, largest, and likely first nuclear-powered aircraft carrier. The post China Eying Sixth-Generation Naval Fighter: Pentagon Report appeared first on TWZ .",
    "published": "2026-12-30T19:24:50.000Z",
    "also": [],
-   "score": 1.46,
+   "score": 1.3,
    "image": "/img/news/075de7bf51.webp",
    "t": "2026-12-30",
    "summary": "The War Zone reports that China is eyeing a sixth-generation naval fighter and making progress on a large aircraft carrier.",
@@ -339,7 +359,7 @@
    "snippet": "The new Defense Department report also says Chinese military exercises have focused on integrating joint warfighting and putting “pressure” on Taiwan.",
    "published": "2026-12-30T18:09:34.000Z",
    "also": [],
-   "score": 1.44,
+   "score": 1.28,
    "image": "/img/news/138c646bd6.webp",
    "t": "2026-12-30",
    "summary": "A Defense Department report says China may overtake Russia in arms exports and describes Chinese exercises focused on joint warfighting and pressure on Taiwan.",
@@ -361,7 +381,7 @@
    "snippet": "<![CDATA[<p>&lsquo;Tis the season for reflection and preparation. But before I start cutting up my old Vogue magazines for my personal vision board, I couldn&rsquo;t help but wonder what defense industry themes from this year would likely carry on into 2027.&nbsp;</p> <p>Top of mind? Rare earth minerals, munitions stoc",
    "published": "2026-12-30T22:30:00.000Z",
    "also": [],
-   "score": 1.43,
+   "score": 1.27,
    "image": "/img/news/47fd9397f3.webp",
    "t": "2026-12-31",
    "summary": "Defense One reflects on defense industry themes from the year and considers which may carry into 2027.",
@@ -373,67 +393,23 @@
    "ai": true
   },
   {
-   "id": "4a267ee529",
-   "section": "warfare",
-   "source": "Breaking Defense",
-   "weight": 0.6,
-   "title": "China’s military muscle, Japan’s currency crunch and Russia’s Asian outreach: 2027 preview",
-   "url": "https://breakingdefense.com/2026/12/chinas-military-muscle-japans-currency-crunch-and-russias-asian-outreach-2027-preview/",
-   "snippet": "Next year we could see China announce its fourth aircraft carrier, while Russia is likely to continue to seek to influence regional affairs.",
-   "published": "2026-12-30T17:00:00.000Z",
-   "also": [],
-   "score": 1.41,
-   "image": "/img/news/4a267ee529.webp",
-   "t": "2026-12-30",
-   "summary": "Breaking Defense’s preview says China could announce another aircraft carrier and Russia is likely to keep seeking influence in the region.",
-   "why": "The story highlights possible shifts in regional military presence and influence.",
-   "tags": [
-    "China",
-    "aircraft carrier",
-    "Russia"
-   ],
-   "ai": true
-  },
-  {
-   "id": "aab1c5447c",
+   "id": "b847cef660",
    "section": "geo",
-   "source": "Atlantic Council",
+   "source": "BBC World",
    "weight": 0.6,
-   "title": "The Cuba strikes won’t change China’s approach to Taiwan. But Trump’s words might.",
-   "url": "https://www.atlanticcouncil.org/dispatches/the-cuba-strikes-wont-change-chinas-approach-to-taiwan-but-trumps-words-might/",
-   "snippet": "In recent weeks, the US president has softened his rhetoric toward Beijing and does not appear invested in maintaining the status quo of Taiwan’s self-rule. The post The Cuba strikes won’t change China’s approach to Taiwan. But Trump’s words might. appeared first on Atlantic Council .",
-   "published": "2026-12-30T23:19:58.000Z",
+   "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+   "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&amp;at_campaign=rss",
+   "snippet": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+   "published": "2026-12-31T08:35:33.000Z",
    "also": [],
-   "score": 1.54,
-   "image": "/img/news/aab1c5447c.webp",
+   "score": 1.58,
+   "image": "/img/news/b847cef660.webp",
    "t": "2026-12-31",
-   "summary": "The Atlantic Council says US presidential rhetoric toward Beijing has softened and questions commitment to Taiwan's self-rule.",
-   "why": "The analysis links US rhetoric to perceptions of Taiwan's status and the regional strategic environment.",
+   "summary": "The BBC reports that people in Havana want life to improve and question whether US strikes will help; people on the island worry about what may lie ahead.",
+   "why": "Public concerns offer context for understanding the effects and reception of strikes.",
    "tags": [
-    "Taiwan",
-    "Beijing"
-   ],
-   "ai": true
-  },
-  {
-   "id": "fb912035f7",
-   "section": "geo",
-   "source": "Atlantic Council",
-   "weight": 0.6,
-   "title": "The real national security threat from Cuba isn’t drones. It’s societal collapse.",
-   "url": "https://www.atlanticcouncil.org/dispatches/the-real-national-security-threat-from-cuba-isnt-drones-its-societal-collapse/",
-   "snippet": "Haiti provides a sobering reminder of what societal collapse can look like—and how difficult and costly it can be to reverse. The post The real national security threat from Cuba isn’t drones. It’s societal collapse. appeared first on Atlantic Council .",
-   "published": "2026-12-30T21:03:44.000Z",
-   "also": [],
-   "score": 1.5,
-   "image": "/img/news/fb912035f7.webp",
-   "t": "2026-12-30",
-   "summary": "The Atlantic Council argues that societal collapse, rather than drones, is the real national security threat from Cuba, citing Haiti as a reminder of the costs of reversal.",
-   "why": "The argument frames societal stability as a strategic concern distinct from military threats.",
-   "tags": [
-    "Cuba",
-    "societal collapse",
-    "Haiti"
+    "Havana",
+    "US strikes"
    ],
    "ai": true
   },
@@ -442,12 +418,12 @@
    "section": "geo",
    "source": "BBC World",
    "weight": 0.6,
-   "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+   "title": "New year ceasefire between Russia and Ukraine appears to be holding",
    "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&amp;at_campaign=rss",
-   "snippet": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-   "published": "2026-12-30T21:03:27.000Z",
+   "snippet": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+   "published": "2026-12-31T06:49:42.000Z",
    "also": [],
-   "score": 1.5,
+   "score": 1.54,
    "image": "/img/news/b80caf9e01.webp",
    "t": "2026-12-30",
    "summary": "The BBC reports that a second 48-hour ceasefire between Ukraine and Russia took effect and is due to last until the evening of 1 January, following deadly strikes by both sides.",
@@ -460,107 +436,133 @@
    "ai": true
   },
   {
-   "id": "197f71cf76",
+   "id": "ebb145d0eb",
    "section": "geo",
    "source": "BBC World",
    "weight": 0.6,
-   "title": "Watch: On the ground in Cuba after US strikes",
-   "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&amp;at_campaign=rss",
-   "snippet": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
-   "published": "2026-12-30T19:59:03.000Z",
+   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&amp;at_campaign=rss",
+   "snippet": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+   "published": "2026-12-31T06:32:41.000Z",
    "also": [],
-   "score": 1.47,
-   "image": "/img/news/197f71cf76.webp",
+   "score": 1.53,
+   "image": "/img/news/ebb145d0eb.webp",
    "t": "2026-12-31",
-   "summary": "The BBC reports from Cuba after US strikes on a Port of Havana warehouse that the US claimed was an attack-drone facility.",
-   "why": "The report places the claimed target at a port, a significant geospatial reference for following events.",
+   "summary": "Al Jazeera says cameraman Al-Tayeb Hassan died in a drone strike on a hotel, amid reports of multiple explosions in Gedaref city.",
+   "why": "The reported strike and explosions are relevant to understanding conditions in Gedaref.",
    "tags": [
-    "Cuba",
-    "Port of Havana"
+    "drone strike",
+    "Gedaref"
    ],
    "ai": true
   },
   {
-   "id": "dffe61157d",
+   "id": "c950076526",
    "section": "geo",
    "source": "Al Jazeera",
    "weight": 0.5,
-   "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
-   "snippet": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
-   "published": "2026-12-31T00:45:45.000Z",
+   "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+   "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+   "snippet": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.",
+   "published": "2026-12-31T08:39:21.000Z",
    "also": [],
-   "score": 1.47,
-   "image": "/img/news/dffe61157d.webp",
+   "score": 1.48,
+   "image": "/img/news/c950076526.webp",
    "t": "2026-12-31",
-   "summary": "Al Jazeera reports that an Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
-   "why": "The reported strike shows the operational relevance of drones in cross-border attacks.",
+   "summary": "Al Jazeera reports Brent crude rose more than 4 percent after reports that the Trump administration could resume major combat operations.",
+   "why": "The reported price move links oil-market response with possible regional military action.",
    "tags": [
-    "drone",
+    "Brent crude",
+    "Iran",
+    "strikes"
+   ],
+   "ai": true
+  },
+  {
+   "id": "d703e32334",
+   "section": "geo",
+   "source": "Al Jazeera",
+   "weight": 0.5,
+   "title": "Hezbollah protesters block roads near Lebanon’s central bank",
+   "url": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
+   "snippet": "The Central Bank of Lebanon has been at the heart of the ongoing dispute between Hezbollah and government.",
+   "published": "2026-12-31T08:36:54.000Z",
+   "also": [],
+   "score": 1.48,
+   "image": "/img/news/d703e32334.webp",
+   "t": "2026-12-31",
+   "summary": "Al Jazeera reports Hezbollah protesters blocked roads near Lebanon’s central bank, which is at the heart of an ongoing dispute with the government.",
+   "why": "The central bank's role makes the protest relevant to Lebanon's political and financial geography.",
+   "tags": [
+    "Hezbollah",
+    "central bank",
     "Lebanon"
    ],
    "ai": true
   },
   {
-   "id": "d82ed01335",
+   "id": "9a70c5bfbe",
    "section": "geo",
    "source": "Al Jazeera",
    "weight": 0.5,
-   "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
-   "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
-   "snippet": "This is a breaking news story.",
-   "published": "2026-12-31T00:40:46.000Z",
+   "title": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
+   "url": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss",
+   "snippet": "Sudanese families want to return home, reopen businesses and get their children back to school.",
+   "published": "2026-12-31T07:14:10.000Z",
    "also": [],
-   "score": 1.47,
-   "image": "/img/news/d82ed01335.webp",
+   "score": 1.45,
+   "image": "/img/news/9a70c5bfbe.webp",
    "t": "2026-12-31",
-   "summary": "Al Jazeera says a cameraman was killed in a drone strike on a hotel in eastern Sudan; the story is breaking.",
-   "why": "The report highlights the potential risk to people at civilian sites during drone strikes.",
+   "summary": "Al Jazeera reports Sudanese families want to return home, reopen businesses, and get their children back to school as the war continues.",
+   "why": "Displacement and disrupted daily life shape the human and geographic picture of the conflict.",
    "tags": [
-    "drone strike",
-    "Sudan"
+    "Sudan",
+    "war",
+    "families"
    ],
    "ai": true
   },
   {
-   "id": "9ee2fe3d00",
+   "id": "74e51d586e",
    "section": "geo",
-   "source": "Al Jazeera",
-   "weight": 0.5,
-   "title": "Why does Gadarif matter in Sudan’s war?",
-   "url": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
-   "snippet": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
-   "published": "2026-12-31T00:06:23.000Z",
+   "source": "BBC World",
+   "weight": 0.6,
+   "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+   "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&amp;at_campaign=rss",
+   "snippet": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+   "published": "2026-12-31T01:52:39.000Z",
    "also": [],
-   "score": 1.46,
-   "image": "/img/news/9ee2fe3d00.webp",
+   "score": 1.44,
+   "image": "/img/news/74e51d586e.webp",
    "t": "2026-12-31",
-   "summary": "Al Jazeera says Gadarif matters in Sudan's war because of its farms, grain reserves, and border location.",
-   "why": "Its resources and border position give the area economic and military significance.",
+   "summary": "The BBC reports Woolworths says a cyberattack cost it $647m; the retailer shut down its website after hackers accessed its systems.",
+   "why": "Review system access and website continuity plans in light of the reported incident.",
    "tags": [
-    "Gadarif",
-    "border"
+    "cyber-attack",
+    "Woolworths",
+    "website"
    ],
    "ai": true
   },
   {
-   "id": "b4e14c2210",
+   "id": "9e7193202d",
    "section": "geo",
    "source": "Al Jazeera",
    "weight": 0.5,
-   "title": "Hong Kong lights up skies with its largest-ever drone show",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
-   "snippet": "Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.",
-   "published": "2026-12-31T00:00:45.000Z",
+   "title": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
+   "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss",
+   "snippet": "Israeli rights group documents 1,535 Palestinian deaths as demolitions in the occupied West Bank hit a 20-year high.",
+   "published": "2026-12-31T06:48:30.000Z",
    "also": [],
-   "score": 1.46,
-   "image": "/img/news/b4e14c2210.webp",
+   "score": 1.44,
+   "image": "/img/news/9e7193202d.webp",
    "t": "2026-12-31",
-   "summary": "Al Jazeera reports that Hong Kong staged a record 5,000-drone show over Victoria Harbour.",
-   "why": "The show illustrates the use of coordinated drones in a public waterfront setting.",
+   "summary": "Al Jazeera reports that B’Tselem says 1,535 Palestinians were killed in 2026 and demolitions in the occupied West Bank reached a 20-year high.",
+   "why": "The reported deaths and demolitions are relevant to tracking conditions across the occupied West Bank.",
    "tags": [
-    "drones",
-    "Victoria Harbour"
+    "B’Tselem",
+    "West Bank",
+    "demolitions"
    ],
    "ai": true
   }
@@ -712,47 +714,47 @@
   }
  ],
  "run_today": [
-  "Inventory systems that rely on ECC, DSA, or Diffie-Hellman encryption.",
-  "Review cryptographic migration plans against the agencies' call to replace four algorithms.",
-  "Check HaloPSA anonymous ticket-creation exposure and monitoring."
+  "Check Vim versions and advise users not to open untrusted text files.",
+  "Review exposed Trellix HX, VMware vCenter, and PaperCut systems against CISA's KEV catalog.",
+  "Inventory P-256 and Ed25519 use and plan for the stated restrictions on new signatures and key establishment."
  ],
  "learn": [
   {
    "domain": "cyber",
-   "term": "post-quantum encryption",
-   "explainer": "Encryption designed to provide security against threats associated with quantum computing. The agencies say organizations should replace four specified algorithms for higher-security post-quantum encryption.",
-   "from_id": "baa8130d8f",
-   "from": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
-   "fromSource": "The Record"
+   "term": "Known Exploited Vulnerabilities catalog",
+   "explainer": "A catalog that CISA uses to list security flaws for which it cites evidence of active exploitation. The item names affected products and says eight flaws were added.",
+   "from_id": "1ac00fd234",
+   "from": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+   "fromSource": "The Hacker News"
   },
   {
    "domain": "warfare",
-   "term": "drone strike",
-   "explainer": "An attack carried out using a drone. The report describes a drone striking a passenger bus in northern Lebanon.",
-   "from_id": "dffe61157d",
-   "from": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
-   "fromSource": "Al Jazeera"
+   "term": "LRASM",
+   "explainer": "An anti-ship missile named in the report about an F-35B loading drill. The story says two AGM-158C missiles were mounted on the aircraft.",
+   "from_id": "2567ba8670",
+   "from": "https://www.navalnews.com/naval-news/2026/12/u-s-marine-corps-f-35b-loads-lrasm-in-japan/",
+   "fromSource": "Naval News"
   },
   {
    "domain": "geo",
-   "term": "border location",
-   "explainer": "A place's position near a border, which can affect its strategic importance. Al Jazeera cites Gadarif's border location, farms, and grain reserves as reasons it matters in Sudan's war.",
-   "from_id": "9ee2fe3d00",
-   "from": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
-   "fromSource": "Al Jazeera"
+   "term": "Gedaref",
+   "explainer": "A city in Sudan named in the report of a hotel drone strike and multiple explosions. A place name helps locate reported events geographically.",
+   "from_id": "ebb145d0eb",
+   "from": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&amp;at_campaign=rss",
+   "fromSource": "BBC World"
   }
  ],
  "analysis": {
-  "headline": "Security choices, safeguards, and strategic signals",
+  "headline": "Security and conflict stories point to changing exposure",
   "paragraphs": [
-   "Today's stories connect questions of trust and control across technical and geopolitical settings. The crypto warnings call attention to algorithms that secure web traffic, software, and remote logins, while the ARTEX account says prompt-based guardrails can be ignored. Both suggest that stated protections may need scrutiny beyond their labels.",
-   "For defenders, the crypto items point toward identifying affected systems and considering replacement plans; the ARTEX item emphasizes hard, external limits. The CISA catalog headline also signals attention to known exploited vulnerabilities, though its supplied snippet gives no further detail. Together, these stories make inventory and enforceable controls practical areas to watch.",
-   "The Taiwan analysis and the Cuba-related stories show how words and actions can shape strategic interpretations. The analysis says presidential rhetoric may matter to Taiwan's status, while another story says Cuba strike claims could bolster Moscow's arguments about Ukraine. These are attributed assessments, not settled outcomes; analysts should track how claims are framed."
+   "The stories span cyber risk, military activity, and public concern during conflict. In the cyber items, a crafted Vim file may enable command execution, while Anthropic says it blocked an attempted breach. CISA’s KEV additions also point defenders toward flaws reported as actively exploited.",
+   "Across the conflict reporting, people in Havana question whether strikes will improve their lives; a journalist was killed in a drone strike in Sudan, and a reported ceasefire between Russia and Ukraine appears to be holding. The F-35B loading drill in Japan adds a distinct operational technology story, not evidence of a connection to those events.",
+   "For defenders, the practical signal is to check vulnerable software and access protections while tracking cryptographic changes. For analysts, claims and reported events should remain attributed and separate: the items describe different places and issues. Watch for further reporting on the ceasefire, strike effects, and remediation or coverage of the named cyber vulnerabilities."
   ],
   "takeaways": [
-   "Map cryptographic dependencies and review replacement plans.",
-   "Treat prompt-based guardrails as insufficient without enforceable limits.",
-   "Distinguish reported actions from the strategic interpretations attached to them."
+   "Treat crafted files and listed exploited flaws as concrete review priorities.",
+   "Keep reported conflict developments distinct by location and source.",
+   "Track cryptographic changes alongside immediate software remediation."
   ]
  },
  "health": [
@@ -772,13 +774,13 @@
    "name": "BleepingComputer",
    "section": "cyber",
    "ok": true,
-   "n": 13
+   "n": 9
   },
   {
    "name": "The Hacker News",
    "section": "cyber",
    "ok": true,
-   "n": 10
+   "n": 12
   },
   {
    "name": "The Record",
@@ -796,13 +798,13 @@
    "name": "Help Net Security",
    "section": "cyber",
    "ok": true,
-   "n": 4
+   "n": 7
   },
   {
    "name": "Dark Reading",
    "section": "cyber",
    "ok": true,
-   "n": 3
+   "n": 2
   },
   {
    "name": "Unit 42",
@@ -832,7 +834,7 @@
    "name": "War on the Rocks",
    "section": "warfare",
    "ok": true,
-   "n": 1
+   "n": 0
   },
   {
    "name": "The War Zone",
@@ -844,7 +846,7 @@
    "name": "Breaking Defense",
    "section": "warfare",
    "ok": true,
-   "n": 6
+   "n": 5
   },
   {
    "name": "Defense One",
@@ -856,13 +858,13 @@
    "name": "Defense News",
    "section": "warfare",
    "ok": true,
-   "n": 8
+   "n": 4
   },
   {
    "name": "Naval News",
    "section": "warfare",
    "ok": true,
-   "n": 1
+   "n": 2
   },
   {
    "name": "Bellingcat",
@@ -898,13 +900,13 @@
    "name": "Atlantic Council",
    "section": "geo",
    "ok": true,
-   "n": 4
+   "n": 2
   },
   {
    "name": "Foreign Policy",
    "section": "geo",
    "ok": true,
-   "n": 1
+   "n": 0
   },
   {
    "name": "SpaceNews",
@@ -922,31 +924,31 @@
    "name": "The Diplomat",
    "section": "geo",
    "ok": true,
-   "n": 4
+   "n": 5
   },
   {
    "name": "SatNews",
    "section": "geo",
    "ok": true,
-   "n": 7
+   "n": 5
   },
   {
    "name": "BBC World",
    "section": "geo",
    "ok": true,
-   "n": 6
+   "n": 9
   },
   {
    "name": "Al Jazeera",
    "section": "geo",
    "ok": true,
-   "n": 15
+   "n": 6
   },
   {
    "name": "DW",
    "section": "geo",
    "ok": true,
-   "n": 7
+   "n": 3
   }
  ]
 }
