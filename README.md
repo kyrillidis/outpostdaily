@@ -90,9 +90,11 @@ The site build is pure, so an outage at a feed or at the AI provider can never b
 
 ## Breaking watch (every 5 minutes)
 
-`.github/workflows/breaking.yml` runs `src/breaking.mjs`, which reads the X accounts in `config/breaking.json` through [twitterapi.io](https://twitterapi.io) (one search call per group, only posts newer than the last run), fast security RSS feeds, the ransomware.live victim feed and public forum listings. New items go to `data/breaking.json` (72-hour window) and appear on `/breaking/` and in a strip on the home page. The workflow commits and deploys only when something new arrived. Forum and leak-site entries are shown as **Unverified** claims: headline and link only, no leaked data.
+`.github/workflows/breaking.yml` runs `src/breaking.mjs`, which reads the X accounts in `config/breaking.json` through a configured X search provider (one call per group with a ten-minute overlap), fast security RSS feeds, the ransomware.live victim feed and public forum listings. New items go to `data/breaking.json` (72-hour window) and appear on `/breaking/` and in a strip on the home page. The workflow commits and deploys only when something new arrived. Forum and leak-site entries are shown as **Unverified** claims: headline and link only, no leaked data.
 
-Required GitHub Actions secret: `TWITTERAPI_KEY`. Local run: `TWITTERAPI_KEY=... node src/breaking.mjs`. Article thumbnails on stories are downloaded and resized at fetch time into `public/img/news/` (self-hosted, credited to the outlet).
+For the X groups only, set `BLIPBIRD_API_KEY` in the environment running `node src/breaking.mjs`. This selects paid search per returned post, including overlaps and backfills. For scheduled runs, map the same secret to the collection step in your own workflow. Unset it to restore `TWITTERAPI_KEY` selection (the old service has shut down). Leave both unset to collect the other feeds alone.
+
+Article thumbnails on stories are downloaded and resized at fetch time into `public/img/news/` (self-hosted, credited to the outlet).
 
 ## Data additions
 
