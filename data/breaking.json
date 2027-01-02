@@ -1,18 +1,13 @@
 {
- "updated": "2027-01-02T08:28:05.485Z",
+ "updated": "2027-01-02T15:38:14.863Z",
  "health": [
   {
    "name": "BleepingComputer",
    "ok": true,
-   "n": 0
+   "n": 1
   },
   {
-   "name": "Krebs on Security",
-   "ok": true,
-   "n": 0
-  },
-  {
-   "name": "The Record",
+   "name": "CISA Advisories",
    "ok": true,
    "n": 0
   },
@@ -22,9 +17,14 @@
    "error": "HTTP 410"
   },
   {
-   "name": "CISA Advisories",
+   "name": "The Hacker News",
    "ok": true,
-   "n": 0
+   "n": 3
+  },
+  {
+   "name": "MarketWatch",
+   "ok": true,
+   "n": 8
   },
   {
    "name": "The DFIR Report",
@@ -32,29 +32,24 @@
    "n": 0
   },
   {
-   "name": "BBC World",
-   "ok": true,
-   "n": 4
-  },
-  {
-   "name": "MarketWatch",
+   "name": "The Record",
    "ok": true,
    "n": 0
   },
   {
-   "name": "The Hacker News",
+   "name": "Krebs on Security",
    "ok": true,
    "n": 0
   },
   {
    "name": "Al Jazeera",
    "ok": true,
-   "n": 8
+   "n": 13
   },
   {
-   "name": "Dark Reading",
+   "name": "BBC World",
    "ok": true,
-   "n": 0
+   "n": 3
   },
   {
    "name": "Hackread",
@@ -62,7 +57,7 @@
    "n": 0
   },
   {
-   "name": "SecurityWeek",
+   "name": "Dark Reading",
    "ok": true,
    "n": 0
   },
@@ -72,9 +67,14 @@
    "n": 0
   },
   {
-   "name": "Security Affairs",
+   "name": "SecurityWeek",
    "ok": true,
    "n": 0
+  },
+  {
+   "name": "Security Affairs",
+   "ok": true,
+   "n": 2
   },
   {
    "name": "DarkForums",
@@ -87,11 +87,6 @@
    "n": 0
   },
   {
-   "name": "SOCRadar blog",
-   "ok": true,
-   "n": 0
-  },
-  {
    "name": "X redteam",
    "ok": false,
    "error": "HTTP 410"
@@ -100,6 +95,11 @@
    "name": "X blueteam",
    "ok": false,
    "error": "HTTP 410"
+  },
+  {
+   "name": "SOCRadar blog",
+   "ok": true,
+   "n": 0
   },
   {
    "name": "X darkweb",
@@ -118,6 +118,259 @@
   }
  ],
  "items": [
+  {
+   "id": "n8794639a48",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+   "url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2027-01-02T15:20:32.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "ne18f25a67d",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Qatar condemns Iranian drone attack on learning disabilities school in Doha",
+   "url": "https://www.aljazeera.com/news/2027/1/2/qatar-condemns-iranian-drone-attack-on-learning-disabilities-school-in-doha?traffic_source=rss",
+   "published": "2027-01-02T15:14:25.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n9fe2446d4f",
+   "kind": "news",
+   "group": "cyber",
+   "source": "BleepingComputer",
+   "title": "The biggest cybersecurity and cyberattack stories of 2026",
+   "url": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+   "published": "2027-01-02T15:11:21.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nb5d96aca41",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Falling Iranian missile debris kills several across the Middle East",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/falling-iranian-missile-debris-kills-several-across-the-middle-east?traffic_source=rss",
+   "published": "2027-01-02T15:08:54.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n6b73302485",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Security Affairs",
+   "title": "Anubis Leak Exposes Part of the French Criminal File Against Telegram Founder Pavel Durov",
+   "url": "https://securityaffairs.com/207082/cyber-crime/anubis-leak-exposes-part-of-the-french-criminal-file-against-telegram-founder-pavel-durov.html",
+   "published": "2027-01-02T14:59:23.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "nb944960ecc",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Eisenkot says joint US-Israel campaign against Iran was long planned",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-clip-eisenkot-us-israel-joint-campaign-iran-planned?traffic_source=rss",
+   "published": "2027-01-02T14:48:19.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "nd38117f591",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Israeli strike on vehicle in Gaza City kills two Palestinian",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-01-clip-palestinians-killed-in-gazacity?traffic_source=rss",
+   "published": "2027-01-02T14:48:11.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n9fde12bd5e",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Trump says military strikes on Iran will continue until ‘total victory’",
+   "url": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference?traffic_source=rss",
+   "published": "2027-01-02T14:43:40.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n19f63f9b26",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Iraq’s US embassy targeted in Iranian drone attacks",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iraqs-us-embassy-targeted-in-iranian-drone-attacks?traffic_source=rss",
+   "published": "2027-01-02T14:35:18.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n505d2204c1",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Jerusalem Daily: Israel kills people in Gaza and Iran",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/jerusalem-daily-israel-kills-people-in-gaza-and-iran?traffic_source=rss",
+   "published": "2027-01-02T14:29:26.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n1ca0eaa6c5",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "US-Israeli strikes hit Karbala religious site, killing 11 worshippers",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-karbala-religious-site-killing-11-worshippers?traffic_source=rss",
+   "published": "2027-01-02T14:25:09.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "ncc3949190c",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Turkiye tells Iran ready to help restart diplomacy after US-Israeli strikes",
+   "url": "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes?traffic_source=rss",
+   "published": "2027-01-02T14:25:03.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n6b169c4b12",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+   "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+   "published": "2027-01-02T14:15:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n86d597e823",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks",
+   "url": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss",
+   "published": "2027-01-02T14:03:11.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "naaf6cd1c4a",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "An old enemy and new war: Israel returns to its decades old fight with Iran",
+   "url": "https://www.aljazeera.com/news/2027/1/2/an-old-enemy-and-new-war-israel-returns-to-its-decades-old-fight-with-iran?traffic_source=rss",
+   "published": "2027-01-02T14:01:19.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n5cac0e8d9e",
+   "kind": "news",
+   "group": "crisis",
+   "source": "BBC World",
+   "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+   "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&amp;at_campaign=rss",
+   "published": "2027-01-02T13:33:15.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n7ad5deddf8",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+   "published": "2027-01-02T13:24:32.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n02dc2ef2f0",
+   "kind": "news",
+   "group": "crisis",
+   "source": "Al Jazeera",
+   "title": "How Trump calculated it was time to launch strikes against Iran again",
+   "url": "https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss",
+   "published": "2027-01-02T13:10:36.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "ne47527fadf",
+   "kind": "news",
+   "group": "markets",
+   "source": "MarketWatch",
+   "title": "AI-driven layoffs jumped 160% in 2026 — but there’s a bigger worry for job seekers in 2027",
+   "url": "https://www.marketwatch.com/story/ai-driven-layoffs-jumped-160-in-2026-but-theres-a-bigger-worry-for-job-seekers-in-2027-4d6d904e?mod=mw_rss_topstories",
+   "published": "2027-01-02T13:00:00.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n13b462a739",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+   "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+   "published": "2027-01-02T12:30:52.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "n8a7c0776a5",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+   "url": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+   "published": "2027-01-02T12:25:16.000Z",
+   "severity": "normal",
+   "verified": true
+  },
+  {
+   "id": "naff5ac26ca",
+   "kind": "news",
+   "group": "cyber",
+   "source": "The Hacker News",
+   "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+   "url": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+   "published": "2027-01-02T12:00:38.000Z",
+   "severity": "high",
+   "verified": true
+  },
+  {
+   "id": "n2203b1d5ae",
+   "kind": "news",
+   "group": "darkweb",
+   "source": "Security Affairs",
+   "title": "Italian Utility A2A Confirms Data Theft After AI-Assisted Cyberattack, Italian Customers Face Fraud Risks",
+   "url": "https://securityaffairs.com/207064/data-breach/italian-utility-a2a-confirms-data-theft-after-ai-assisted-cyberattack-italian-customers-face-fraud-risks.html",
+   "published": "2027-01-02T10:51:51.000Z",
+   "severity": "high",
+   "verified": true
+  },
   {
    "id": "n48460c49aa",
    "kind": "news",
@@ -2162,281 +2415,6 @@
    "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
    "published": "2026-12-30T15:56:00.000Z",
    "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n6112587539",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "The secret to value stocks’ blowout success in 2026 came from an unlikely source",
-   "url": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
-   "published": "2026-12-30T15:33:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n4bf6fb45a1",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
-   "published": "2026-12-30T15:31:35.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "nccd40552a2",
-   "kind": "news",
-   "group": "markets",
-   "source": "MarketWatch",
-   "title": "Learn how to moneymaxx in the new year",
-   "url": "https://www.marketwatch.com/story/moneymaxxing-in-the-new-year-a148260e?mod=mw_rss_topstories",
-   "published": "2026-12-30T15:30:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n4002a00eb6",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-   "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-   "published": "2026-12-30T15:26:18.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n88041659ff",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-   "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-   "published": "2026-12-30T15:18:58.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nd134f9abde",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-   "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-   "published": "2026-12-30T15:07:26.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n6398e1d109",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Germany questions legality of US strikes on Cuba",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss",
-   "published": "2026-12-30T15:02:12.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n446c6ce7b4",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Security Affairs",
-   "title": "Cybercrime in 2026: An Industry That Keeps Breaking Records",
-   "url": "https://securityaffairs.com/206911/cyber-crime/cybercrime-in-2026-an-industry-that-keeps-breaking-records.html",
-   "published": "2026-12-30T14:40:47.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "na4f8d29166",
-   "kind": "news",
-   "group": "cyber",
-   "source": "Dark Reading",
-   "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
-   "url": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
-   "published": "2026-12-30T14:00:00.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n27f49003dd",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Apache Software Foundation discloses breach, resets credentials",
-   "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
-   "published": "2026-12-30T13:58:29.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "n491d8a8231",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Israel joining UNICEF board despite killing more than 20,000 children",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/israel-joining-unicef-board-despite-killing-more-than-20000-children?traffic_source=rss",
-   "published": "2026-12-30T13:56:46.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n2508678e31",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "Slovakia confirms cyberattack on government systems",
-   "url": "https://therecord.media/slovakia-cyberattack-government-office",
-   "published": "2026-12-30T13:15:00.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "ndfe322c000",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Webinar: Why protecting passwords is no longer enough",
-   "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
-   "published": "2026-12-30T13:10:18.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n7468673957",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Record",
-   "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
-   "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
-   "published": "2026-12-30T13:00:00.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "nc054d64565",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-   "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
-   "published": "2026-12-30T12:51:52.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "ne38eba49a6",
-   "kind": "news",
-   "group": "crisis",
-   "source": "BBC World",
-   "title": "New Dune film to be released in China despite cancellation of premiere",
-   "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&amp;at_campaign=rss",
-   "published": "2026-12-30T12:51:21.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nd180c9ef4d",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Security Affairs",
-   "title": "Two Students Hack Starlink Dishes Without Physical Access",
-   "url": "https://securityaffairs.com/206902/hacking/two-students-hack-starlink-dishes-without-physical-access.html",
-   "published": "2026-12-30T12:25:21.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n1f9dbd873b",
-   "kind": "news",
-   "group": "cyber",
-   "source": "The Hacker News",
-   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-   "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-   "published": "2026-12-30T11:42:48.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n6e69036360",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
-   "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
-   "published": "2026-12-30T09:16:55.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nb31abb4108",
-   "kind": "news",
-   "group": "cyber",
-   "source": "BleepingComputer",
-   "title": "Coinbase says Christmas Day hack didn't affect customer funds",
-   "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
-   "published": "2026-12-30T09:16:32.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nf223ace9aa",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
-   "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
-   "published": "2026-12-30T09:10:03.000Z",
-   "severity": "high",
-   "verified": true
-  },
-  {
-   "id": "ndcb2e3b1a5",
-   "kind": "news",
-   "group": "cyber",
-   "source": "SecurityWeek",
-   "title": "Oscar Health Data Breaches Impact 8.1 Million People",
-   "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
-   "published": "2026-12-30T09:06:43.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n459b36c1aa",
-   "kind": "news",
-   "group": "cyber",
-   "source": "SecurityWeek",
-   "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
-   "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
-   "published": "2026-12-30T09:03:21.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "n3a42250761",
-   "kind": "news",
-   "group": "crisis",
-   "source": "Al Jazeera",
-   "title": "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis",
-   "url": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss",
-   "published": "2026-12-30T08:56:02.000Z",
-   "severity": "normal",
-   "verified": true
-  },
-  {
-   "id": "nbe11d16841",
-   "kind": "news",
-   "group": "darkweb",
-   "source": "Security Affairs",
-   "title": "Leaked.cx shuts down after massive data breach exposed 325,000 accounts",
-   "url": "https://securityaffairs.com/206862/cyber-crime/leaked-cx-shuts-down-after-massive-data-breach-exposed-325000-accounts.html",
-   "published": "2026-12-30T08:36:09.000Z",
-   "severity": "high",
    "verified": true
   }
  ]
